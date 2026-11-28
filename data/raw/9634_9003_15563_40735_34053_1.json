@@ -1,0 +1,178 @@
+{
+ "id": "9634_9003_15563_40735_34053_1",
+ "cat": "u10-u11",
+ "cat_label": "U10 U11 (2016-2017)",
+ "phase": 1,
+ "phase_label": "Phase 1",
+ "poule": "1",
+ "poule_label": "Poule 1",
+ "start": "2026-09-19T10:00",
+ "lieu": "VERTOLAYE - STADE MARCEL BLONDELLE 1",
+ "organisateur": "AMBERT LIVRADOIS SUD",
+ "equipes": [
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+  "A.S. JOB 2",
+  "A.S. JOB 1",
+  "S.C. BILLOMOIS 1"
+ ],
+ "logos": {
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1": "logos/BC564515.jpg",
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2": "logos/BC564515.jpg",
+  "A.S. JOB 2": "logos/BC534731.jpg",
+  "A.S. JOB 1": "logos/BC534731.jpg",
+  "S.C. BILLOMOIS 1": "logos/BC506469.jpg"
+ },
+ "matchs": [
+  {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+   "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+   "hs": 3,
+   "as": 0
+  },
+  {
+   "home": "S.C. BILLOMOIS 1",
+   "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+   "hs": 1,
+   "as": 3
+  },
+  {
+   "home": "A.S. JOB 2",
+   "away": "S.C. BILLOMOIS 1",
+   "hs": 0,
+   "as": 8
+  },
+  {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+   "away": "A.S. JOB 1",
+   "hs": 4,
+   "as": 0
+  },
+  {
+   "home": "A.S. JOB 1",
+   "away": "A.S. JOB 2",
+   "hs": 4,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "first_seen": "2026-09-20T18:03:12Z",
+ "last_seen": "2026-09-20T19:04:58Z",
+ "last_change": "2026-09-20T19:04:58Z",
+ "history": [
+  {
+   "ts": "2026-09-20T18:03:12Z",
+   "start": "2026-09-19T10:00",
+   "lieu": "VERTOLAYE - STADE MARCEL BLONDELLE 1",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "hs": 5,
+     "as": 0
+    },
+    {
+     "home": "S.C. BILLOMOIS 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "hs": 1,
+     "as": 5
+    },
+    {
+     "home": "A.S. JOB 2",
+     "away": "S.C. BILLOMOIS 1",
+     "hs": 0,
+     "as": null
+    },
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "away": "A.S. JOB 1",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "A.S. JOB 1",
+     "away": "A.S. JOB 2",
+     "hs": 4,
+     "as": 0
+    }
+   ]
+  },
+  {
+   "ts": "2026-09-20T18:18:59Z",
+   "start": "2026-09-19T10:00",
+   "lieu": "VERTOLAYE - STADE MARCEL BLONDELLE 1",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "hs": 5,
+     "as": 0
+    },
+    {
+     "home": "S.C. BILLOMOIS 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "hs": 1,
+     "as": 5
+    },
+    {
+     "home": "A.S. JOB 2",
+     "away": "S.C. BILLOMOIS 1",
+     "hs": 0,
+     "as": 8
+    },
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "away": "A.S. JOB 1",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "A.S. JOB 1",
+     "away": "A.S. JOB 2",
+     "hs": 4,
+     "as": 0
+    }
+   ]
+  },
+  {
+   "ts": "2026-09-20T19:04:58Z",
+   "start": "2026-09-19T10:00",
+   "lieu": "VERTOLAYE - STADE MARCEL BLONDELLE 1",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "hs": 3,
+     "as": 0
+    },
+    {
+     "home": "S.C. BILLOMOIS 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "hs": 1,
+     "as": 3
+    },
+    {
+     "home": "A.S. JOB 2",
+     "away": "S.C. BILLOMOIS 1",
+     "hs": 0,
+     "as": 8
+    },
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "away": "A.S. JOB 1",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "A.S. JOB 1",
+     "away": "A.S. JOB 2",
+     "hs": 4,
+     "as": 0
+    }
+   ]
+  }
+ ],
+ "glyph_fps": [],
+ "mini": {}
+}
