@@ -1436,12 +1436,12 @@
         {
          "home": "GROUPEMENT DORE ALLIER FOOTBALL 1",
          "away": "A. OUVOIMOJA 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-25T11:15:00Z"
+       "last_change": "2026-11-28T14:23:25Z"
       },
       {
        "id": "cup460677_2_5_4_1",
@@ -1750,12 +1750,12 @@
         {
          "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
          "away": "A.S. JOB 1",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-25T11:15:00Z"
+       "last_change": "2026-11-28T14:23:25Z"
       },
       {
        "id": "cup460677_2_6_4_2",
@@ -1862,5 +1862,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T13:36:33Z"
+ "updated_at": "2026-11-28T14:23:25Z"
 }

@@ -1504,12 +1504,12 @@
         {
          "home": "ENT.F.C. ST AMANT ET TALLENDE 2",
          "away": "C.O. VEYRE MONTON 1",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:23:25Z"
       },
       {
        "id": "cup460674_2_1_4_2",
@@ -2510,5 +2510,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T13:36:33Z"
+ "updated_at": "2026-11-28T14:23:25Z"
 }

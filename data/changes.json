@@ -1,5 +1,113 @@
 [
  {
+  "id": "2026-11-28T14:23:25Z-cup460673_2_1_4_3-0",
+  "ts": "2026-11-28T14:23:25Z",
+  "type": "score",
+  "teams": [
+   "ENT.F.C. ST AMANT ET TALLENDE 1",
+   "U.S. ISSOIRE A. DU MAS 1"
+  ],
+  "cat": "u13-d1",
+  "phase": 2,
+  "poule": "1",
+  "match": {
+   "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
+   "away": "U.S. ISSOIRE A. DU MAS 1",
+   "hs": 11,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-11-28T14:23:25Z-cup460674_2_1_4_1-1",
+  "ts": "2026-11-28T14:23:25Z",
+  "type": "score",
+  "teams": [
+   "ENT.F.C. ST AMANT ET TALLENDE 2",
+   "C.O. VEYRE MONTON 1"
+  ],
+  "cat": "u13-d2",
+  "phase": 2,
+  "poule": "1",
+  "match": {
+   "home": "ENT.F.C. ST AMANT ET TALLENDE 2",
+   "away": "C.O. VEYRE MONTON 1",
+   "hs": 3,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-11-28T14:23:25Z-cup460676_2_1_4_1-2",
+  "ts": "2026-11-28T14:23:25Z",
+  "type": "score",
+  "teams": [
+   "AMBERT LIVRADOIS SUD FOOTBALL CLUB 3",
+   "FOOTBALL CLUB PUY DE MUR 2"
+  ],
+  "cat": "u13-d4",
+  "phase": 2,
+  "poule": "1",
+  "match": {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 3",
+   "away": "FOOTBALL CLUB PUY DE MUR 2",
+   "hs": 10,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-11-28T14:23:25Z-cup460676_2_1_4_2-3",
+  "ts": "2026-11-28T14:23:25Z",
+  "type": "score",
+  "teams": [
+   "S.C. BILLOMOIS 1",
+   "F.C. PLAUZAT-CHAMPEIX 1"
+  ],
+  "cat": "u13-d4",
+  "phase": 2,
+  "poule": "1",
+  "match": {
+   "home": "S.C. BILLOMOIS 1",
+   "away": "F.C. PLAUZAT-CHAMPEIX 1",
+   "hs": 0,
+   "as": 7
+  }
+ },
+ {
+  "id": "2026-11-28T14:23:25Z-cup460677_2_6_4_1-4",
+  "ts": "2026-11-28T14:23:25Z",
+  "type": "score",
+  "teams": [
+   "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+   "A.S. JOB 1"
+  ],
+  "cat": "u13-d5",
+  "phase": 2,
+  "poule": "6",
+  "match": {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+   "away": "A.S. JOB 1",
+   "hs": 5,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-11-28T14:23:25Z-cup460677_2_5_4_3-5",
+  "ts": "2026-11-28T14:23:25Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DORE ALLIER FOOTBALL 1",
+   "A. OUVOIMOJA 1"
+  ],
+  "cat": "u13-d5",
+  "phase": 2,
+  "poule": "5",
+  "match": {
+   "home": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+   "away": "A. OUVOIMOJA 1",
+   "hs": 2,
+   "as": 1
+  }
+ },
+ {
   "id": "2026-11-28T13:36:33Z-cup460829_2_1_4_1-0",
   "ts": "2026-11-28T13:36:33Z",
   "type": "score",
@@ -4970,114 +5078,6 @@
    "away": "CLERMONT FOOT 63 2",
    "hs": 0,
    "as": 7
-  }
- },
- {
-  "id": "2026-10-20T09:55:49Z-cup460117_2_10_1-1",
-  "ts": "2026-10-20T09:55:49Z",
-  "type": "score",
-  "teams": [
-   "F.C. BLANZAT 1",
-   "F.C. NORD COMBRAILLE 1"
-  ],
-  "cat": "u13-festival",
-  "phase": 2,
-  "poule": "10",
-  "match": {
-   "home": "F.C. BLANZAT 1",
-   "away": "F.C. NORD COMBRAILLE 1",
-   "hs": 5,
-   "as": 3
-  }
- },
- {
-  "id": "2026-10-20T09:55:49Z-cup460117_2_10_1-2",
-  "ts": "2026-10-20T09:55:49Z",
-  "type": "score",
-  "teams": [
-   "CLERMONT FOOT 63 2",
-   "F.C. NORD COMBRAILLE 1"
-  ],
-  "cat": "u13-festival",
-  "phase": 2,
-  "poule": "10",
-  "match": {
-   "home": "CLERMONT FOOT 63 2",
-   "away": "F.C. NORD COMBRAILLE 1",
-   "hs": 12,
-   "as": 1
-  }
- },
- {
-  "id": "2026-10-20T09:55:49Z-cup460117_2_15_1-3",
-  "ts": "2026-10-20T09:55:49Z",
-  "type": "score",
-  "teams": [
-   "U.S. BEAUMONTOISE 1",
-   "A.S. MONTFERRANDAISE 5"
-  ],
-  "cat": "u13-festival",
-  "phase": 2,
-  "poule": "15",
-  "match": {
-   "home": "U.S. BEAUMONTOISE 1",
-   "away": "A.S. MONTFERRANDAISE 5",
-   "hs": 3,
-   "as": 1
-  }
- },
- {
-  "id": "2026-10-20T09:55:49Z-cup460117_2_15_1-4",
-  "ts": "2026-10-20T09:55:49Z",
-  "type": "score",
-  "teams": [
-   "U.S. BEAUMONTOISE 1",
-   "A. S. CLERMONT SAINT JACQUES FOOT 1"
-  ],
-  "cat": "u13-festival",
-  "phase": 2,
-  "poule": "15",
-  "match": {
-   "home": "U.S. BEAUMONTOISE 1",
-   "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-   "hs": 0,
-   "as": 6
-  }
- },
- {
-  "id": "2026-10-20T09:55:49Z-cup460117_2_15_1-5",
-  "ts": "2026-10-20T09:55:49Z",
-  "type": "score",
-  "teams": [
-   "A.S. MONTFERRANDAISE 5",
-   "A. S. CLERMONT SAINT JACQUES FOOT 1"
-  ],
-  "cat": "u13-festival",
-  "phase": 2,
-  "poule": "15",
-  "match": {
-   "home": "A.S. MONTFERRANDAISE 5",
-   "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-   "hs": 0,
-   "as": 7
-  }
- },
- {
-  "id": "2026-10-20T09:55:49Z-cup460117_2_16_1-6",
-  "ts": "2026-10-20T09:55:49Z",
-  "type": "score",
-  "teams": [
-   "GROUPEMENT DE L'AUZON 3",
-   "F.C. COURNON D AUVERGNE 2"
-  ],
-  "cat": "u13-festival",
-  "phase": 2,
-  "poule": "16",
-  "match": {
-   "home": "GROUPEMENT DE L'AUZON 3",
-   "away": "F.C. COURNON D AUVERGNE 2",
-   "hs": 0,
-   "as": 8
   }
  }
 ]

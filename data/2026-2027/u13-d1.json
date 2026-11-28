@@ -989,12 +989,12 @@
         {
          "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
          "away": "U.S. ISSOIRE A. DU MAS 1",
-         "hs": null,
-         "as": null
+         "hs": 11,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:23:25Z"
       },
       {
        "id": "cup460673_2_1_4_1",
@@ -1765,5 +1765,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T13:36:33Z"
+ "updated_at": "2026-11-28T14:23:25Z"
 }

@@ -22,8 +22,8 @@
   {
    "home": "ENT.F.C. ST AMANT ET TALLENDE 2",
    "away": "C.O. VEYRE MONTON 1",
-   "hs": null,
-   "as": null
+   "hs": 3,
+   "as": 1
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-11-28T13:56:56Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T14:23:25Z",
+ "last_change": "2026-11-28T14:23:25Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -44,6 +44,19 @@
      "away": "C.O. VEYRE MONTON 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-28T14:23:25Z",
+   "start": "2026-11-28T13:30",
+   "lieu": "STADE LOUIS JOUHET, TERRAIN HONNEUR ALLEE DES MARRONNIERS, ST SATURNIN",
+   "matchs": [
+    {
+     "home": "ENT.F.C. ST AMANT ET TALLENDE 2",
+     "away": "C.O. VEYRE MONTON 1",
+     "hs": 3,
+     "as": 1
     }
    ]
   }
