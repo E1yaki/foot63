@@ -1009,12 +1009,12 @@
         {
          "home": "LEMPDES SP. 1",
          "away": "U.S. VIC LE COMTE 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460673_2_1_4_2",
@@ -1693,12 +1693,12 @@
         {
          "home": "C.S. PONT DU CHATEAU 1",
          "away": "A. S. CLERMONT SAINT JACQUES FOOT 2",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460673_2_3_5_1",
@@ -1765,5 +1765,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T14:23:25Z"
+ "updated_at": "2026-11-28T14:46:02Z"
 }

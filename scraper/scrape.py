@@ -1950,19 +1950,31 @@ def dept_map(depts: dict, site_names) -> dict:
 EPREUVES_BASE = "https://epreuves.fff.fr/api/fal/cdg/21"
 
 
+EPREUVES_UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+               "Chrome/124.0 Safari/537.36")
+_EPREUVE_BROWSER = None   # navigateur de secours, créé à la première défaillance
+import atexit
+atexit.register(lambda: _EPREUVE_BROWSER and _EPREUVE_BROWSER.close())
+
+
 def epreuves_get(session: requests.Session, url: str) -> dict:
-    """Appel à epreuves.fff.fr ; le site renvoie parfois 503 (surcharge) : on réessaie après une pause."""
-    last = None
-    for essai in range(4):
-        r = session.get(url, timeout=12, headers={"Accept": "application/json"})
-        if r.status_code in (429, 502, 503, 504):
-            last = r
-            time.sleep(2 * (essai + 1))
-            continue
-        r.raise_for_status()
-        return r.json()
-    last.raise_for_status()
-    raise RuntimeError(f"HTTP {last.status_code} pour {url}")
+    """Appel à epreuves.fff.fr. Essai direct avec des en-têtes de navigateur ; si le site refuse ou ne répond pas,
+    on passe par Chromium (même requête que la page du site) avant de renoncer."""
+    global _EPREUVE_BROWSER
+    headers = {"Accept": "application/json, text/plain, */*", "Referer": "https://epreuves.fff.fr/",
+               "User-Agent": EPREUVES_UA, "Accept-Language": "fr-FR,fr;q=0.9"}
+    try:
+        r = session.get(url, timeout=12, headers=headers)
+        if r.status_code == 200:
+            return r.json()
+        raise RuntimeError(f"HTTP {r.status_code}")
+    except Exception as direct_err:
+        if _EPREUVE_BROWSER is None:
+            _EPREUVE_BROWSER = Fetcher("browser")
+        try:
+            return json.loads(_EPREUVE_BROWSER.bytes(url).decode("utf-8"))
+        except Exception as e:
+            raise RuntimeError(f"{direct_err} / navigateur : {str(e)[:100]}")
 
 
 def epreuves_months(today: datetime, back: int = 1, ahead: int = 2) -> list[str]:
@@ -2018,30 +2030,32 @@ def sync_epreuves_category(session: requests.Session, cat: dict, ts: str, phase1
     print(f"  {cat['label']} : lecture de l'épreuve {ep} sur epreuves.fff.fr"
           f"{' (phase 1 incluse)' if phase1 else ' (phase 1 figée, non relue)'}…", flush=True)
     clubs = [c["clNo"] for c in epreuves_get(session, f"{EPREUVES_BASE}/clubs").get("member", []) if c.get("clNo")]
-    mois_list = epreuves_months(paris_now(), back=4 if phase1 else 0, ahead=2)   # reconstruction : depuis septembre
+    mois_list = epreuves_months(paris_now(), back=4 if phase1 else 0, ahead=1)   # régulier : mois en cours et suivant
     jobs = [(mois, cl) for mois in mois_list for cl in clubs]
     sites: dict[tuple, dict] = {}
     echecs = 0
 
     def lire(job):
         mois, cl = job
+        time.sleep(0.3)   # pause entre requêtes
         try:
             return job, epreuves_get(session, f"{EPREUVES_BASE}/club/{cl}/epreuve/{ep}/sites?mois={mois}")
         except Exception as e:
-            print(f"  ! {mois} club {cl} : {e}", file=sys.stderr)
+            print(f"  ! {mois} club {cl} : {str(e)[:120]}", file=sys.stderr)
             return job, None
 
-    # lecture en parallèle (4 requêtes à la fois : le site n'aime pas trop de requêtes simultanées)
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    # lecture en parallèle, peu de requêtes à la fois. En cas d'échecs, on continue avec ce qui a été lu :
+    # on n'efface jamais un plateau archivé à cause d'une lecture incomplète.
+    with ThreadPoolExecutor(max_workers=1) as pool:   # un seul à la fois : le navigateur de secours est séquentiel
         for job, res in pool.map(lire, jobs):
             if res is None:
                 echecs += 1
-                if echecs >= 30:
-                    raise RuntimeError("epreuves.fff.fr ne répond plus (trop d'échecs) : lecture arrêtée")
                 continue
             for s_ in res.get("epreuve", {}).get("sites", []):
                 sites.setdefault((s_["poNo"], s_["joNo"], s_["siNo"]), s_)
     print(f"    {len(jobs) - echecs}/{len(jobs)} lectures réussies, {len(sites)} plateau(x) trouvé(s)", flush=True)
+    if echecs > len(jobs) // 2:
+        print("  ! epreuves.fff.fr répond mal : lecture partielle, les plateaux déjà archivés sont conservés", file=sys.stderr)
 
     dates_po: dict[int, dict[int, str]] = {}
     for (po, jo, _si), s_ in sites.items():
@@ -2064,7 +2078,7 @@ def sync_epreuves_category(session: requests.Session, cat: dict, ts: str, phase1
         club0 = next((e["club"]["clNo"] for e in s_["equipes"] if e.get("club")), None)
         return item, epreuves_get(session, f"{EPREUVES_BASE}/club/{club0}/epreuve/{ep}/poule/{po}/journee/{jo}/site/{si}").get("site", {})
 
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=1) as pool:
         results = list(pool.map(lambda it: _safe(detail, it), todo))
     for res in results:
         if res is None:

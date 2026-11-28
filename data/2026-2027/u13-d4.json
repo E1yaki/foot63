@@ -257,12 +257,12 @@
         {
          "home": "DOMES SANCY FOOT 1",
          "away": "U.S. LES MARTRES DE VEYRE 2",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460676_2_1_5_1",
@@ -511,12 +511,12 @@
         {
          "home": "GROUPEMENT DE L'AUZON 2",
          "away": "C.S. PONT DU CHATEAU 3",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 4
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460676_2_2_4_2",
@@ -531,12 +531,12 @@
         {
          "home": "PERIGNAT F.C. 1",
          "away": "U.S. VAL DE COUZE CHAMBON 1",
-         "hs": null,
-         "as": null
+         "hs": 6,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460676_2_2_4_3",
@@ -551,12 +551,12 @@
         {
          "home": "F.C. CHAMALIERES 2",
          "away": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460676_2_2_5_2",
@@ -841,12 +841,12 @@
         {
          "home": "DOMES SANCY FOOT 2",
          "away": "U.S. MOZAC 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 7
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460676_2_3_5_1",
@@ -1135,12 +1135,12 @@
         {
          "home": "LEMPDES SP. 2",
          "away": "U.S. MOZAC 2",
-         "hs": null,
-         "as": null
+         "hs": 8,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460676_2_4_4_2",
@@ -1175,12 +1175,12 @@
         {
          "home": "F.C. LEZOUX 2",
          "away": "GJ SCB FOOT 3",
-         "hs": null,
-         "as": null
+         "hs": 7,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460676_2_4_5_1",
@@ -1247,5 +1247,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T14:23:25Z"
+ "updated_at": "2026-11-28T14:46:02Z"
 }

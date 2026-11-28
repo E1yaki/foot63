@@ -22,8 +22,8 @@
   {
    "home": "GROUPEMENT DE L'AUZON 2",
    "away": "C.S. PONT DU CHATEAU 3",
-   "hs": null,
-   "as": null
+   "hs": 4,
+   "as": 4
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-11-28T14:34:07Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T14:46:02Z",
+ "last_change": "2026-11-28T14:46:02Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -44,6 +44,19 @@
      "away": "C.S. PONT DU CHATEAU 3",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-28T14:46:02Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE JEAN JAURÈS 2, 99 avenue de l'Auzon, LE CENDRE",
+   "matchs": [
+    {
+     "home": "GROUPEMENT DE L'AUZON 2",
+     "away": "C.S. PONT DU CHATEAU 3",
+     "hs": 4,
+     "as": 4
     }
    ]
   }

@@ -22,8 +22,8 @@
   {
    "home": "F.C. NORD COMBRAILLE 2",
    "away": "F.C. CHAMALIERES 3",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 4
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-27T13:25:23Z",
- "last_seen": "2026-11-28T14:34:07Z",
- "last_change": "2026-11-27T13:25:23Z",
+ "last_seen": "2026-11-28T14:46:02Z",
+ "last_change": "2026-11-28T14:46:02Z",
  "history": [
   {
    "ts": "2026-11-27T13:25:23Z",
@@ -44,6 +44,19 @@
      "away": "F.C. CHAMALIERES 3",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-28T14:46:02Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "F.C. NORD COMBRAILLE 2",
+     "away": "F.C. CHAMALIERES 3",
+     "hs": 1,
+     "as": 4
     }
    ]
   }

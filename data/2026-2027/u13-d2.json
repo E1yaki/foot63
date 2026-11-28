@@ -1524,12 +1524,12 @@
         {
          "home": "VAL DE SIOULE FOOT 1",
          "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-         "hs": null,
-         "as": null
+         "hs": 11,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460674_2_1_4_3",
@@ -1778,12 +1778,12 @@
         {
          "home": "GJ SCB FOOT 2",
          "away": "S.A. THIERNOIS 2",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 7
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460674_2_2_4_2",
@@ -1818,12 +1818,12 @@
         {
          "home": "GROUPEMENT FORMATEUR LIMAGNE 1",
          "away": "U.S. COURPIEROISE 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460674_2_2_5_1",
@@ -2128,12 +2128,12 @@
         {
          "home": "F.C. LEZOUX 1",
          "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 5
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-27T13:25:23Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460674_2_3_4_3",
@@ -2398,12 +2398,12 @@
         {
          "home": "CEBAZAT SP. 1",
          "away": "HAUTE COMBRAILLE FOOT 1",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460674_2_4_4_2",
@@ -2510,5 +2510,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T14:23:25Z"
+ "updated_at": "2026-11-28T14:46:02Z"
 }

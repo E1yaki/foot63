@@ -208,12 +208,12 @@
         {
          "home": "F.C. AUBIEROIS 2",
          "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-24T12:38:15Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460677_2_1_4_3",
@@ -518,12 +518,12 @@
         {
          "home": "A.S. ROMAGNAT 1",
          "away": "C.O. VEYRE MONTON 2",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460677_2_2_4_3",
@@ -538,12 +538,12 @@
         {
          "home": "VAL DE SIOULE FOOT 2",
          "away": "U.S. VIC LE COMTE 3",
-         "hs": null,
-         "as": null
+         "hs": 7,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460677_2_2_5_1",
@@ -832,12 +832,12 @@
         {
          "home": "F.C. NORD COMBRAILLE 2",
          "away": "F.C. CHAMALIERES 3",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 4
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-27T13:25:23Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460677_2_3_4_2",
@@ -1146,12 +1146,12 @@
         {
          "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
          "away": "U.S. COURPIEROISE 2",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 6
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460677_2_4_4_2",
@@ -1186,12 +1186,12 @@
         {
          "home": "AULNAT SP. 3",
          "away": "U.S. MENETROL 1",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 4
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460677_2_4_5_1",
@@ -1456,12 +1456,12 @@
         {
          "home": "CEBAZAT SP. 2",
          "away": "R. S. LUZILLAT CHARNAT VINZELLES 1",
-         "hs": null,
-         "as": null
+         "hs": 10,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460677_2_5_4_2",
@@ -1476,12 +1476,12 @@
         {
          "home": "F.C. BLANZAT 2",
          "away": "C.S. DE VOLVIC 2",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T14:46:02Z"
       },
       {
        "id": "cup460677_2_5_5_1",
@@ -1862,5 +1862,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T14:23:25Z"
+ "updated_at": "2026-11-28T14:46:02Z"
 }
