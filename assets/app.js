@@ -367,9 +367,10 @@
           return X.worstPos < T.bestPos || (X.worstPos === T.bestPos && X.minF > T.maxF);
         };
         subRows.forEach(t => {
-          const others = subRows.filter(x => x !== t);
-          const worstRank = 1 + others.filter(x => canAbove(x, t)).length;
-          const bestRank = 1 + others.filter(x => mustAbove(x, t)).length;
+          // rang de division : calcul par rang de poule (une équipe classée à la place p de sa poule
+          // occupe au pire le rang Chi[p], au mieux le rang Clo[p-1]+1)
+          const worstRank = Chi[t.worstPos] ?? subRows.length;
+          const bestRank = (Clo[Math.min(t.bestPos - 1, maxQ)] ?? 0) + 1;
           const tier = tiers.find(x => t._brk >= x.from && t._brk <= x.to);
           if (!tier) return;
           t.tier = tier;
@@ -1415,7 +1416,7 @@
   }
 
   async function init() {
-    console.info('[Foot animation 63] version app 2026-10-25');
+    console.info('[Foot animation 63] version app 2026-10-26');
     applyTheme();
     $('#theme-btn').addEventListener('click', toggleTheme);
     prepare(await loadData());
