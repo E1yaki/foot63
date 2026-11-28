@@ -1,0 +1,64 @@
+{
+ "id": "cup460674_2_4_3_2",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-21T13:30",
+ "heure_connue": true,
+ "lieu": "STADE MUNICIPAL, LE PUY MAURY, CONDAT EN COMBRAILLE",
+ "organisateur": "",
+ "equipes": [
+  "F.C. RIOMOIS 3",
+  "HAUTE COMBRAILLE FOOT 1"
+ ],
+ "logos": {
+  "HAUTE COMBRAILLE FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC580473.jpg",
+  "F.C. RIOMOIS 3": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg"
+ },
+ "matchs": [
+  {
+   "home": "HAUTE COMBRAILLE FOOT 1",
+   "away": "F.C. RIOMOIS 3",
+   "hs": 0,
+   "as": 4
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T13:30",
+   "lieu": "STADE MUNICIPAL, LE PUY MAURY, CONDAT EN COMBRAILLE",
+   "matchs": [
+    {
+     "home": "HAUTE COMBRAILLE FOOT 1",
+     "away": "F.C. RIOMOIS 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T13:30",
+   "lieu": "STADE MUNICIPAL, LE PUY MAURY, CONDAT EN COMBRAILLE",
+   "matchs": [
+    {
+     "home": "HAUTE COMBRAILLE FOOT 1",
+     "away": "F.C. RIOMOIS 3",
+     "hs": 0,
+     "as": 4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "id": "cup460674_2_3_1",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-07T14:00",
+ "heure_connue": true,
+ "lieu": "STADE CAMILLE LECLANCHÉ N°1, 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "A. S. CLERMONT SAINT JACQUES FOOT 1",
+  "A.S. ROYAT A.C. 2",
+  "CLERMONT FOOT 63 3",
+  "F. C. CLERMONT METROPOLE 2",
+  "F.C. LEZOUX 1",
+  "S.A. THIERNOIS 3"
+ ],
+ "logos": {
+  "S.A. THIERNOIS 3": "https://cdn-transverse.azureedge.net/phlogos/BC508776.jpg",
+  "A.S. ROYAT A.C. 2": "https://cdn-transverse.azureedge.net/phlogos/BC524117.jpg",
+  "F. C. CLERMONT METROPOLE 2": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
+  "A. S. CLERMONT SAINT JACQUES FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC525985.jpg",
+  "CLERMONT FOOT 63 3": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg",
+  "F.C. LEZOUX 1": "https://cdn-transverse.azureedge.net/phlogos/BC517723.jpg"
+ },
+ "matchs": [
+  {
+   "home": "CLERMONT FOOT 63 3",
+   "away": "F.C. LEZOUX 1",
+   "hs": 12,
+   "as": 0
+  },
+  {
+   "home": "S.A. THIERNOIS 3",
+   "away": "A.S. ROYAT A.C. 2",
+   "hs": 4,
+   "as": 8
+  },
+  {
+   "home": "F. C. CLERMONT METROPOLE 2",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+   "hs": 0,
+   "as": 7
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-31T13:07:39Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-08T18:24:12Z",
+ "history": [
+  {
+   "ts": "2026-10-31T13:07:39Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°1, 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "S.A. THIERNOIS 3",
+     "away": "A.S. ROYAT A.C. 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F. C. CLERMONT METROPOLE 2",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "CLERMONT FOOT 63 3",
+     "away": "F.C. LEZOUX 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T15:12:20Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°1, 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "S.A. THIERNOIS 3",
+     "away": "A.S. ROYAT A.C. 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F. C. CLERMONT METROPOLE 2",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "hs": 0,
+     "as": 7
+    },
+    {
+     "home": "CLERMONT FOOT 63 3",
+     "away": "F.C. LEZOUX 1",
+     "hs": 12,
+     "as": 0
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-08T18:24:12Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°1, 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "S.A. THIERNOIS 3",
+     "away": "A.S. ROYAT A.C. 2",
+     "hs": 4,
+     "as": 8
+    },
+    {
+     "home": "F. C. CLERMONT METROPOLE 2",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "hs": 0,
+     "as": 7
+    },
+    {
+     "home": "CLERMONT FOOT 63 3",
+     "away": "F.C. LEZOUX 1",
+     "hs": 12,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

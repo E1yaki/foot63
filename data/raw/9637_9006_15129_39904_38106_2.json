@@ -1,0 +1,126 @@
+{
+ "id": "9637_9006_15129_39904_38106_2",
+ "cat": "u13-d1",
+ "cat_label": "U13 D1",
+ "phase": 1,
+ "phase_label": "Phase 1",
+ "poule": "B",
+ "poule_label": "Poule B",
+ "start": "2026-10-10T10:00",
+ "lieu": "COURNON D AUVERGNE - PLAINE DE JEUX 2",
+ "organisateur": "COURNON FC",
+ "equipes": [
+  "A.S. ROYAT A.C. 1",
+  "GJ SCB FOOT 1",
+  "F.C. COURNON D AUVERGNE 1"
+ ],
+ "logos": {
+  "A.S. ROYAT A.C. 1": "logos/BC524117.jpg",
+  "GJ SCB FOOT 1": "logos/BC560516.jpg",
+  "F.C. COURNON D AUVERGNE 1": "logos/BC547699.jpg"
+ },
+ "matchs": [
+  {
+   "home": "A.S. ROYAT A.C. 1",
+   "away": "F.C. COURNON D AUVERGNE 1",
+   "hs": 0,
+   "as": 6
+  },
+  {
+   "home": "A.S. ROYAT A.C. 1",
+   "away": "GJ SCB FOOT 1",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "home": "GJ SCB FOOT 1",
+   "away": "F.C. COURNON D AUVERGNE 1",
+   "hs": 0,
+   "as": 1
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "first_seen": "2026-09-20T18:03:12Z",
+ "last_seen": "2026-10-31T14:47:38Z",
+ "last_change": "2026-10-13T06:12:50Z",
+ "history": [
+  {
+   "ts": "2026-09-20T18:03:12Z",
+   "start": "2026-10-10T14:00",
+   "lieu": "COURNON D AUVERGNE - PLAINE DE JEUX 2",
+   "matchs": [
+    {
+     "home": "A.S. ROYAT A.C. 1",
+     "away": "GJ SCB FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A.S. ROYAT A.C. 1",
+     "away": "F.C. COURNON D AUVERGNE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "GJ SCB FOOT 1",
+     "away": "F.C. COURNON D AUVERGNE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-11T10:08:54Z",
+   "start": "2026-10-10T10:00",
+   "lieu": "COURNON D AUVERGNE - PLAINE DE JEUX 2",
+   "matchs": [
+    {
+     "home": "A.S. ROYAT A.C. 1",
+     "away": "GJ SCB FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A.S. ROYAT A.C. 1",
+     "away": "F.C. COURNON D AUVERGNE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "GJ SCB FOOT 1",
+     "away": "F.C. COURNON D AUVERGNE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-13T06:12:50Z",
+   "start": "2026-10-10T10:00",
+   "lieu": "COURNON D AUVERGNE - PLAINE DE JEUX 2",
+   "matchs": [
+    {
+     "home": "A.S. ROYAT A.C. 1",
+     "away": "F.C. COURNON D AUVERGNE 1",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "home": "A.S. ROYAT A.C. 1",
+     "away": "GJ SCB FOOT 1",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "GJ SCB FOOT 1",
+     "away": "F.C. COURNON D AUVERGNE 1",
+     "hs": 0,
+     "as": 1
+    }
+   ]
+  }
+ ],
+ "glyph_fps": [],
+ "mini": {}
+}

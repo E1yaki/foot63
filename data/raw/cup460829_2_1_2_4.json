@@ -1,0 +1,51 @@
+{
+ "id": "cup460829_2_1_2_4",
+ "cat": "u13-criterium",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE UNIQUE",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "STADE GABRIEL MONTPIED 5, 19 RUE ADRIEN MABRUT, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "AC. S.  MOULINS FOOTBALL 1",
+  "CLERMONT FOOT 63 2"
+ ],
+ "logos": {
+  "CLERMONT FOOT 63 1": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg",
+  "AC. S.  MOULINS FOOTBALL 1": "https://cdn-transverse.azureedge.net/phlogos/BC581843.jpg"
+ },
+ "matchs": [
+  {
+   "home": "CLERMONT FOOT 63 2",
+   "away": "AC. S.  MOULINS FOOTBALL 1",
+   "hs": 2,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "STADE GABRIEL MONTPIED 5, 19 RUE ADRIEN MABRUT, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "CLERMONT FOOT 63 2",
+     "away": "AC. S.  MOULINS FOOTBALL 1",
+     "hs": 2,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

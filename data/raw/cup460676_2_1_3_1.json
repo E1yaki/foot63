@@ -1,0 +1,64 @@
+{
+ "id": "cup460676_2_1_3_1",
+ "cat": "u13-d4",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MUNICIPAL, AVENUE DES ACACIAS, VERTAIZON",
+ "organisateur": "",
+ "equipes": [
+  "F.C. PLAUZAT-CHAMPEIX 1",
+  "FOOTBALL CLUB PUY DE MUR 2"
+ ],
+ "logos": {
+  "FOOTBALL CLUB PUY DE MUR 2": "https://cdn-transverse.azureedge.net/phlogos/BC564682.jpg",
+  "F.C. PLAUZAT-CHAMPEIX 1": "https://cdn-transverse.azureedge.net/phlogos/BC529886.jpg"
+ },
+ "matchs": [
+  {
+   "home": "FOOTBALL CLUB PUY DE MUR 2",
+   "away": "F.C. PLAUZAT-CHAMPEIX 1",
+   "hs": 1,
+   "as": 12
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MUNICIPAL, AVENUE DES ACACIAS, VERTAIZON",
+   "matchs": [
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 2",
+     "away": "F.C. PLAUZAT-CHAMPEIX 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MUNICIPAL, AVENUE DES ACACIAS, VERTAIZON",
+   "matchs": [
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 2",
+     "away": "F.C. PLAUZAT-CHAMPEIX 1",
+     "hs": 1,
+     "as": 12
+    }
+   ]
+  }
+ ]
+}

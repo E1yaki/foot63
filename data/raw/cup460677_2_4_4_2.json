@@ -1,0 +1,51 @@
+{
+ "id": "cup460677_2_4_4_2",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-28T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MUNICIPAL, CHAMP POINTU, BLOT L EGLISE",
+ "organisateur": "",
+ "equipes": [
+  "ENTENTE CHARBLOT 1",
+  "UNION SPORTIVE BASSIN MINIER 2"
+ ],
+ "logos": {
+  "ENTENTE CHARBLOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC582290.jpg",
+  "UNION SPORTIVE BASSIN MINIER 2": "https://cdn-transverse.azureedge.net/phlogos/BC560477.jpg"
+ },
+ "matchs": [
+  {
+   "home": "ENTENTE CHARBLOT 1",
+   "away": "UNION SPORTIVE BASSIN MINIER 2",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE MUNICIPAL, CHAMP POINTU, BLOT L EGLISE",
+   "matchs": [
+    {
+     "home": "ENTENTE CHARBLOT 1",
+     "away": "UNION SPORTIVE BASSIN MINIER 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

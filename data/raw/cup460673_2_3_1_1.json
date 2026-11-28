@@ -1,0 +1,51 @@
+{
+ "id": "cup460673_2_3_1_1",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-07T13:15",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "C.S. PONT DU CHATEAU 1",
+  "ECUREUILS FRANC ROSIER 1"
+ ],
+ "logos": {
+  "ECUREUILS FRANC ROSIER 1": "https://cdn-transverse.azureedge.net/phlogos/BC526932.jpg",
+  "C.S. PONT DU CHATEAU 1": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg"
+ },
+ "matchs": [
+  {
+   "home": "ECUREUILS FRANC ROSIER 1",
+   "away": "C.S. PONT DU CHATEAU 1",
+   "hs": 2,
+   "as": 1
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-07T13:15",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "ECUREUILS FRANC ROSIER 1",
+     "away": "C.S. PONT DU CHATEAU 1",
+     "hs": 2,
+     "as": 1
+    }
+   ]
+  }
+ ]
+}

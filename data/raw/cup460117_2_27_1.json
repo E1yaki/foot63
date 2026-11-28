@@ -1,0 +1,127 @@
+{
+ "id": "cup460117_2_27_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "27",
+ "poule_label": "POULE 27",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "STADE ANDRÉ BOSTE 1, 128 ROUTE D'AMBERT, VIC LE COMTE",
+ "organisateur": "",
+ "equipes": [
+  "F. C. CLERMONT METROPOLE 2",
+  "U.S. VIC LE COMTE 1",
+  "UNION SPORTIVE BASSIN MINIER 1"
+ ],
+ "logos": {
+  "F. C. CLERMONT METROPOLE 2": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
+  "UNION SPORTIVE BASSIN MINIER 1": "https://cdn-transverse.azureedge.net/phlogos/BC560477.jpg",
+  "U.S. VIC LE COMTE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506559.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F. C. CLERMONT METROPOLE 2",
+   "away": "UNION SPORTIVE BASSIN MINIER 1",
+   "hs": 2,
+   "as": 2
+  },
+  {
+   "home": "F. C. CLERMONT METROPOLE 2",
+   "away": "U.S. VIC LE COMTE 1",
+   "hs": 1,
+   "as": 6
+  },
+  {
+   "home": "UNION SPORTIVE BASSIN MINIER 1",
+   "away": "U.S. VIC LE COMTE 1",
+   "hs": 1,
+   "as": 7
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-19T16:11:33Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE ANDRÉ BOSTE 1, 128 ROUTE D'AMBERT, VIC LE COMTE",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 2",
+     "away": "UNION SPORTIVE BASSIN MINIER 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F. C. CLERMONT METROPOLE 2",
+     "away": "U.S. VIC LE COMTE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "UNION SPORTIVE BASSIN MINIER 1",
+     "away": "U.S. VIC LE COMTE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-18T11:29:37Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE ANDRÉ BOSTE 1, 128 ROUTE D'AMBERT, VIC LE COMTE",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 2",
+     "away": "UNION SPORTIVE BASSIN MINIER 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F. C. CLERMONT METROPOLE 2",
+     "away": "U.S. VIC LE COMTE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "UNION SPORTIVE BASSIN MINIER 1",
+     "away": "U.S. VIC LE COMTE 1",
+     "hs": 1,
+     "as": 5
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-19T16:11:33Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE ANDRÉ BOSTE 1, 128 ROUTE D'AMBERT, VIC LE COMTE",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 2",
+     "away": "UNION SPORTIVE BASSIN MINIER 1",
+     "hs": 2,
+     "as": 2
+    },
+    {
+     "home": "F. C. CLERMONT METROPOLE 2",
+     "away": "U.S. VIC LE COMTE 1",
+     "hs": 1,
+     "as": 6
+    },
+    {
+     "home": "UNION SPORTIVE BASSIN MINIER 1",
+     "away": "U.S. VIC LE COMTE 1",
+     "hs": 1,
+     "as": 7
+    }
+   ]
+  }
+ ]
+}

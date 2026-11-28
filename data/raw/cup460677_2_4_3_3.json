@@ -1,0 +1,64 @@
+{
+ "id": "cup460677_2_4_3_3",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, AULNAT",
+ "organisateur": "",
+ "equipes": [
+  "AULNAT SP. 3",
+  "GROUPEMENT FORMATEUR LIMAGNE 2"
+ ],
+ "logos": {
+  "AULNAT SP. 3": "https://cdn-transverse.azureedge.net/phlogos/BC521920.jpg",
+  "GROUPEMENT FORMATEUR LIMAGNE 2": "https://cdn-transverse.azureedge.net/phlogos/BC554404.jpg"
+ },
+ "matchs": [
+  {
+   "home": "AULNAT SP. 3",
+   "away": "GROUPEMENT FORMATEUR LIMAGNE 2",
+   "hs": 0,
+   "as": 6
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, AULNAT",
+   "matchs": [
+    {
+     "home": "AULNAT SP. 3",
+     "away": "GROUPEMENT FORMATEUR LIMAGNE 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, AULNAT",
+   "matchs": [
+    {
+     "home": "AULNAT SP. 3",
+     "away": "GROUPEMENT FORMATEUR LIMAGNE 2",
+     "hs": 0,
+     "as": 6
+    }
+   ]
+  }
+ ]
+}

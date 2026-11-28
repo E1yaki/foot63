@@ -1,0 +1,64 @@
+{
+ "id": "cup460675_2_3_3_2",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MUNICIPAL 1, ROUTE DE VICHY, MARINGUES",
+ "organisateur": "",
+ "equipes": [
+  "CLERMONT FOOT 63 4",
+  "U.S. MARINGUOISE 1"
+ ],
+ "logos": {
+  "U.S. MARINGUOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506518.jpg",
+  "CLERMONT FOOT 63 4": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. MARINGUOISE 1",
+   "away": "CLERMONT FOOT 63 4",
+   "hs": 2,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MUNICIPAL 1, ROUTE DE VICHY, MARINGUES",
+   "matchs": [
+    {
+     "home": "U.S. MARINGUOISE 1",
+     "away": "CLERMONT FOOT 63 4",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MUNICIPAL 1, ROUTE DE VICHY, MARINGUES",
+   "matchs": [
+    {
+     "home": "U.S. MARINGUOISE 1",
+     "away": "CLERMONT FOOT 63 4",
+     "hs": 2,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

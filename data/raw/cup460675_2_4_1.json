@@ -1,0 +1,108 @@
+{
+ "id": "cup460675_2_4_1",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-07T13:15",
+ "heure_connue": true,
+ "lieu": "STADE ROGER ROUSSEAU, RUE DU KSP LAVAL, YOUX",
+ "organisateur": "",
+ "equipes": [
+  "C.S. PONT DU CHATEAU 2",
+  "ECUREUILS FRANC ROSIER 2",
+  "F.C. NORD COMBRAILLE 1",
+  "F.C. NORD LIMAGNE 1",
+  "FOOTBALL CLUB GERZAT 1",
+  "U.S. ST GERVAISIENNE 1"
+ ],
+ "logos": {
+  "ECUREUILS FRANC ROSIER 2": "https://cdn-transverse.azureedge.net/phlogos/BC526932.jpg",
+  "C.S. PONT DU CHATEAU 2": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg",
+  "U.S. ST GERVAISIENNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC514515.jpg",
+  "FOOTBALL CLUB GERZAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC564880.jpg",
+  "F.C. NORD COMBRAILLE 1": "https://cdn-transverse.azureedge.net/phlogos/BC547675.jpg",
+  "F.C. NORD LIMAGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC563628.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. NORD COMBRAILLE 1",
+   "away": "F.C. NORD LIMAGNE 1",
+   "hs": 1,
+   "as": 7
+  },
+  {
+   "home": "ECUREUILS FRANC ROSIER 2",
+   "away": "C.S. PONT DU CHATEAU 2",
+   "hs": 0,
+   "as": 3
+  },
+  {
+   "home": "U.S. ST GERVAISIENNE 1",
+   "away": "FOOTBALL CLUB GERZAT 1",
+   "hs": 4,
+   "as": 4
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-31T13:07:39Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-07T15:12:20Z",
+ "history": [
+  {
+   "ts": "2026-10-31T13:07:39Z",
+   "start": "2026-11-07T13:15",
+   "lieu": "STADE ROGER ROUSSEAU, RUE DU KSP LAVAL, YOUX",
+   "matchs": [
+    {
+     "home": "ECUREUILS FRANC ROSIER 2",
+     "away": "C.S. PONT DU CHATEAU 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. ST GERVAISIENNE 1",
+     "away": "FOOTBALL CLUB GERZAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. NORD COMBRAILLE 1",
+     "away": "F.C. NORD LIMAGNE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T15:12:20Z",
+   "start": "2026-11-07T13:15",
+   "lieu": "STADE ROGER ROUSSEAU, RUE DU KSP LAVAL, YOUX",
+   "matchs": [
+    {
+     "home": "ECUREUILS FRANC ROSIER 2",
+     "away": "C.S. PONT DU CHATEAU 2",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "home": "U.S. ST GERVAISIENNE 1",
+     "away": "FOOTBALL CLUB GERZAT 1",
+     "hs": 4,
+     "as": 4
+    },
+    {
+     "home": "F.C. NORD COMBRAILLE 1",
+     "away": "F.C. NORD LIMAGNE 1",
+     "hs": 1,
+     "as": 7
+    }
+   ]
+  }
+ ]
+}

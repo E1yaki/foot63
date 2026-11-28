@@ -1,0 +1,120 @@
+{
+ "id": "ep9634_46286_4_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "12",
+ "poule_label": "Poule 12",
+ "start": "2026-12-05T10:00",
+ "heure_connue": true,
+ "lieu": "STADE COLONEL BOUTET, 59 RUE DU RESSORT, TERRAIN ECUREUILS FRANC ROSIER, 63100 CLERMONT FERRAND",
+ "organisateur": "ECUREUILS FRANC ROSIER",
+ "equipes": [
+  "ECUREUILS FRANC ROSIER 2",
+  "ECUREUILS FRANC ROSIER 3",
+  "ESP. CEYRATOISE 2",
+  "F.C. AUBIEROIS 2",
+  "F.C. AUBIEROIS 3",
+  "U. J. CLERMONTOISE 1"
+ ],
+ "logos": {
+  "U. J. CLERMONTOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC590198.jpg",
+  "ESP. CEYRATOISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC529030.jpg",
+  "ECUREUILS FRANC ROSIER 2": "https://cdn-transverse.azureedge.net/phlogos/BC526932.jpg",
+  "F.C. AUBIEROIS 2": "https://cdn-transverse.azureedge.net/phlogos/BC533145.jpg",
+  "ECUREUILS FRANC ROSIER 3": "https://cdn-transverse.azureedge.net/phlogos/BC526932.jpg",
+  "F.C. AUBIEROIS 3": "https://cdn-transverse.azureedge.net/phlogos/BC533145.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. AUBIEROIS 2",
+   "away": "ECUREUILS FRANC ROSIER 2",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "F.C. AUBIEROIS 3",
+   "away": "ESP. CEYRATOISE 2",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "ECUREUILS FRANC ROSIER 3",
+   "away": "U. J. CLERMONTOISE 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "ECUREUILS FRANC ROSIER 2",
+   "away": "ESP. CEYRATOISE 2",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "F.C. AUBIEROIS 3",
+   "away": "U. J. CLERMONTOISE 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "F.C. AUBIEROIS 2",
+   "away": "ECUREUILS FRANC ROSIER 3",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-20T08:51:29Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "STADE COLONEL BOUTET, 59 RUE DU RESSORT, TERRAIN ECUREUILS FRANC ROSIER, 63100 CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "F.C. AUBIEROIS 2",
+     "away": "ECUREUILS FRANC ROSIER 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. AUBIEROIS 3",
+     "away": "ESP. CEYRATOISE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "ECUREUILS FRANC ROSIER 3",
+     "away": "U. J. CLERMONTOISE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "ECUREUILS FRANC ROSIER 2",
+     "away": "ESP. CEYRATOISE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. AUBIEROIS 3",
+     "away": "U. J. CLERMONTOISE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. AUBIEROIS 2",
+     "away": "ECUREUILS FRANC ROSIER 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

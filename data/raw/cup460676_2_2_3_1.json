@@ -1,0 +1,64 @@
+{
+ "id": "cup460676_2_2_3_1",
+ "cat": "u13-d4",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-21T13:15",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "F.C. CHAMALIERES 2",
+  "PERIGNAT F.C. 1"
+ ],
+ "logos": {
+  "PERIGNAT F.C. 1": "https://cdn-transverse.azureedge.net/phlogos/BC546837.jpg",
+  "F.C. CHAMALIERES 2": "https://cdn-transverse.azureedge.net/phlogos/BC520923.jpg"
+ },
+ "matchs": [
+  {
+   "home": "PERIGNAT F.C. 1",
+   "away": "F.C. CHAMALIERES 2",
+   "hs": 6,
+   "as": 2
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T13:15",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "PERIGNAT F.C. 1",
+     "away": "F.C. CHAMALIERES 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T13:15",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "PERIGNAT F.C. 1",
+     "away": "F.C. CHAMALIERES 2",
+     "hs": 6,
+     "as": 2
+    }
+   ]
+  }
+ ]
+}

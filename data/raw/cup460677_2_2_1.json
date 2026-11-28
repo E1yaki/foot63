@@ -1,0 +1,182 @@
+{
+ "id": "cup460677_2_2_1",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-07T14:00",
+ "heure_connue": true,
+ "lieu": "Stade Les BruyereS, LES BRUYERES Lieu Dit Montfermy, MONTFERMY",
+ "organisateur": "",
+ "equipes": [
+  "?",
+  "A.S. ROMAGNAT 1",
+  "C.O. VEYRE MONTON 2",
+  "F.C. AYDAT 1",
+  "U.S. VIC LE COMTE 3",
+  "VAL DE SIOULE FOOT 2"
+ ],
+ "logos": {
+  "U.S. VIC LE COMTE 3": "https://cdn-transverse.azureedge.net/phlogos/BC506559.jpg",
+  "F.C. AYDAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC524678.jpg",
+  "A.S. ROMAGNAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC516330.jpg",
+  "VAL DE SIOULE FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC582409.jpg",
+  "C.O. VEYRE MONTON 2": "https://cdn-transverse.azureedge.net/phlogos/BC532169.jpg"
+ },
+ "matchs": [
+  {
+   "home": "VAL DE SIOULE FOOT 2",
+   "away": "C.O. VEYRE MONTON 2",
+   "hs": 2,
+   "as": 11
+  },
+  {
+   "home": "U.S. VIC LE COMTE 3",
+   "away": "F.C. AYDAT 1",
+   "hs": 7,
+   "as": 0
+  },
+  {
+   "home": "?",
+   "away": "A.S. ROMAGNAT 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-31T13:07:39Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-14T14:14:10Z",
+ "history": [
+  {
+   "ts": "2026-10-31T13:07:39Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "STADE MUNICIPAL, RUE DU STADE, BROMONT LAMOTHE",
+   "matchs": [
+    {
+     "home": "U.S. VIC LE COMTE 3",
+     "away": "F.C. AYDAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "?",
+     "away": "A.S. ROMAGNAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "VAL DE SIOULE FOOT 2",
+     "away": "C.O. VEYRE MONTON 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-06T14:52:28Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "Stade Les BruyereS, LES BRUYERES Lieu Dit Montfermy, MONTFERMY",
+   "matchs": [
+    {
+     "home": "U.S. VIC LE COMTE 3",
+     "away": "F.C. AYDAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "?",
+     "away": "A.S. ROMAGNAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "VAL DE SIOULE FOOT 2",
+     "away": "C.O. VEYRE MONTON 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T15:12:20Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "Stade Les BruyereS, LES BRUYERES Lieu Dit Montfermy, MONTFERMY",
+   "matchs": [
+    {
+     "home": "U.S. VIC LE COMTE 3",
+     "away": "F.C. AYDAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "?",
+     "away": "A.S. ROMAGNAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "VAL DE SIOULE FOOT 2",
+     "away": "C.O. VEYRE MONTON 2",
+     "hs": 2,
+     "as": 11
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-09T12:42:55Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "Stade Les BruyereS, LES BRUYERES Lieu Dit Montfermy, MONTFERMY",
+   "matchs": [
+    {
+     "home": "U.S. VIC LE COMTE 3",
+     "away": "F.C. AYDAT 1",
+     "hs": 7,
+     "as": 3
+    },
+    {
+     "home": "?",
+     "away": "A.S. ROMAGNAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "VAL DE SIOULE FOOT 2",
+     "away": "C.O. VEYRE MONTON 2",
+     "hs": 2,
+     "as": 11
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-14T14:14:10Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "Stade Les BruyereS, LES BRUYERES Lieu Dit Montfermy, MONTFERMY",
+   "matchs": [
+    {
+     "home": "U.S. VIC LE COMTE 3",
+     "away": "F.C. AYDAT 1",
+     "hs": 7,
+     "as": 0
+    },
+    {
+     "home": "?",
+     "away": "A.S. ROMAGNAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "VAL DE SIOULE FOOT 2",
+     "away": "C.O. VEYRE MONTON 2",
+     "hs": 2,
+     "as": 11
+    }
+   ]
+  }
+ ]
+}

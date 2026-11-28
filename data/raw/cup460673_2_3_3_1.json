@@ -1,0 +1,64 @@
+{
+ "id": "cup460673_2_3_3_1",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, RIOM",
+ "organisateur": "",
+ "equipes": [
+  "A. S. CLERMONT SAINT JACQUES FOOT 2",
+  "F.C. RIOMOIS 1"
+ ],
+ "logos": {
+  "F.C. RIOMOIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg",
+  "A. S. CLERMONT SAINT JACQUES FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC525985.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. RIOMOIS 1",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+   "hs": 7,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, RIOM",
+   "matchs": [
+    {
+     "home": "F.C. RIOMOIS 1",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, RIOM",
+   "matchs": [
+    {
+     "home": "F.C. RIOMOIS 1",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "hs": 7,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

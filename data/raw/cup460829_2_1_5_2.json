@@ -1,0 +1,66 @@
+{
+ "id": "cup460829_2_1_5_2",
+ "cat": "u13-criterium",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE UNIQUE",
+ "start": "2026-12-05T14:00",
+ "heure_connue": true,
+ "lieu": "STADE CAMILLE LECLANCHÉ N°1, 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "CLERMONT FOOT 63 2",
+  "ENT. NORD LOZERE F. 1"
+ ],
+ "logos": {
+  "MONTLUCON FOOTBALL 1": "https://cdn-transverse.azureedge.net/phlogos/BC550852.jpg",
+  "A.S. MONTFERRANDAISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg",
+  "CLERMONT FOOT 63 1": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg",
+  "ENT. NORD LOZERE F. 1": "https://cdn-transverse.azureedge.net/phlogos/BC520389.jpg"
+ },
+ "matchs": [
+  {
+   "home": "CLERMONT FOOT 63 2",
+   "away": "ENT. NORD LOZERE F. 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-27T07:17:27Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE DES ÎLETS, RUE DES FAUCHEROUX, MONTLUCON",
+   "matchs": [
+    {
+     "home": "MONTLUCON FOOTBALL 1",
+     "away": "A.S. MONTFERRANDAISE 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-27T07:17:27Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°1, 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "CLERMONT FOOT 63 2",
+     "away": "ENT. NORD LOZERE F. 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

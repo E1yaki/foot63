@@ -1,0 +1,108 @@
+{
+ "id": "cup460675_2_2_4",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-28T14:00",
+ "heure_connue": true,
+ "lieu": "STADE OLIVIER VERNADAL, Rue de la Paix Chemin Bartin, CEYRAT",
+ "organisateur": "",
+ "equipes": [
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+  "E.S. ST GERMINOISE 1",
+  "ENT.F.C. ST AMANT ET TALLENDE 3",
+  "ESP. CEYRATOISE 2",
+  "U.S. VIC LE COMTE 2",
+  "UNION SPORTIVE BASSIN MINIER 1"
+ ],
+ "logos": {
+  "E.S. ST GERMINOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC516806.jpg",
+  "ENT.F.C. ST AMANT ET TALLENDE 3": "https://cdn-transverse.azureedge.net/phlogos/BC546413.jpg",
+  "U.S. VIC LE COMTE 2": "https://cdn-transverse.azureedge.net/phlogos/BC506559.jpg",
+  "UNION SPORTIVE BASSIN MINIER 1": "https://cdn-transverse.azureedge.net/phlogos/BC560477.jpg",
+  "ESP. CEYRATOISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC529030.jpg",
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg"
+ },
+ "matchs": [
+  {
+   "home": "ESP. CEYRATOISE 2",
+   "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "E.S. ST GERMINOISE 1",
+   "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "U.S. VIC LE COMTE 2",
+   "away": "UNION SPORTIVE BASSIN MINIER 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-02T22:49:10Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-09T16:28:42Z",
+ "history": [
+  {
+   "ts": "2026-11-02T22:49:10Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "E.S. ST GERMINOISE 1",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. VIC LE COMTE 2",
+     "away": "UNION SPORTIVE BASSIN MINIER 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "ESP. CEYRATOISE 2",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-09T16:28:42Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE OLIVIER VERNADAL, Rue de la Paix Chemin Bartin, CEYRAT",
+   "matchs": [
+    {
+     "home": "E.S. ST GERMINOISE 1",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. VIC LE COMTE 2",
+     "away": "UNION SPORTIVE BASSIN MINIER 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "ESP. CEYRATOISE 2",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

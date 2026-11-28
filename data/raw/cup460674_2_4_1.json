@@ -1,0 +1,133 @@
+{
+ "id": "cup460674_2_4_1",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-07T14:00",
+ "heure_connue": true,
+ "lieu": "COMPLEXE SPORTIF LA PRADE 1, RUE DES COUTILS, CEBAZAT",
+ "organisateur": "",
+ "equipes": [
+  "C.S. DE VOLVIC 1",
+  "CEBAZAT SP. 1",
+  "F.C. CHATEL GUYON 1",
+  "F.C. RIOMOIS 3",
+  "HAUTE COMBRAILLE FOOT 1",
+  "U.S. ENNEZAT 1"
+ ],
+ "logos": {
+  "CEBAZAT SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC510828.jpg",
+  "F.C. RIOMOIS 3": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg",
+  "U.S. ENNEZAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC506501.jpg",
+  "F.C. CHATEL GUYON 1": "https://cdn-transverse.azureedge.net/phlogos/BC520289.jpg",
+  "C.S. DE VOLVIC 1": "https://cdn-transverse.azureedge.net/phlogos/BC506562.jpg",
+  "HAUTE COMBRAILLE FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC580473.jpg"
+ },
+ "matchs": [
+  {
+   "home": "CEBAZAT SP. 1",
+   "away": "F.C. RIOMOIS 3",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "home": "U.S. ENNEZAT 1",
+   "away": "F.C. CHATEL GUYON 1",
+   "hs": 3,
+   "as": 2
+  },
+  {
+   "home": "C.S. DE VOLVIC 1",
+   "away": "HAUTE COMBRAILLE FOOT 1",
+   "hs": 6,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-31T13:07:39Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-09T12:42:55Z",
+ "history": [
+  {
+   "ts": "2026-10-31T13:07:39Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "COMPLEXE SPORTIF LA PRADE 1, RUE DES COUTILS, CEBAZAT",
+   "matchs": [
+    {
+     "home": "CEBAZAT SP. 1",
+     "away": "F.C. RIOMOIS 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. ENNEZAT 1",
+     "away": "F.C. CHATEL GUYON 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. DE VOLVIC 1",
+     "away": "HAUTE COMBRAILLE FOOT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T15:12:20Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "COMPLEXE SPORTIF LA PRADE 1, RUE DES COUTILS, CEBAZAT",
+   "matchs": [
+    {
+     "home": "CEBAZAT SP. 1",
+     "away": "F.C. RIOMOIS 3",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "U.S. ENNEZAT 1",
+     "away": "F.C. CHATEL GUYON 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. DE VOLVIC 1",
+     "away": "HAUTE COMBRAILLE FOOT 1",
+     "hs": 6,
+     "as": 0
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-09T12:42:55Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "COMPLEXE SPORTIF LA PRADE 1, RUE DES COUTILS, CEBAZAT",
+   "matchs": [
+    {
+     "home": "CEBAZAT SP. 1",
+     "away": "F.C. RIOMOIS 3",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "U.S. ENNEZAT 1",
+     "away": "F.C. CHATEL GUYON 1",
+     "hs": 3,
+     "as": 2
+    },
+    {
+     "home": "C.S. DE VOLVIC 1",
+     "away": "HAUTE COMBRAILLE FOOT 1",
+     "hs": 6,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

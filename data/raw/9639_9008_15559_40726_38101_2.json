@@ -1,0 +1,77 @@
+{
+ "id": "9639_9008_15559_40726_38101_2",
+ "cat": "u13-brassage",
+ "cat_label": "U13 Brassage",
+ "phase": 1,
+ "phase_label": "Phase 1",
+ "poule": "E",
+ "poule_label": "Poule E",
+ "start": "2026-09-19T14:00",
+ "lieu": "ORCET - STADE MAURICE FOURNIER 1",
+ "organisateur": "",
+ "equipes": [
+  "U.S. LES MARTRES DE VEYRE 2",
+  "F.C. AYDAT 1",
+  "GROUPEMENT DE L'AUZON 2"
+ ],
+ "logos": {
+  "U.S. LES MARTRES DE VEYRE 2": "logos/BC506520.jpg",
+  "F.C. AYDAT 1": "logos/BC524678.jpg",
+  "GROUPEMENT DE L'AUZON 2": "logos/BC581946.jpg"
+ },
+ "matchs": [
+  {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "U.S. LES MARTRES DE VEYRE 2",
+   "hs": 1,
+   "as": 0
+  },
+  {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "F.C. AYDAT 1",
+   "hs": 3,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "first_seen": "2026-09-20T18:03:12Z",
+ "last_seen": "2026-10-31T14:47:38Z",
+ "last_change": "2026-10-26T10:38:44Z",
+ "history": [
+  {
+   "ts": "2026-09-20T18:03:12Z",
+   "start": "2026-09-19T14:00",
+   "lieu": "ORCET - STADE MAURICE FOURNIER 1",
+   "matchs": [
+    {
+     "home": "GROUPEMENT DE L'AUZON 2",
+     "away": "U.S. LES MARTRES DE VEYRE 2",
+     "hs": 1,
+     "as": 0
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-26T10:38:44Z",
+   "start": "2026-09-19T14:00",
+   "lieu": "ORCET - STADE MAURICE FOURNIER 1",
+   "matchs": [
+    {
+     "home": "GROUPEMENT DE L'AUZON 2",
+     "away": "U.S. LES MARTRES DE VEYRE 2",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "home": "GROUPEMENT DE L'AUZON 2",
+     "away": "F.C. AYDAT 1",
+     "hs": 3,
+     "as": 0
+    }
+   ]
+  }
+ ],
+ "glyph_fps": [],
+ "mini": {}
+}

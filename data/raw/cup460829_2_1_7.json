@@ -1,0 +1,130 @@
+{
+ "id": "cup460829_2_1_7",
+ "cat": "u13-criterium",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE UNIQUE",
+ "start": "2027-01-23T14:00",
+ "heure_connue": true,
+ "lieu": "STADE GABRIEL MONTPIED 2, TERRAIN 2 ANNEXE RUE ROBERT LEMOY, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "A.S. MONTFERRANDAISE 3",
+  "AC. S.  MOULINS FOOTBALL 1",
+  "CERC.S. ARPAJONNAIS 1",
+  "CLERMONT FOOT 63 2",
+  "ENT. NORD LOZERE F. 1",
+  "MONTLUCON FOOTBALL 1",
+  "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+  "S.A. THIERNOIS 1"
+ ],
+ "logos": {
+  "ENT. NORD LOZERE F. 1": "https://cdn-transverse.azureedge.net/phlogos/BC520389.jpg",
+  "S.A. THIERNOIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508776.jpg",
+  "MOULINS YZEURE FOOT 03 AUVERGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC508740.jpg",
+  "CERC.S. ARPAJONNAIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508747.jpg",
+  "AC. S.  MOULINS FOOTBALL 1": "https://cdn-transverse.azureedge.net/phlogos/BC581843.jpg",
+  "MONTLUCON FOOTBALL 1": "https://cdn-transverse.azureedge.net/phlogos/BC550852.jpg",
+  "CLERMONT FOOT 63 1": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg",
+  "A.S. MONTFERRANDAISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg"
+ },
+ "matchs": [
+  {
+   "home": "CLERMONT FOOT 63 2",
+   "away": "A.S. MONTFERRANDAISE 3",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "ENT. NORD LOZERE F. 1",
+   "away": "S.A. THIERNOIS 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+   "away": "CERC.S. ARPAJONNAIS 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "AC. S.  MOULINS FOOTBALL 1",
+   "away": "MONTLUCON FOOTBALL 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-02T22:49:10Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-10T12:42:05Z",
+ "history": [
+  {
+   "ts": "2026-11-02T22:49:10Z",
+   "start": "2027-01-23T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "ENT. NORD LOZERE F. 1",
+     "away": "S.A. THIERNOIS 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+     "away": "CERC.S. ARPAJONNAIS 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AC. S.  MOULINS FOOTBALL 1",
+     "away": "MONTLUCON FOOTBALL 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "CLERMONT FOOT 63 2",
+     "away": "A.S. MONTFERRANDAISE 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-10T12:42:05Z",
+   "start": "2027-01-23T14:00",
+   "lieu": "STADE GABRIEL MONTPIED 2, TERRAIN 2 ANNEXE RUE ROBERT LEMOY, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "ENT. NORD LOZERE F. 1",
+     "away": "S.A. THIERNOIS 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+     "away": "CERC.S. ARPAJONNAIS 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AC. S.  MOULINS FOOTBALL 1",
+     "away": "MONTLUCON FOOTBALL 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "CLERMONT FOOT 63 2",
+     "away": "A.S. MONTFERRANDAISE 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "cup460675_2_1_4_1",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-28T14:00",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "F. C. CLERMONT METROPOLE 3",
+  "U.S. LES MARTRES DE VEYRE 1"
+ ],
+ "logos": {
+  "F. C. CLERMONT METROPOLE 3": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
+  "U.S. LES MARTRES DE VEYRE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506520.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F. C. CLERMONT METROPOLE 3",
+   "away": "U.S. LES MARTRES DE VEYRE 1",
+   "hs": 4,
+   "as": 5
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-28T13:36:33Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 3",
+     "away": "U.S. LES MARTRES DE VEYRE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-28T13:36:33Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 3",
+     "away": "U.S. LES MARTRES DE VEYRE 1",
+     "hs": 4,
+     "as": 5
+    }
+   ]
+  }
+ ]
+}

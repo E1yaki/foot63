@@ -1,0 +1,102 @@
+{
+ "id": "cup460117_2_20_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "20",
+ "poule_label": "POULE 20",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, AULNAT",
+ "organisateur": "",
+ "equipes": [
+  "A. OUVOIMOJA 1",
+  "AULNAT SP. 1",
+  "F.C. AUBIEROIS 1"
+ ],
+ "logos": {
+  "F.C. AUBIEROIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC533145.jpg",
+  "AULNAT SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC521920.jpg",
+  "A. OUVOIMOJA 1": "https://cdn-transverse.azureedge.net/phlogos/BC551537.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. AUBIEROIS 1",
+   "away": "AULNAT SP. 1",
+   "hs": 2,
+   "as": 5
+  },
+  {
+   "home": "F.C. AUBIEROIS 1",
+   "away": "A. OUVOIMOJA 1",
+   "hs": 3,
+   "as": 0
+  },
+  {
+   "home": "AULNAT SP. 1",
+   "away": "A. OUVOIMOJA 1",
+   "hs": 7,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-18T13:50:04Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, AULNAT",
+   "matchs": [
+    {
+     "home": "F.C. AUBIEROIS 1",
+     "away": "AULNAT SP. 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. AUBIEROIS 1",
+     "away": "A. OUVOIMOJA 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AULNAT SP. 1",
+     "away": "A. OUVOIMOJA 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-18T13:50:04Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, AULNAT",
+   "matchs": [
+    {
+     "home": "F.C. AUBIEROIS 1",
+     "away": "AULNAT SP. 1",
+     "hs": 2,
+     "as": 5
+    },
+    {
+     "home": "F.C. AUBIEROIS 1",
+     "away": "A. OUVOIMOJA 1",
+     "hs": 3,
+     "as": 0
+    },
+    {
+     "home": "AULNAT SP. 1",
+     "away": "A. OUVOIMOJA 1",
+     "hs": 7,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

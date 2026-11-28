@@ -1,0 +1,64 @@
+{
+ "id": "cup460677_2_5_3_2",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "5",
+ "poule_label": "POULE E",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MICHEL CHAMPLEBOUX 1, 1 RUE DU STADE, VOLVIC",
+ "organisateur": "",
+ "equipes": [
+  "A. OUVOIMOJA 1",
+  "C.S. DE VOLVIC 2"
+ ],
+ "logos": {
+  "C.S. DE VOLVIC 2": "https://cdn-transverse.azureedge.net/phlogos/BC506562.jpg",
+  "A. OUVOIMOJA 1": "https://cdn-transverse.azureedge.net/phlogos/BC551537.jpg"
+ },
+ "matchs": [
+  {
+   "home": "C.S. DE VOLVIC 2",
+   "away": "A. OUVOIMOJA 1",
+   "hs": 4,
+   "as": 6
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MICHEL CHAMPLEBOUX 1, 1 RUE DU STADE, VOLVIC",
+   "matchs": [
+    {
+     "home": "C.S. DE VOLVIC 2",
+     "away": "A. OUVOIMOJA 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MICHEL CHAMPLEBOUX 1, 1 RUE DU STADE, VOLVIC",
+   "matchs": [
+    {
+     "home": "C.S. DE VOLVIC 2",
+     "away": "A. OUVOIMOJA 1",
+     "hs": 4,
+     "as": 6
+    }
+   ]
+  }
+ ]
+}

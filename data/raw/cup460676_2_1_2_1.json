@@ -1,0 +1,51 @@
+{
+ "id": "cup460676_2_1_2_1",
+ "cat": "u13-d4",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-14T13:30",
+ "heure_connue": true,
+ "lieu": "STADE DU CHAMP DE MARS 1, AVENUE VICTOR COHALION, BILLOM",
+ "organisateur": "",
+ "equipes": [
+  "FOOTBALL CLUB PUY DE MUR 2",
+  "S.C. BILLOMOIS 1"
+ ],
+ "logos": {
+  "S.C. BILLOMOIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC506469.jpg",
+  "FOOTBALL CLUB PUY DE MUR 2": "https://cdn-transverse.azureedge.net/phlogos/BC564682.jpg"
+ },
+ "matchs": [
+  {
+   "home": "S.C. BILLOMOIS 1",
+   "away": "FOOTBALL CLUB PUY DE MUR 2",
+   "hs": 10,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T13:30",
+   "lieu": "STADE DU CHAMP DE MARS 1, AVENUE VICTOR COHALION, BILLOM",
+   "matchs": [
+    {
+     "home": "S.C. BILLOMOIS 1",
+     "away": "FOOTBALL CLUB PUY DE MUR 2",
+     "hs": 10,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

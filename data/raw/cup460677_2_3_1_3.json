@@ -1,0 +1,51 @@
+{
+ "id": "cup460677_2_3_1_3",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-18T15:30",
+ "heure_connue": true,
+ "lieu": "STADE ROGER ROUSSEAU, RUE DU KSP LAVAL, YOUX",
+ "organisateur": "",
+ "equipes": [
+  "F.C. NORD COMBRAILLE 2",
+  "U.S. ISSOIRE A. DU MAS 3"
+ ],
+ "logos": {
+  "F.C. NORD COMBRAILLE 2": "https://cdn-transverse.azureedge.net/phlogos/BC547675.jpg",
+  "U.S. ISSOIRE A. DU MAS 3": "https://cdn-transverse.azureedge.net/phlogos/BC506507.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. NORD COMBRAILLE 2",
+   "away": "U.S. ISSOIRE A. DU MAS 3",
+   "hs": 3,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-18T15:30",
+   "lieu": "STADE ROGER ROUSSEAU, RUE DU KSP LAVAL, YOUX",
+   "matchs": [
+    {
+     "home": "F.C. NORD COMBRAILLE 2",
+     "away": "U.S. ISSOIRE A. DU MAS 3",
+     "hs": 3,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "cup460674_2_3_3_2",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE DU BREUIL, CHEMIN DU BREUIL, ROYAT",
+ "organisateur": "",
+ "equipes": [
+  "A.S. ROYAT A.C. 2",
+  "F.C. LEZOUX 1"
+ ],
+ "logos": {
+  "A.S. ROYAT A.C. 2": "https://cdn-transverse.azureedge.net/phlogos/BC524117.jpg",
+  "F.C. LEZOUX 1": "https://cdn-transverse.azureedge.net/phlogos/BC517723.jpg"
+ },
+ "matchs": [
+  {
+   "home": "A.S. ROYAT A.C. 2",
+   "away": "F.C. LEZOUX 1",
+   "hs": 0,
+   "as": 2
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE DU BREUIL, CHEMIN DU BREUIL, ROYAT",
+   "matchs": [
+    {
+     "home": "A.S. ROYAT A.C. 2",
+     "away": "F.C. LEZOUX 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE DU BREUIL, CHEMIN DU BREUIL, ROYAT",
+   "matchs": [
+    {
+     "home": "A.S. ROYAT A.C. 2",
+     "away": "F.C. LEZOUX 1",
+     "hs": 0,
+     "as": 2
+    }
+   ]
+  }
+ ]
+}

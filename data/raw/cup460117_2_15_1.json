@@ -1,0 +1,102 @@
+{
+ "id": "cup460117_2_15_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "15",
+ "poule_label": "POULE 15",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "STADE DE L' ESPÉRANCE ST JACQUES, AVENUE LEON BLUM, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "A. S. CLERMONT SAINT JACQUES FOOT 1",
+  "A.S. MONTFERRANDAISE 5",
+  "U.S. BEAUMONTOISE 1"
+ ],
+ "logos": {
+  "U.S. BEAUMONTOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC508949.jpg",
+  "A.S. MONTFERRANDAISE 5": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg",
+  "A. S. CLERMONT SAINT JACQUES FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC525985.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. BEAUMONTOISE 1",
+   "away": "A.S. MONTFERRANDAISE 5",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "home": "U.S. BEAUMONTOISE 1",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+   "hs": 0,
+   "as": 6
+  },
+  {
+   "home": "A.S. MONTFERRANDAISE 5",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+   "hs": 0,
+   "as": 7
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-20T09:55:49Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE DE L' ESPÉRANCE ST JACQUES, AVENUE LEON BLUM, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "U.S. BEAUMONTOISE 1",
+     "away": "A.S. MONTFERRANDAISE 5",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. BEAUMONTOISE 1",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A.S. MONTFERRANDAISE 5",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-20T09:55:49Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE DE L' ESPÉRANCE ST JACQUES, AVENUE LEON BLUM, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "U.S. BEAUMONTOISE 1",
+     "away": "A.S. MONTFERRANDAISE 5",
+     "hs": 3,
+     "as": 1
+    },
+    {
+     "home": "U.S. BEAUMONTOISE 1",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "home": "A.S. MONTFERRANDAISE 5",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "hs": 0,
+     "as": 7
+    }
+   ]
+  }
+ ]
+}

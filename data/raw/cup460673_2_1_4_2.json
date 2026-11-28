@@ -1,0 +1,51 @@
+{
+ "id": "cup460673_2_1_4_2",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-28T14:00",
+ "heure_connue": true,
+ "lieu": "Plaine De Jeux 2, ALLEE PIERRE DE COUBERTIN, COURNON D AUVERGNE",
+ "organisateur": "",
+ "equipes": [
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+  "F.C. COURNON D AUVERGNE 1"
+ ],
+ "logos": {
+  "F.C. COURNON D AUVERGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC547699.jpg",
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. COURNON D AUVERGNE 1",
+   "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "Plaine De Jeux 2, ALLEE PIERRE DE COUBERTIN, COURNON D AUVERGNE",
+   "matchs": [
+    {
+     "home": "F.C. COURNON D AUVERGNE 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

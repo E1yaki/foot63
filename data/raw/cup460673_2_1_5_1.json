@@ -1,0 +1,51 @@
+{
+ "id": "cup460673_2_1_5_1",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-12-05T14:00",
+ "heure_connue": true,
+ "lieu": "Complexe Sportif Lavedrine Stade Vaury, COMPLEXE SPORTIF JACQUES LAVEDRI RUE JEAN MONET, ISSOIRE",
+ "organisateur": "",
+ "equipes": [
+  "F.C. COURNON D AUVERGNE 1",
+  "U.S. ISSOIRE A. DU MAS 1"
+ ],
+ "logos": {
+  "U.S. ISSOIRE A. DU MAS 1": "https://cdn-transverse.azureedge.net/phlogos/BC506507.jpg",
+  "F.C. COURNON D AUVERGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC547699.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. ISSOIRE A. DU MAS 1",
+   "away": "F.C. COURNON D AUVERGNE 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "Complexe Sportif Lavedrine Stade Vaury, COMPLEXE SPORTIF JACQUES LAVEDRI RUE JEAN MONET, ISSOIRE",
+   "matchs": [
+    {
+     "home": "U.S. ISSOIRE A. DU MAS 1",
+     "away": "F.C. COURNON D AUVERGNE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "cup460673_2_3_5_2",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-12-05T14:00",
+ "heure_connue": true,
+ "lieu": "STADE LÉON BAGET, CHEMIN DES VORTILLES, PONT DU CHATEAU",
+ "organisateur": "",
+ "equipes": [
+  "C.S. PONT DU CHATEAU 1",
+  "F.C. RIOMOIS 1"
+ ],
+ "logos": {
+  "C.S. PONT DU CHATEAU 1": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg",
+  "F.C. RIOMOIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg"
+ },
+ "matchs": [
+  {
+   "home": "C.S. PONT DU CHATEAU 1",
+   "away": "F.C. RIOMOIS 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE LÉON BAGET, CHEMIN DES VORTILLES, PONT DU CHATEAU",
+   "matchs": [
+    {
+     "home": "C.S. PONT DU CHATEAU 1",
+     "away": "F.C. RIOMOIS 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

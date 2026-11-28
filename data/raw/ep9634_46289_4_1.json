@@ -1,0 +1,120 @@
+{
+ "id": "ep9634_46289_4_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "15",
+ "poule_label": "Poule 15",
+ "start": "2026-12-05T10:00",
+ "heure_connue": true,
+ "lieu": "STADE MUNICIPAL,  RUE DE LA GANNE, 63210 OLBY",
+ "organisateur": "DOMES SANCY FOOT",
+ "equipes": [
+  "DOMES SANCY FOOT 1",
+  "F.C. NORD COMBRAILLE 2",
+  "HAUTE COMBRAILLE FOOT 1",
+  "U.S. ST GEORGES LES ANCIZES 1",
+  "U.S. ST GERVAISIENNE 1",
+  "VAL DE SIOULE FOOT 1"
+ ],
+ "logos": {
+  "DOMES SANCY FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC563697.jpg",
+  "HAUTE COMBRAILLE FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC580473.jpg",
+  "U.S. ST GEORGES LES ANCIZES 1": "https://cdn-transverse.azureedge.net/phlogos/BC506545.jpg",
+  "U.S. ST GERVAISIENNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC514515.jpg",
+  "VAL DE SIOULE FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC582409.jpg",
+  "F.C. NORD COMBRAILLE 2": "https://cdn-transverse.azureedge.net/phlogos/BC547675.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. NORD COMBRAILLE 2",
+   "away": "U.S. ST GEORGES LES ANCIZES 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "U.S. ST GERVAISIENNE 1",
+   "away": "VAL DE SIOULE FOOT 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "HAUTE COMBRAILLE FOOT 1",
+   "away": "DOMES SANCY FOOT 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "U.S. ST GEORGES LES ANCIZES 1",
+   "away": "VAL DE SIOULE FOOT 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "U.S. ST GERVAISIENNE 1",
+   "away": "DOMES SANCY FOOT 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "F.C. NORD COMBRAILLE 2",
+   "away": "HAUTE COMBRAILLE FOOT 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-20T08:51:29Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "STADE MUNICIPAL,  RUE DE LA GANNE, 63210 OLBY",
+   "matchs": [
+    {
+     "home": "F.C. NORD COMBRAILLE 2",
+     "away": "U.S. ST GEORGES LES ANCIZES 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. ST GERVAISIENNE 1",
+     "away": "VAL DE SIOULE FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "HAUTE COMBRAILLE FOOT 1",
+     "away": "DOMES SANCY FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. ST GEORGES LES ANCIZES 1",
+     "away": "VAL DE SIOULE FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. ST GERVAISIENNE 1",
+     "away": "DOMES SANCY FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. NORD COMBRAILLE 2",
+     "away": "HAUTE COMBRAILLE FOOT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

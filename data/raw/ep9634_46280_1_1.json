@@ -1,0 +1,120 @@
+{
+ "id": "ep9634_46280_1_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "6",
+ "poule_label": "Poule 6",
+ "start": "2026-11-14T10:00",
+ "heure_connue": true,
+ "lieu": "STADE GABRIEL MONTPIED 2, RUE ROBERT LEMOY, TERRAIN 2 ANNEXE, 63000 CLERMONT FERRAND",
+ "organisateur": "CLERMONT FOOT 63",
+ "equipes": [
+  "A. S. CLERMONT SAINT JACQUES FOOT 3",
+  "A.S. ORCINES 1",
+  "C.O. VEYRE MONTON 1",
+  "CLERMONT FOOT 63 2",
+  "GROUPEMENT DE L'AUZON 1",
+  "U.S. ISSOIRE A. DU MAS 1"
+ ],
+ "logos": {
+  "A.S. ORCINES 1": "https://cdn-transverse.azureedge.net/phlogos/BC520786.jpg",
+  "C.O. VEYRE MONTON 1": "https://cdn-transverse.azureedge.net/phlogos/BC532169.jpg",
+  "GROUPEMENT DE L'AUZON 1": "https://cdn-transverse.azureedge.net/phlogos/BC581946.jpg",
+  "U.S. ISSOIRE A. DU MAS 1": "https://cdn-transverse.azureedge.net/phlogos/BC506507.jpg",
+  "CLERMONT FOOT 63 2": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg",
+  "A. S. CLERMONT SAINT JACQUES FOOT 3": "https://cdn-transverse.azureedge.net/phlogos/BC525985.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. ISSOIRE A. DU MAS 1",
+   "away": "C.O. VEYRE MONTON 1",
+   "hs": 3,
+   "as": 0
+  },
+  {
+   "home": "GROUPEMENT DE L'AUZON 1",
+   "away": "CLERMONT FOOT 63 2",
+   "hs": 0,
+   "as": 6
+  },
+  {
+   "home": "A.S. ORCINES 1",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
+   "hs": 3,
+   "as": 3
+  },
+  {
+   "home": "U.S. ISSOIRE A. DU MAS 1",
+   "away": "GROUPEMENT DE L'AUZON 1",
+   "hs": 5,
+   "as": 0
+  },
+  {
+   "home": "C.O. VEYRE MONTON 1",
+   "away": "A.S. ORCINES 1",
+   "hs": 3,
+   "as": 3
+  },
+  {
+   "home": "CLERMONT FOOT 63 2",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
+   "hs": 5,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-20T08:51:29Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-11-14T10:00",
+   "lieu": "STADE GABRIEL MONTPIED 2, RUE ROBERT LEMOY, TERRAIN 2 ANNEXE, 63000 CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "U.S. ISSOIRE A. DU MAS 1",
+     "away": "C.O. VEYRE MONTON 1",
+     "hs": 3,
+     "as": 0
+    },
+    {
+     "home": "GROUPEMENT DE L'AUZON 1",
+     "away": "CLERMONT FOOT 63 2",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "home": "A.S. ORCINES 1",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
+     "hs": 3,
+     "as": 3
+    },
+    {
+     "home": "U.S. ISSOIRE A. DU MAS 1",
+     "away": "GROUPEMENT DE L'AUZON 1",
+     "hs": 5,
+     "as": 0
+    },
+    {
+     "home": "C.O. VEYRE MONTON 1",
+     "away": "A.S. ORCINES 1",
+     "hs": 3,
+     "as": 3
+    },
+    {
+     "home": "CLERMONT FOOT 63 2",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
+     "hs": 5,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

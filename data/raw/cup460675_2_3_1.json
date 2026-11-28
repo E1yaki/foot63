@@ -1,0 +1,183 @@
+{
+ "id": "cup460675_2_3_1",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-07T10:00",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "C.S. DE VOLVIC 3",
+  "CLERMONT FOOT 63 4",
+  "F.C. AUBIEROIS 1",
+  "F.C. BLANZAT 1",
+  "FOOTBALL CLUB PUY DE MUR 1",
+  "U.S. MARINGUOISE 1"
+ ],
+ "logos": {
+  "F.C. BLANZAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC533382.jpg",
+  "CLERMONT FOOT 63 4": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg",
+  "C.S. DE VOLVIC 3": "https://cdn-transverse.azureedge.net/phlogos/BC506562.jpg",
+  "F.C. AUBIEROIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC533145.jpg",
+  "U.S. MARINGUOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506518.jpg",
+  "FOOTBALL CLUB PUY DE MUR 1": "https://cdn-transverse.azureedge.net/phlogos/BC564682.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. BLANZAT 1",
+   "away": "CLERMONT FOOT 63 4",
+   "hs": 6,
+   "as": 0
+  },
+  {
+   "home": "C.S. DE VOLVIC 3",
+   "away": "F.C. AUBIEROIS 1",
+   "hs": 2,
+   "as": 7
+  },
+  {
+   "home": "U.S. MARINGUOISE 1",
+   "away": "FOOTBALL CLUB PUY DE MUR 1",
+   "hs": 4,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-31T13:07:39Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-08T19:54:57Z",
+ "history": [
+  {
+   "ts": "2026-10-31T13:07:39Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "F.C. BLANZAT 1",
+     "away": "CLERMONT FOOT 63 4",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. DE VOLVIC 3",
+     "away": "F.C. AUBIEROIS 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. MARINGUOISE 1",
+     "away": "FOOTBALL CLUB PUY DE MUR 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-04T14:07:56Z",
+   "start": "2026-11-07T10:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "F.C. BLANZAT 1",
+     "away": "CLERMONT FOOT 63 4",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. DE VOLVIC 3",
+     "away": "F.C. AUBIEROIS 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. MARINGUOISE 1",
+     "away": "FOOTBALL CLUB PUY DE MUR 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T13:12:48Z",
+   "start": "2026-11-07T10:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "F.C. BLANZAT 1",
+     "away": "CLERMONT FOOT 63 4",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. DE VOLVIC 3",
+     "away": "F.C. AUBIEROIS 1",
+     "hs": 2,
+     "as": 7
+    },
+    {
+     "home": "U.S. MARINGUOISE 1",
+     "away": "FOOTBALL CLUB PUY DE MUR 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T15:12:20Z",
+   "start": "2026-11-07T10:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "F.C. BLANZAT 1",
+     "away": "CLERMONT FOOT 63 4",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. DE VOLVIC 3",
+     "away": "F.C. AUBIEROIS 1",
+     "hs": 2,
+     "as": 7
+    },
+    {
+     "home": "U.S. MARINGUOISE 1",
+     "away": "FOOTBALL CLUB PUY DE MUR 1",
+     "hs": 4,
+     "as": 0
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-08T19:54:57Z",
+   "start": "2026-11-07T10:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "F.C. BLANZAT 1",
+     "away": "CLERMONT FOOT 63 4",
+     "hs": 6,
+     "as": 0
+    },
+    {
+     "home": "C.S. DE VOLVIC 3",
+     "away": "F.C. AUBIEROIS 1",
+     "hs": 2,
+     "as": 7
+    },
+    {
+     "home": "U.S. MARINGUOISE 1",
+     "away": "FOOTBALL CLUB PUY DE MUR 1",
+     "hs": 4,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

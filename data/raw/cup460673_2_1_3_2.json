@@ -1,0 +1,64 @@
+{
+ "id": "cup460673_2_1_3_2",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-12-19T14:00",
+ "heure_connue": true,
+ "lieu": "STADE ANDRÉ BOSTE 1, 128 ROUTE D'AMBERT, VIC LE COMTE",
+ "organisateur": "",
+ "equipes": [
+  "U.S. ISSOIRE A. DU MAS 1",
+  "U.S. VIC LE COMTE 1"
+ ],
+ "logos": {
+  "U.S. VIC LE COMTE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506559.jpg",
+  "U.S. ISSOIRE A. DU MAS 1": "https://cdn-transverse.azureedge.net/phlogos/BC506507.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. VIC LE COMTE 1",
+   "away": "U.S. ISSOIRE A. DU MAS 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-23T15:42:16Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE ANDRÉ BOSTE 1, 128 ROUTE D'AMBERT, VIC LE COMTE",
+   "matchs": [
+    {
+     "home": "U.S. VIC LE COMTE 1",
+     "away": "U.S. ISSOIRE A. DU MAS 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-23T15:42:16Z",
+   "start": "2026-12-19T14:00",
+   "lieu": "STADE ANDRÉ BOSTE 1, 128 ROUTE D'AMBERT, VIC LE COMTE",
+   "matchs": [
+    {
+     "home": "U.S. VIC LE COMTE 1",
+     "away": "U.S. ISSOIRE A. DU MAS 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

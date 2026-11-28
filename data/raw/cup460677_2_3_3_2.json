@@ -1,0 +1,64 @@
+{
+ "id": "cup460677_2_3_3_2",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MUNICIPAL, ROUTE DE LIMOGES, ORCINES",
+ "organisateur": "",
+ "equipes": [
+  "F.C. CHAMALIERES 3",
+  "U.S. ISSOIRE A. DU MAS 3"
+ ],
+ "logos": {
+  "F.C. CHAMALIERES 3": "https://cdn-transverse.azureedge.net/phlogos/BC520923.jpg",
+  "U.S. ISSOIRE A. DU MAS 3": "https://cdn-transverse.azureedge.net/phlogos/BC506507.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. CHAMALIERES 3",
+   "away": "U.S. ISSOIRE A. DU MAS 3",
+   "hs": 3,
+   "as": 4
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MUNICIPAL, ROUTE DE LIMOGES, ORCINES",
+   "matchs": [
+    {
+     "home": "F.C. CHAMALIERES 3",
+     "away": "U.S. ISSOIRE A. DU MAS 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MUNICIPAL, ROUTE DE LIMOGES, ORCINES",
+   "matchs": [
+    {
+     "home": "F.C. CHAMALIERES 3",
+     "away": "U.S. ISSOIRE A. DU MAS 3",
+     "hs": 3,
+     "as": 4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "cup460676_2_4_3_2",
+ "cat": "u13-d4",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "Plaine De Jeux Du Marais 2, RUE DU MARAIS, LEMPDES",
+ "organisateur": "",
+ "equipes": [
+  "CLERMONT ACADEMY 1",
+  "LEMPDES SP. 2"
+ ],
+ "logos": {
+  "F.C. COURNON D AUVERGNE 3": "https://cdn-transverse.azureedge.net/phlogos/BC547699.jpg",
+  "F.C. LEZOUX 2": "https://cdn-transverse.azureedge.net/phlogos/BC517723.jpg",
+  "LEMPDES SP. 2": "https://cdn-transverse.azureedge.net/phlogos/BC518527.jpg",
+  "CLERMONT ACADEMY 1": "https://cdn-transverse.azureedge.net/phlogos/BC565247.jpg"
+ },
+ "matchs": [
+  {
+   "home": "LEMPDES SP. 2",
+   "away": "CLERMONT ACADEMY 1",
+   "hs": 2,
+   "as": 4
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "PLAINE DE JEUX 1, ALLEE PIERRE DE COUBERTIN, COURNON D AUVERGNE",
+   "matchs": [
+    {
+     "home": "F.C. COURNON D AUVERGNE 3",
+     "away": "F.C. LEZOUX 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "Plaine De Jeux Du Marais 2, RUE DU MARAIS, LEMPDES",
+   "matchs": [
+    {
+     "home": "LEMPDES SP. 2",
+     "away": "CLERMONT ACADEMY 1",
+     "hs": 2,
+     "as": 4
+    }
+   ]
+  }
+ ]
+}

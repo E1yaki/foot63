@@ -1,0 +1,64 @@
+{
+ "id": "cup460829_2_1_3_4",
+ "cat": "u13-criterium",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE UNIQUE",
+ "start": "2026-11-21T10:30",
+ "heure_connue": true,
+ "lieu": "STADE HECTOR ROLLAND 3, TERRAIN ANNEXE ALLEE DES SOUPIRS, MOULINS",
+ "organisateur": "",
+ "equipes": [
+  "AC. S.  MOULINS FOOTBALL 1",
+  "MOULINS YZEURE FOOT 03 AUVERGNE 1"
+ ],
+ "logos": {
+  "AC. S.  MOULINS FOOTBALL 1": "https://cdn-transverse.azureedge.net/phlogos/BC581843.jpg",
+  "MOULINS YZEURE FOOT 03 AUVERGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC508740.jpg"
+ },
+ "matchs": [
+  {
+   "home": "AC. S.  MOULINS FOOTBALL 1",
+   "away": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+   "hs": 0,
+   "as": 2
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T10:30",
+   "lieu": "STADE HECTOR ROLLAND 3, TERRAIN ANNEXE ALLEE DES SOUPIRS, MOULINS",
+   "matchs": [
+    {
+     "home": "AC. S.  MOULINS FOOTBALL 1",
+     "away": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T10:30",
+   "lieu": "STADE HECTOR ROLLAND 3, TERRAIN ANNEXE ALLEE DES SOUPIRS, MOULINS",
+   "matchs": [
+    {
+     "home": "AC. S.  MOULINS FOOTBALL 1",
+     "away": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+     "hs": 0,
+     "as": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "cup460676_2_2_3_2",
+ "cat": "u13-d4",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-21T14:30",
+ "heure_connue": true,
+ "lieu": "STADE MAURICE FOURNIER 1, D52  RUE DES VERGERS, ORCET",
+ "organisateur": "",
+ "equipes": [
+  "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
+  "GROUPEMENT DE L'AUZON 2"
+ ],
+ "logos": {
+  "AM. LAIQ. S. DE BESSE EGLISENEUVE 1": "https://cdn-transverse.azureedge.net/phlogos/BC529900.jpg",
+  "GROUPEMENT DE L'AUZON 2": "https://cdn-transverse.azureedge.net/phlogos/BC581946.jpg"
+ },
+ "matchs": [
+  {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
+   "hs": 0,
+   "as": 5
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE DENIS SUGERES, LE GRAND MEZE, BESSE ET ST ANASTAISE",
+   "matchs": [
+    {
+     "home": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
+     "away": "GROUPEMENT DE L'AUZON 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-20T12:27:59Z",
+   "start": "2026-11-21T14:30",
+   "lieu": "STADE MAURICE FOURNIER 1, D52  RUE DES VERGERS, ORCET",
+   "matchs": [
+    {
+     "home": "GROUPEMENT DE L'AUZON 2",
+     "away": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:30",
+   "lieu": "STADE MAURICE FOURNIER 1, D52  RUE DES VERGERS, ORCET",
+   "matchs": [
+    {
+     "home": "GROUPEMENT DE L'AUZON 2",
+     "away": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
+     "hs": 0,
+     "as": 5
+    }
+   ]
+  }
+ ]
+}

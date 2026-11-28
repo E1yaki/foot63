@@ -1,0 +1,67 @@
+{
+ "id": "cup460829_2_1_1_1",
+ "cat": "u13-criterium",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE UNIQUE",
+ "start": "2026-11-07T14:00",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "AC. S.  MOULINS FOOTBALL 1",
+  "CERC.S. ARPAJONNAIS 1",
+  "ENT. NORD LOZERE F. 1",
+  "S.A. THIERNOIS 1"
+ ],
+ "logos": {
+  "S.A. THIERNOIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508776.jpg",
+  "AC. S.  MOULINS FOOTBALL 1": "https://cdn-transverse.azureedge.net/phlogos/BC581843.jpg",
+  "CERC.S. ARPAJONNAIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508747.jpg",
+  "ENT. NORD LOZERE F. 1": "https://cdn-transverse.azureedge.net/phlogos/BC520389.jpg"
+ },
+ "matchs": [
+  {
+   "home": "S.A. THIERNOIS 1",
+   "away": "AC. S.  MOULINS FOOTBALL 1",
+   "hs": 3,
+   "as": 2
+  },
+  {
+   "home": "CERC.S. ARPAJONNAIS 1",
+   "away": "ENT. NORD LOZERE F. 1",
+   "hs": 5,
+   "as": 2
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "S.A. THIERNOIS 1",
+     "away": "AC. S.  MOULINS FOOTBALL 1",
+     "hs": 3,
+     "as": 2
+    },
+    {
+     "home": "CERC.S. ARPAJONNAIS 1",
+     "away": "ENT. NORD LOZERE F. 1",
+     "hs": 5,
+     "as": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "cup460829_2_1_3_1",
+ "cat": "u13-criterium",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE UNIQUE",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "COMPLEXE SPORTIF GRAVANCHES N°6, RUE DU PRECOMTAL, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "A.S. MONTFERRANDAISE 3",
+  "CERC.S. ARPAJONNAIS 1"
+ ],
+ "logos": {
+  "A.S. MONTFERRANDAISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg",
+  "CERC.S. ARPAJONNAIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508747.jpg"
+ },
+ "matchs": [
+  {
+   "home": "A.S. MONTFERRANDAISE 3",
+   "away": "CERC.S. ARPAJONNAIS 1",
+   "hs": 0,
+   "as": 1
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T16:28:02Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "COMPLEXE SPORTIF GRAVANCHES N°6, RUE DU PRECOMTAL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "A.S. MONTFERRANDAISE 3",
+     "away": "CERC.S. ARPAJONNAIS 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T16:28:02Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "COMPLEXE SPORTIF GRAVANCHES N°6, RUE DU PRECOMTAL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "A.S. MONTFERRANDAISE 3",
+     "away": "CERC.S. ARPAJONNAIS 1",
+     "hs": 0,
+     "as": 1
+    }
+   ]
+  }
+ ]
+}

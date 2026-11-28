@@ -1,0 +1,163 @@
+{
+ "id": "ep9634_46277_2_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "Poule 3",
+ "start": "2026-11-21T10:00",
+ "heure_connue": true,
+ "lieu": "STADE MUNICIPAL, CHEMIN DE COUDES, 63730 PLAUZAT",
+ "organisateur": "F.C. PLAUZAT-CHAMPEIX",
+ "equipes": [
+  "C.S. PONT DU CHATEAU 1",
+  "E.S. ST GERMINOISE 1",
+  "F.C. PLAUZAT-CHAMPEIX 1",
+  "LEMPDES SP. 1",
+  "U.S. LES MARTRES DE VEYRE 2",
+  "U.S. VIC LE COMTE 1"
+ ],
+ "logos": {
+  "C.S. PONT DU CHATEAU 1": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg",
+  "E.S. ST GERMINOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC516806.jpg",
+  "F.C. PLAUZAT-CHAMPEIX 1": "https://cdn-transverse.azureedge.net/phlogos/BC529886.jpg",
+  "LEMPDES SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC518527.jpg",
+  "U.S. VIC LE COMTE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506559.jpg",
+  "U.S. LES MARTRES DE VEYRE 2": "https://cdn-transverse.azureedge.net/phlogos/BC506520.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. VIC LE COMTE 1",
+   "away": "E.S. ST GERMINOISE 1",
+   "hs": 0,
+   "as": 2
+  },
+  {
+   "home": "U.S. LES MARTRES DE VEYRE 2",
+   "away": "LEMPDES SP. 1",
+   "hs": 1,
+   "as": 2
+  },
+  {
+   "home": "C.S. PONT DU CHATEAU 1",
+   "away": "F.C. PLAUZAT-CHAMPEIX 1",
+   "hs": 4,
+   "as": 1
+  },
+  {
+   "home": "U.S. LES MARTRES DE VEYRE 2",
+   "away": "E.S. ST GERMINOISE 1",
+   "hs": 0,
+   "as": 6
+  },
+  {
+   "home": "U.S. VIC LE COMTE 1",
+   "away": "F.C. PLAUZAT-CHAMPEIX 1",
+   "hs": 1,
+   "as": 2
+  },
+  {
+   "home": "C.S. PONT DU CHATEAU 1",
+   "away": "LEMPDES SP. 1",
+   "hs": 2,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-21T16:28:02Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "STADE MUNICIPAL, CHEMIN DE COUDES, 63730 PLAUZAT",
+   "matchs": [
+    {
+     "home": "U.S. VIC LE COMTE 1",
+     "away": "E.S. ST GERMINOISE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. LES MARTRES DE VEYRE 2",
+     "away": "LEMPDES SP. 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 1",
+     "away": "F.C. PLAUZAT-CHAMPEIX 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. LES MARTRES DE VEYRE 2",
+     "away": "E.S. ST GERMINOISE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. VIC LE COMTE 1",
+     "away": "F.C. PLAUZAT-CHAMPEIX 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 1",
+     "away": "LEMPDES SP. 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T16:28:02Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "STADE MUNICIPAL, CHEMIN DE COUDES, 63730 PLAUZAT",
+   "matchs": [
+    {
+     "home": "U.S. VIC LE COMTE 1",
+     "away": "E.S. ST GERMINOISE 1",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "home": "U.S. LES MARTRES DE VEYRE 2",
+     "away": "LEMPDES SP. 1",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 1",
+     "away": "F.C. PLAUZAT-CHAMPEIX 1",
+     "hs": 4,
+     "as": 1
+    },
+    {
+     "home": "U.S. LES MARTRES DE VEYRE 2",
+     "away": "E.S. ST GERMINOISE 1",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "home": "U.S. VIC LE COMTE 1",
+     "away": "F.C. PLAUZAT-CHAMPEIX 1",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 1",
+     "away": "LEMPDES SP. 1",
+     "hs": 2,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

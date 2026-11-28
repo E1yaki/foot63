@@ -1,0 +1,64 @@
+{
+ "id": "cup460676_2_2_3_3",
+ "cat": "u13-d4",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-12-12T14:00",
+ "heure_connue": true,
+ "lieu": "STADE ROGER FOURNIER, ROUTE DE CHAMPEIX, COUDES",
+ "organisateur": "",
+ "equipes": [
+  "C.S. PONT DU CHATEAU 3",
+  "U.S. VAL DE COUZE CHAMBON 1"
+ ],
+ "logos": {
+  "U.S. VAL DE COUZE CHAMBON 1": "https://cdn-transverse.azureedge.net/phlogos/BC542828.jpg",
+  "C.S. PONT DU CHATEAU 3": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. VAL DE COUZE CHAMBON 1",
+   "away": "C.S. PONT DU CHATEAU 3",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-23T15:42:16Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE ROGER FOURNIER, ROUTE DE CHAMPEIX, COUDES",
+   "matchs": [
+    {
+     "home": "U.S. VAL DE COUZE CHAMBON 1",
+     "away": "C.S. PONT DU CHATEAU 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-23T15:42:16Z",
+   "start": "2026-12-12T14:00",
+   "lieu": "STADE ROGER FOURNIER, ROUTE DE CHAMPEIX, COUDES",
+   "matchs": [
+    {
+     "home": "U.S. VAL DE COUZE CHAMBON 1",
+     "away": "C.S. PONT DU CHATEAU 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

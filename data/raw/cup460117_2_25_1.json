@@ -1,0 +1,127 @@
+{
+ "id": "cup460117_2_25_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "25",
+ "poule_label": "POULE 25",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "STADE DU PARC DE LA FRATERNITÉ, Rue Alphonse Daudet, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "CLERMONT FOOT 63 5",
+  "F. C. CLERMONT METROPOLE 1",
+  "F.C. CHATEL GUYON 1"
+ ],
+ "logos": {
+  "F.C. CHATEL GUYON 1": "https://cdn-transverse.azureedge.net/phlogos/BC520289.jpg",
+  "CLERMONT FOOT 63 5": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg",
+  "F. C. CLERMONT METROPOLE 1": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. CHATEL GUYON 1",
+   "away": "CLERMONT FOOT 63 5",
+   "hs": 2,
+   "as": 3
+  },
+  {
+   "home": "F.C. CHATEL GUYON 1",
+   "away": "F. C. CLERMONT METROPOLE 1",
+   "hs": 0,
+   "as": 12
+  },
+  {
+   "home": "CLERMONT FOOT 63 5",
+   "away": "F. C. CLERMONT METROPOLE 1",
+   "hs": 0,
+   "as": 1
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-19T16:11:33Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "F.C. CHATEL GUYON 1",
+     "away": "CLERMONT FOOT 63 5",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. CHATEL GUYON 1",
+     "away": "F. C. CLERMONT METROPOLE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "CLERMONT FOOT 63 5",
+     "away": "F. C. CLERMONT METROPOLE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-14T05:48:08Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE DU PARC DE LA FRATERNITÉ, Rue Alphonse Daudet, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "F.C. CHATEL GUYON 1",
+     "away": "CLERMONT FOOT 63 5",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. CHATEL GUYON 1",
+     "away": "F. C. CLERMONT METROPOLE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "CLERMONT FOOT 63 5",
+     "away": "F. C. CLERMONT METROPOLE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-19T16:11:33Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE DU PARC DE LA FRATERNITÉ, Rue Alphonse Daudet, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "F.C. CHATEL GUYON 1",
+     "away": "CLERMONT FOOT 63 5",
+     "hs": 2,
+     "as": 3
+    },
+    {
+     "home": "F.C. CHATEL GUYON 1",
+     "away": "F. C. CLERMONT METROPOLE 1",
+     "hs": 0,
+     "as": 12
+    },
+    {
+     "home": "CLERMONT FOOT 63 5",
+     "away": "F. C. CLERMONT METROPOLE 1",
+     "hs": 0,
+     "as": 1
+    }
+   ]
+  }
+ ]
+}

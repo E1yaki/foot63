@@ -1,0 +1,51 @@
+{
+ "id": "cup460676_2_4_2_2",
+ "cat": "u13-d4",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "STADE CAMILLE LECLANCHÉ N°4, TERRAIN ANNEXE 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "CLERMONT ACADEMY 1",
+  "U.S. MOZAC 2"
+ ],
+ "logos": {
+  "CLERMONT ACADEMY 1": "https://cdn-transverse.azureedge.net/phlogos/BC565247.jpg",
+  "U.S. MOZAC 2": "https://cdn-transverse.azureedge.net/phlogos/BC521724.jpg"
+ },
+ "matchs": [
+  {
+   "home": "CLERMONT ACADEMY 1",
+   "away": "U.S. MOZAC 2",
+   "hs": 12,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°4, TERRAIN ANNEXE 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "CLERMONT ACADEMY 1",
+     "away": "U.S. MOZAC 2",
+     "hs": 12,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

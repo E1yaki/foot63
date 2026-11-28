@@ -1,0 +1,9 @@
+{
+  "_mode_d_emploi": "Complète à la main ce que l'API ne donne pas encore. L'API reste prioritaire : une valeur déjà donnée par l'API n'est jamais remplacée. Format : \"<id de catégorie>\": { \"<lettre de poule>\": { \"<numéro de journée>\": { \"date\": \"AAAA-MM-JJ\", \"heure\": \"HH:MM\", \"lieu\": \"texte\", \"matchs\": [[\"Équipe domicile\", \"Équipe extérieur\", \"HH:MM\"]] } } } }. Les noms d'équipes dans matchs doivent être ceux du site. Une journée absente de l'API n'est créée que si elle a une date et des matchs. Poule unique : lettre U. Supprime les exemples inutiles ci-dessous.",
+  "u13-criterium": {},
+  "u13-d1": {},
+  "u13-d2": {},
+  "u13-d3": {},
+  "u13-d4": {},
+  "u13-d5": {}
+}

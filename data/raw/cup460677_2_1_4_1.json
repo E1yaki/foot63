@@ -1,0 +1,79 @@
+{
+ "id": "cup460677_2_1_4_1",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-28T16:00",
+ "heure_connue": true,
+ "lieu": "COMPLEXE SPORTIF DE L' ARTIÈRE, AVENUE DU STADE, BEAUMONT",
+ "organisateur": "",
+ "equipes": [
+  "F.C. PLAUZAT-CHAMPEIX 2",
+  "U.S. BEAUMONTOISE 2"
+ ],
+ "logos": {
+  "F.C. AUBIEROIS 2": "https://cdn-transverse.azureedge.net/phlogos/BC533145.jpg",
+  "REV.AM.S. BEAUREGARD L'EVEQUE 1": "https://cdn-transverse.azureedge.net/phlogos/BC517316.jpg",
+  "U.S. BEAUMONTOISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC508949.jpg",
+  "F.C. PLAUZAT-CHAMPEIX 2": "https://cdn-transverse.azureedge.net/phlogos/BC529886.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. BEAUMONTOISE 2",
+   "away": "F.C. PLAUZAT-CHAMPEIX 2",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-25T11:15:00Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE LUCIEN BONHOMME, AVENUE ROGER MAERTE, AUBIERE",
+   "matchs": [
+    {
+     "home": "F.C. AUBIEROIS 2",
+     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-24T12:38:15Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "COMPLEXE SPORTIF DE L' ARTIÈRE, AVENUE DU STADE, BEAUMONT",
+   "matchs": [
+    {
+     "home": "U.S. BEAUMONTOISE 2",
+     "away": "F.C. PLAUZAT-CHAMPEIX 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-25T11:15:00Z",
+   "start": "2026-11-28T16:00",
+   "lieu": "COMPLEXE SPORTIF DE L' ARTIÈRE, AVENUE DU STADE, BEAUMONT",
+   "matchs": [
+    {
+     "home": "U.S. BEAUMONTOISE 2",
+     "away": "F.C. PLAUZAT-CHAMPEIX 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

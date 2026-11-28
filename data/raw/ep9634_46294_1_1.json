@@ -1,0 +1,120 @@
+{
+ "id": "ep9634_46294_1_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "20",
+ "poule_label": "Poule 20",
+ "start": "2026-11-14T10:00",
+ "heure_connue": true,
+ "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, 63200 RIOM",
+ "organisateur": "F.C. RIOMOIS",
+ "equipes": [
+  "C.S. PONT DU CHATEAU 3",
+  "F.C. RIOMOIS 3",
+  "F.C. RIOMOIS 5",
+  "GROUPEMENT DORE ALLIER FOOTBALL 1",
+  "GROUPEMENT FORMATEUR LIMAGNE 2",
+  "GROUPEMENT FORMATEUR LIMAGNE 3"
+ ],
+ "logos": {
+  "GROUPEMENT DORE ALLIER FOOTBALL 1": "https://cdn-transverse.azureedge.net/phlogos/BC564204.jpg",
+  "GROUPEMENT FORMATEUR LIMAGNE 2": "https://cdn-transverse.azureedge.net/phlogos/BC554404.jpg",
+  "C.S. PONT DU CHATEAU 3": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg",
+  "GROUPEMENT FORMATEUR LIMAGNE 3": "https://cdn-transverse.azureedge.net/phlogos/BC554404.jpg",
+  "F.C. RIOMOIS 3": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg",
+  "F.C. RIOMOIS 5": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg"
+ },
+ "matchs": [
+  {
+   "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
+   "away": "GROUPEMENT FORMATEUR LIMAGNE 3",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "home": "C.S. PONT DU CHATEAU 3",
+   "away": "F.C. RIOMOIS 3",
+   "hs": 0,
+   "as": 4
+  },
+  {
+   "home": "F.C. RIOMOIS 5",
+   "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+   "hs": 12,
+   "as": 0
+  },
+  {
+   "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
+   "away": "C.S. PONT DU CHATEAU 3",
+   "hs": 1,
+   "as": 7
+  },
+  {
+   "home": "GROUPEMENT FORMATEUR LIMAGNE 3",
+   "away": "F.C. RIOMOIS 5",
+   "hs": 0,
+   "as": 9
+  },
+  {
+   "home": "F.C. RIOMOIS 3",
+   "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+   "hs": 16,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-20T08:51:29Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-11-14T10:00",
+   "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, 63200 RIOM",
+   "matchs": [
+    {
+     "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
+     "away": "GROUPEMENT FORMATEUR LIMAGNE 3",
+     "hs": 3,
+     "as": 1
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 3",
+     "away": "F.C. RIOMOIS 3",
+     "hs": 0,
+     "as": 4
+    },
+    {
+     "home": "F.C. RIOMOIS 5",
+     "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+     "hs": 12,
+     "as": 0
+    },
+    {
+     "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
+     "away": "C.S. PONT DU CHATEAU 3",
+     "hs": 1,
+     "as": 7
+    },
+    {
+     "home": "GROUPEMENT FORMATEUR LIMAGNE 3",
+     "away": "F.C. RIOMOIS 5",
+     "hs": 0,
+     "as": 9
+    },
+    {
+     "home": "F.C. RIOMOIS 3",
+     "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+     "hs": 16,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "ep9634_46276_4_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "Poule 2",
+ "start": "2026-12-05T10:00",
+ "heure_connue": true,
+ "lieu": "STADE DU PERRET - AUZAT, BOURG, 63570 AUZAT LA COMBELLE",
+ "organisateur": "UNION SPORTIVE BASSIN MINIER",
+ "equipes": [
+  "C.S. PONT DU CHATEAU 2",
+  "ENT.F.C. ST AMANT ET TALLENDE 1",
+  "FOOTBALL CLUB PUY DE MUR 1",
+  "S.C. BILLOMOIS 1",
+  "U.S. ISSOIRE A. DU MAS 3",
+  "UNION SPORTIVE BASSIN MINIER 1"
+ ],
+ "logos": {
+  "ENT.F.C. ST AMANT ET TALLENDE 1": "https://cdn-transverse.azureedge.net/phlogos/BC546413.jpg",
+  "FOOTBALL CLUB PUY DE MUR 1": "https://cdn-transverse.azureedge.net/phlogos/BC564682.jpg",
+  "S.C. BILLOMOIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC506469.jpg",
+  "UNION SPORTIVE BASSIN MINIER 1": "https://cdn-transverse.azureedge.net/phlogos/BC560477.jpg",
+  "C.S. PONT DU CHATEAU 2": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg",
+  "U.S. ISSOIRE A. DU MAS 3": "https://cdn-transverse.azureedge.net/phlogos/BC506507.jpg"
+ },
+ "matchs": [
+  {
+   "home": "S.C. BILLOMOIS 1",
+   "away": "FOOTBALL CLUB PUY DE MUR 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "C.S. PONT DU CHATEAU 2",
+   "away": "U.S. ISSOIRE A. DU MAS 3",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
+   "away": "UNION SPORTIVE BASSIN MINIER 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "FOOTBALL CLUB PUY DE MUR 1",
+   "away": "U.S. ISSOIRE A. DU MAS 3",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "C.S. PONT DU CHATEAU 2",
+   "away": "UNION SPORTIVE BASSIN MINIER 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "S.C. BILLOMOIS 1",
+   "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-20T08:51:29Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "STADE DU PERRET - AUZAT, BOURG, 63570 AUZAT LA COMBELLE",
+   "matchs": [
+    {
+     "home": "S.C. BILLOMOIS 1",
+     "away": "FOOTBALL CLUB PUY DE MUR 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 2",
+     "away": "U.S. ISSOIRE A. DU MAS 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "away": "UNION SPORTIVE BASSIN MINIER 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 1",
+     "away": "U.S. ISSOIRE A. DU MAS 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 2",
+     "away": "UNION SPORTIVE BASSIN MINIER 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "S.C. BILLOMOIS 1",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "id": "ep9634_46284_2_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "10",
+ "poule_label": "Poule 10",
+ "start": "2026-11-21T10:00",
+ "heure_connue": true,
+ "lieu": "STADE MUNICIPAL, LE BOURG, 63250 CELLES SUR DUROLLE",
+ "organisateur": "DUROLLE FOOT",
+ "equipes": [
+  "A.S. JOB 1",
+  "A.S. JOB 2",
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+  "C.S. PONT DE DORE 2",
+  "DUROLLE FOOT 1",
+  "DUROLLE FOOT 2"
+ ],
+ "logos": {
+  "A.S. JOB 1": "https://cdn-transverse.azureedge.net/phlogos/BC534731.jpg",
+  "DUROLLE FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC580467.jpg",
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg",
+  "A.S. JOB 2": "https://cdn-transverse.azureedge.net/phlogos/BC534731.jpg",
+  "C.S. PONT DE DORE 2": "https://cdn-transverse.azureedge.net/phlogos/BC526934.jpg",
+  "DUROLLE FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC580467.jpg"
+ },
+ "matchs": [
+  {
+   "home": "DUROLLE FOOT 1",
+   "away": "A.S. JOB 1",
+   "hs": 1,
+   "as": 4
+  },
+  {
+   "home": "DUROLLE FOOT 2",
+   "away": "C.S. PONT DE DORE 2",
+   "hs": 10,
+   "as": 0
+  },
+  {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+   "away": "A.S. JOB 2",
+   "hs": 7,
+   "as": 0
+  },
+  {
+   "home": "DUROLLE FOOT 2",
+   "away": "A.S. JOB 1",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "home": "DUROLLE FOOT 1",
+   "away": "A.S. JOB 2",
+   "hs": 6,
+   "as": 1
+  },
+  {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+   "away": "C.S. PONT DE DORE 2",
+   "hs": 9,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-23T15:42:16Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "STADE MUNICIPAL, LE BOURG, 63250 CELLES SUR DUROLLE",
+   "matchs": [
+    {
+     "home": "DUROLLE FOOT 1",
+     "away": "A.S. JOB 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "DUROLLE FOOT 2",
+     "away": "C.S. PONT DE DORE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "away": "A.S. JOB 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "DUROLLE FOOT 2",
+     "away": "A.S. JOB 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "DUROLLE FOOT 1",
+     "away": "A.S. JOB 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "away": "C.S. PONT DE DORE 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-23T15:42:16Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "STADE MUNICIPAL, LE BOURG, 63250 CELLES SUR DUROLLE",
+   "matchs": [
+    {
+     "home": "DUROLLE FOOT 1",
+     "away": "A.S. JOB 1",
+     "hs": 1,
+     "as": 4
+    },
+    {
+     "home": "DUROLLE FOOT 2",
+     "away": "C.S. PONT DE DORE 2",
+     "hs": 10,
+     "as": 0
+    },
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "away": "A.S. JOB 2",
+     "hs": 7,
+     "as": 0
+    },
+    {
+     "home": "DUROLLE FOOT 2",
+     "away": "A.S. JOB 1",
+     "hs": 3,
+     "as": 1
+    },
+    {
+     "home": "DUROLLE FOOT 1",
+     "away": "A.S. JOB 2",
+     "hs": 6,
+     "as": 1
+    },
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "away": "C.S. PONT DE DORE 2",
+     "hs": 9,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

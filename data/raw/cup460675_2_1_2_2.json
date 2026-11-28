@@ -1,0 +1,67 @@
+{
+ "id": "cup460675_2_1_2_2",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "STADE CAMILLE LECLANCHÉ N°2, TERRAIN ANNEXE FOOT / RUGBY 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "CLERMONT FOOT 63 5",
+  "F. C. CLERMONT METROPOLE 3",
+  "U. J. CLERMONTOISE 1",
+  "U.S. LES MARTRES DE VEYRE 1"
+ ],
+ "logos": {
+  "U. J. CLERMONTOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC590198.jpg",
+  "F. C. CLERMONT METROPOLE 3": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
+  "CLERMONT FOOT 63 5": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg",
+  "U.S. LES MARTRES DE VEYRE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506520.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U. J. CLERMONTOISE 1",
+   "away": "F. C. CLERMONT METROPOLE 3",
+   "hs": 9,
+   "as": 3
+  },
+  {
+   "home": "CLERMONT FOOT 63 5",
+   "away": "U.S. LES MARTRES DE VEYRE 1",
+   "hs": 2,
+   "as": 4
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°2, TERRAIN ANNEXE FOOT / RUGBY 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "U. J. CLERMONTOISE 1",
+     "away": "F. C. CLERMONT METROPOLE 3",
+     "hs": 9,
+     "as": 3
+    },
+    {
+     "home": "CLERMONT FOOT 63 5",
+     "away": "U.S. LES MARTRES DE VEYRE 1",
+     "hs": 2,
+     "as": 4
+    }
+   ]
+  }
+ ]
+}

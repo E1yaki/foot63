@@ -1,0 +1,64 @@
+{
+ "id": "cup460674_2_4_3_1",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MICHEL CHAMPLEBOUX 1, 1 RUE DU STADE, VOLVIC",
+ "organisateur": "",
+ "equipes": [
+  "C.S. DE VOLVIC 1",
+  "F.C. CHATEL GUYON 1"
+ ],
+ "logos": {
+  "C.S. DE VOLVIC 1": "https://cdn-transverse.azureedge.net/phlogos/BC506562.jpg",
+  "F.C. CHATEL GUYON 1": "https://cdn-transverse.azureedge.net/phlogos/BC520289.jpg"
+ },
+ "matchs": [
+  {
+   "home": "C.S. DE VOLVIC 1",
+   "away": "F.C. CHATEL GUYON 1",
+   "hs": 5,
+   "as": 2
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MICHEL CHAMPLEBOUX 1, 1 RUE DU STADE, VOLVIC",
+   "matchs": [
+    {
+     "home": "C.S. DE VOLVIC 1",
+     "away": "F.C. CHATEL GUYON 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MICHEL CHAMPLEBOUX 1, 1 RUE DU STADE, VOLVIC",
+   "matchs": [
+    {
+     "home": "C.S. DE VOLVIC 1",
+     "away": "F.C. CHATEL GUYON 1",
+     "hs": 5,
+     "as": 2
+    }
+   ]
+  }
+ ]
+}

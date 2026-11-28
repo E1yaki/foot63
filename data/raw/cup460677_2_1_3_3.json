@@ -1,0 +1,64 @@
+{
+ "id": "cup460677_2_1_3_3",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE PAUL MOSNIER, RUE DU STADE, ENNEZAT",
+ "organisateur": "",
+ "equipes": [
+  "F.C. PLAUZAT-CHAMPEIX 2",
+  "U.S. ENNEZAT 2"
+ ],
+ "logos": {
+  "U.S. ENNEZAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC506501.jpg",
+  "F.C. PLAUZAT-CHAMPEIX 2": "https://cdn-transverse.azureedge.net/phlogos/BC529886.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. ENNEZAT 2",
+   "away": "F.C. PLAUZAT-CHAMPEIX 2",
+   "hs": 4,
+   "as": 2
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE PAUL MOSNIER, RUE DU STADE, ENNEZAT",
+   "matchs": [
+    {
+     "home": "U.S. ENNEZAT 2",
+     "away": "F.C. PLAUZAT-CHAMPEIX 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE PAUL MOSNIER, RUE DU STADE, ENNEZAT",
+   "matchs": [
+    {
+     "home": "U.S. ENNEZAT 2",
+     "away": "F.C. PLAUZAT-CHAMPEIX 2",
+     "hs": 4,
+     "as": 2
+    }
+   ]
+  }
+ ]
+}

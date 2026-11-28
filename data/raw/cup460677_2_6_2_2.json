@@ -1,0 +1,51 @@
+{
+ "id": "cup460677_2_6_2_2",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "6",
+ "poule_label": "POULE F",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, VERTOLAYE",
+ "organisateur": "",
+ "equipes": [
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+  "S.A. THIERNOIS 4"
+ ],
+ "logos": {
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg",
+  "S.A. THIERNOIS 4": "https://cdn-transverse.azureedge.net/phlogos/BC508776.jpg"
+ },
+ "matchs": [
+  {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+   "away": "S.A. THIERNOIS 4",
+   "hs": 2,
+   "as": 2
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, VERTOLAYE",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+     "away": "S.A. THIERNOIS 4",
+     "hs": 2,
+     "as": 2
+    }
+   ]
+  }
+ ]
+}

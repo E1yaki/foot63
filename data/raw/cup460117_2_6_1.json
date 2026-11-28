@@ -1,0 +1,102 @@
+{
+ "id": "cup460117_2_6_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "6",
+ "poule_label": "POULE 6",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "C.S. PONT DE DORE 1",
+  "ECUREUILS FRANC ROSIER 2",
+  "FOOTBALL CLUB PUY DE MUR 1"
+ ],
+ "logos": {
+  "ECUREUILS FRANC ROSIER 2": "https://cdn-transverse.azureedge.net/phlogos/BC526932.jpg",
+  "FOOTBALL CLUB PUY DE MUR 1": "https://cdn-transverse.azureedge.net/phlogos/BC564682.jpg",
+  "C.S. PONT DE DORE 1": "https://cdn-transverse.azureedge.net/phlogos/BC526934.jpg"
+ },
+ "matchs": [
+  {
+   "home": "ECUREUILS FRANC ROSIER 2",
+   "away": "FOOTBALL CLUB PUY DE MUR 1",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "home": "ECUREUILS FRANC ROSIER 2",
+   "away": "C.S. PONT DE DORE 1",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "home": "FOOTBALL CLUB PUY DE MUR 1",
+   "away": "C.S. PONT DE DORE 1",
+   "hs": 0,
+   "as": 4
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-19T07:10:15Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "ECUREUILS FRANC ROSIER 2",
+     "away": "FOOTBALL CLUB PUY DE MUR 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "ECUREUILS FRANC ROSIER 2",
+     "away": "C.S. PONT DE DORE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 1",
+     "away": "C.S. PONT DE DORE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-19T07:10:15Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "ECUREUILS FRANC ROSIER 2",
+     "away": "FOOTBALL CLUB PUY DE MUR 1",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "ECUREUILS FRANC ROSIER 2",
+     "away": "C.S. PONT DE DORE 1",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 1",
+     "away": "C.S. PONT DE DORE 1",
+     "hs": 0,
+     "as": 4
+    }
+   ]
+  }
+ ]
+}

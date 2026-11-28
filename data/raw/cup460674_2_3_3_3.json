@@ -1,0 +1,64 @@
+{
+ "id": "cup460674_2_3_3_3",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE DU PARC DE LA FRATERNITÉ, Rue Alphonse Daudet, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "CLERMONT FOOT 63 3",
+  "F. C. CLERMONT METROPOLE 2"
+ ],
+ "logos": {
+  "F. C. CLERMONT METROPOLE 2": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
+  "CLERMONT FOOT 63 3": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F. C. CLERMONT METROPOLE 2",
+   "away": "CLERMONT FOOT 63 3",
+   "hs": 3,
+   "as": 8
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-23T08:02:26Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE DU PARC DE LA FRATERNITÉ, Rue Alphonse Daudet, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 2",
+     "away": "CLERMONT FOOT 63 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-23T08:02:26Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE DU PARC DE LA FRATERNITÉ, Rue Alphonse Daudet, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 2",
+     "away": "CLERMONT FOOT 63 3",
+     "hs": 3,
+     "as": 8
+    }
+   ]
+  }
+ ]
+}

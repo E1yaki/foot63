@@ -1,0 +1,102 @@
+{
+ "id": "cup460117_2_19_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "19",
+ "poule_label": "POULE 19",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MUNICIPAL, CHEMIN DE COUDES, PLAUZAT",
+ "organisateur": "",
+ "equipes": [
+  "C.O. VEYRE MONTON 1",
+  "F.C. PLAUZAT-CHAMPEIX 1",
+  "U.S. ISSOIRE A. DU MAS 3"
+ ],
+ "logos": {
+  "U.S. ISSOIRE A. DU MAS 3": "https://cdn-transverse.azureedge.net/phlogos/BC506507.jpg",
+  "F.C. PLAUZAT-CHAMPEIX 1": "https://cdn-transverse.azureedge.net/phlogos/BC529886.jpg",
+  "C.O. VEYRE MONTON 1": "https://cdn-transverse.azureedge.net/phlogos/BC532169.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. ISSOIRE A. DU MAS 3",
+   "away": "F.C. PLAUZAT-CHAMPEIX 1",
+   "hs": 0,
+   "as": 9
+  },
+  {
+   "home": "F.C. PLAUZAT-CHAMPEIX 1",
+   "away": "C.O. VEYRE MONTON 1",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "home": "U.S. ISSOIRE A. DU MAS 3",
+   "away": "C.O. VEYRE MONTON 1",
+   "hs": 0,
+   "as": 7
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-20T14:00:59Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE MUNICIPAL, CHEMIN DE COUDES, PLAUZAT",
+   "matchs": [
+    {
+     "home": "U.S. ISSOIRE A. DU MAS 3",
+     "away": "F.C. PLAUZAT-CHAMPEIX 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. PLAUZAT-CHAMPEIX 1",
+     "away": "C.O. VEYRE MONTON 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. ISSOIRE A. DU MAS 3",
+     "away": "C.O. VEYRE MONTON 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-20T14:00:59Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE MUNICIPAL, CHEMIN DE COUDES, PLAUZAT",
+   "matchs": [
+    {
+     "home": "U.S. ISSOIRE A. DU MAS 3",
+     "away": "F.C. PLAUZAT-CHAMPEIX 1",
+     "hs": 0,
+     "as": 9
+    },
+    {
+     "home": "F.C. PLAUZAT-CHAMPEIX 1",
+     "away": "C.O. VEYRE MONTON 1",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "U.S. ISSOIRE A. DU MAS 3",
+     "away": "C.O. VEYRE MONTON 1",
+     "hs": 0,
+     "as": 7
+    }
+   ]
+  }
+ ]
+}

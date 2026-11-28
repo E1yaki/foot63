@@ -1,0 +1,64 @@
+{
+ "id": "cup460677_2_3_3_3",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE SERGE LANCELOT, LA PRADE, MONTAIGUT EN COMBRAILLE",
+ "organisateur": "",
+ "equipes": [
+  "A.S. MONTFERRANDAISE 1",
+  "F.C. NORD COMBRAILLE 2"
+ ],
+ "logos": {
+  "F.C. NORD COMBRAILLE 2": "https://cdn-transverse.azureedge.net/phlogos/BC547675.jpg",
+  "A.S. MONTFERRANDAISE 5": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. NORD COMBRAILLE 2",
+   "away": "A.S. MONTFERRANDAISE 1",
+   "hs": 0,
+   "as": 7
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE SERGE LANCELOT, LA PRADE, MONTAIGUT EN COMBRAILLE",
+   "matchs": [
+    {
+     "home": "F.C. NORD COMBRAILLE 2",
+     "away": "A.S. MONTFERRANDAISE 5",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE SERGE LANCELOT, LA PRADE, MONTAIGUT EN COMBRAILLE",
+   "matchs": [
+    {
+     "home": "F.C. NORD COMBRAILLE 2",
+     "away": "A.S. MONTFERRANDAISE 1",
+     "hs": 0,
+     "as": 7
+    }
+   ]
+  }
+ ]
+}

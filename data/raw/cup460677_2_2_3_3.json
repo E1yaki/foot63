@@ -1,0 +1,64 @@
+{
+ "id": "cup460677_2_2_3_3",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE SERGE AMEILBONNE, RUE DU STADE, AYDAT",
+ "organisateur": "",
+ "equipes": [
+  "A.S. ROMAGNAT 1",
+  "F.C. AYDAT 1"
+ ],
+ "logos": {
+  "F.C. AYDAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC524678.jpg",
+  "A.S. ROMAGNAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC516330.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. AYDAT 1",
+   "away": "A.S. ROMAGNAT 1",
+   "hs": 2,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-22T12:21:30Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE SERGE AMEILBONNE, RUE DU STADE, AYDAT",
+   "matchs": [
+    {
+     "home": "F.C. AYDAT 1",
+     "away": "A.S. ROMAGNAT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-22T12:21:30Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE SERGE AMEILBONNE, RUE DU STADE, AYDAT",
+   "matchs": [
+    {
+     "home": "F.C. AYDAT 1",
+     "away": "A.S. ROMAGNAT 1",
+     "hs": 2,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

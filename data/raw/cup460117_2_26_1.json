@@ -1,0 +1,102 @@
+{
+ "id": "cup460117_2_26_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "26",
+ "poule_label": "POULE 26",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "STADE PAUL MOSNIER, RUE DU STADE, ENNEZAT",
+ "organisateur": "",
+ "equipes": [
+  "CLERMONT ACADEMY 1",
+  "U. J. CLERMONTOISE 1",
+  "U.S. ENNEZAT 1"
+ ],
+ "logos": {
+  "CLERMONT ACADEMY 1": "https://cdn-transverse.azureedge.net/phlogos/BC565247.jpg",
+  "U. J. CLERMONTOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC590198.jpg",
+  "U.S. ENNEZAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC506501.jpg"
+ },
+ "matchs": [
+  {
+   "home": "CLERMONT ACADEMY 1",
+   "away": "U. J. CLERMONTOISE 1",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "home": "CLERMONT ACADEMY 1",
+   "away": "U.S. ENNEZAT 1",
+   "hs": 0,
+   "as": 0
+  },
+  {
+   "home": "U. J. CLERMONTOISE 1",
+   "away": "U.S. ENNEZAT 1",
+   "hs": 4,
+   "as": 1
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-18T11:29:37Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE PAUL MOSNIER, RUE DU STADE, ENNEZAT",
+   "matchs": [
+    {
+     "home": "CLERMONT ACADEMY 1",
+     "away": "U. J. CLERMONTOISE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "CLERMONT ACADEMY 1",
+     "away": "U.S. ENNEZAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U. J. CLERMONTOISE 1",
+     "away": "U.S. ENNEZAT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-18T11:29:37Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE PAUL MOSNIER, RUE DU STADE, ENNEZAT",
+   "matchs": [
+    {
+     "home": "CLERMONT ACADEMY 1",
+     "away": "U. J. CLERMONTOISE 1",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "CLERMONT ACADEMY 1",
+     "away": "U.S. ENNEZAT 1",
+     "hs": 0,
+     "as": 0
+    },
+    {
+     "home": "U. J. CLERMONTOISE 1",
+     "away": "U.S. ENNEZAT 1",
+     "hs": 4,
+     "as": 1
+    }
+   ]
+  }
+ ]
+}

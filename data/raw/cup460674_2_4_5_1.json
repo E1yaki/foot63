@@ -1,0 +1,66 @@
+{
+ "id": "cup460674_2_4_5_1",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-12-05T14:00",
+ "heure_connue": true,
+ "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, RIOM",
+ "organisateur": "",
+ "equipes": [
+  "C.S. DE VOLVIC 1",
+  "F.C. RIOMOIS 3"
+ ],
+ "logos": {
+  "HAUTE COMBRAILLE FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC580473.jpg",
+  "U.S. ENNEZAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC506501.jpg",
+  "F.C. RIOMOIS 3": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg",
+  "C.S. DE VOLVIC 1": "https://cdn-transverse.azureedge.net/phlogos/BC506562.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. RIOMOIS 3",
+   "away": "C.S. DE VOLVIC 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-27T13:25:23Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-12-05T13:30",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "HAUTE COMBRAILLE FOOT 1",
+     "away": "U.S. ENNEZAT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-27T13:25:23Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, RIOM",
+   "matchs": [
+    {
+     "home": "F.C. RIOMOIS 3",
+     "away": "C.S. DE VOLVIC 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

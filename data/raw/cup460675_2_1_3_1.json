@@ -1,0 +1,64 @@
+{
+ "id": "cup460675_2_1_3_1",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE DANIEL PAPILLAUD, RUE DE LA GANTIERE, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "CLERMONT FOOT 63 5",
+  "F. C. CLERMONT METROPOLE 3"
+ ],
+ "logos": {
+  "F. C. CLERMONT METROPOLE 3": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
+  "CLERMONT FOOT 63 5": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F. C. CLERMONT METROPOLE 3",
+   "away": "CLERMONT FOOT 63 5",
+   "hs": 4,
+   "as": 4
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE DANIEL PAPILLAUD, RUE DE LA GANTIERE, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 3",
+     "away": "CLERMONT FOOT 63 5",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE DANIEL PAPILLAUD, RUE DE LA GANTIERE, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 3",
+     "away": "CLERMONT FOOT 63 5",
+     "hs": 4,
+     "as": 4
+    }
+   ]
+  }
+ ]
+}

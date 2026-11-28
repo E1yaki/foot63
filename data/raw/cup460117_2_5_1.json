@@ -1,0 +1,102 @@
+{
+ "id": "cup460117_2_5_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "5",
+ "poule_label": "POULE 5",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "STADE DU VERNADEL, CHEMIN DES CHARRETIERS, LEZOUX",
+ "organisateur": "",
+ "equipes": [
+  "C.S. PONT DU CHATEAU 1",
+  "F.C. LEZOUX 1",
+  "R. S. LUZILLAT CHARNAT VINZELLES 1"
+ ],
+ "logos": {
+  "F.C. LEZOUX 1": "https://cdn-transverse.azureedge.net/phlogos/BC517723.jpg",
+  "C.S. PONT DU CHATEAU 1": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg",
+  "R. S. LUZILLAT CHARNAT VINZELLES 1": "https://cdn-transverse.azureedge.net/phlogos/BC582673.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. LEZOUX 1",
+   "away": "C.S. PONT DU CHATEAU 1",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "home": "F.C. LEZOUX 1",
+   "away": "R. S. LUZILLAT CHARNAT VINZELLES 1",
+   "hs": 5,
+   "as": 0
+  },
+  {
+   "home": "C.S. PONT DU CHATEAU 1",
+   "away": "R. S. LUZILLAT CHARNAT VINZELLES 1",
+   "hs": 7,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-19T06:48:40Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE DU VERNADEL, CHEMIN DES CHARRETIERS, LEZOUX",
+   "matchs": [
+    {
+     "home": "F.C. LEZOUX 1",
+     "away": "C.S. PONT DU CHATEAU 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. LEZOUX 1",
+     "away": "R. S. LUZILLAT CHARNAT VINZELLES 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 1",
+     "away": "R. S. LUZILLAT CHARNAT VINZELLES 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-19T06:48:40Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE DU VERNADEL, CHEMIN DES CHARRETIERS, LEZOUX",
+   "matchs": [
+    {
+     "home": "F.C. LEZOUX 1",
+     "away": "C.S. PONT DU CHATEAU 1",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "F.C. LEZOUX 1",
+     "away": "R. S. LUZILLAT CHARNAT VINZELLES 1",
+     "hs": 5,
+     "as": 0
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 1",
+     "away": "R. S. LUZILLAT CHARNAT VINZELLES 1",
+     "hs": 7,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "cup460677_2_4_2_2",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "STADE LES POINTILLOUX 1, RUE DU STADE LES POINTILLOUX, CHAPPES",
+ "organisateur": "",
+ "equipes": [
+  "GROUPEMENT FORMATEUR LIMAGNE 2",
+  "U.S. MENETROL 1"
+ ],
+ "logos": {
+  "GROUPEMENT FORMATEUR LIMAGNE 2": "https://cdn-transverse.azureedge.net/phlogos/BC554404.jpg",
+  "U.S. MENETROL 1": "https://cdn-transverse.azureedge.net/phlogos/BC537754.jpg"
+ },
+ "matchs": [
+  {
+   "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
+   "away": "U.S. MENETROL 1",
+   "hs": 3,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "STADE LES POINTILLOUX 1, RUE DU STADE LES POINTILLOUX, CHAPPES",
+   "matchs": [
+    {
+     "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
+     "away": "U.S. MENETROL 1",
+     "hs": 3,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

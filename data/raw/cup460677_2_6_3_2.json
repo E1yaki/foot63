@@ -1,0 +1,64 @@
+{
+ "id": "cup460677_2_6_3_2",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "6",
+ "poule_label": "POULE F",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE JEAN COUSTÈS 1, ROUTE D'ARDES SUR COUZE, ST GERMAIN LEMBRON",
+ "organisateur": "",
+ "equipes": [
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+  "E.S. ST GERMINOISE 1"
+ ],
+ "logos": {
+  "E.S. ST GERMINOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC516806.jpg",
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg"
+ },
+ "matchs": [
+  {
+   "home": "E.S. ST GERMINOISE 1",
+   "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+   "hs": 1,
+   "as": 5
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE JEAN COUSTÈS 1, ROUTE D'ARDES SUR COUZE, ST GERMAIN LEMBRON",
+   "matchs": [
+    {
+     "home": "E.S. ST GERMINOISE 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE JEAN COUSTÈS 1, ROUTE D'ARDES SUR COUZE, ST GERMAIN LEMBRON",
+   "matchs": [
+    {
+     "home": "E.S. ST GERMINOISE 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+     "hs": 1,
+     "as": 5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "cup460675_2_4_3_1",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "F.C. NORD LIMAGNE 1",
+  "U.S. ST GERVAISIENNE 1"
+ ],
+ "logos": {
+  "U.S. ST GERVAISIENNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC514515.jpg",
+  "F.C. NORD LIMAGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC563628.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. ST GERVAISIENNE 1",
+   "away": "F.C. NORD LIMAGNE 1",
+   "hs": 1,
+   "as": 9
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "U.S. ST GERVAISIENNE 1",
+     "away": "F.C. NORD LIMAGNE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "U.S. ST GERVAISIENNE 1",
+     "away": "F.C. NORD LIMAGNE 1",
+     "hs": 1,
+     "as": 9
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "cup460673_2_3_3_2",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE ANGEL RECH, ALLEE DES SPORTS, CHAMBARON SUR MORGE",
+ "organisateur": "",
+ "equipes": [
+  "ECUREUILS FRANC ROSIER 1",
+  "GJ SCB FOOT 1"
+ ],
+ "logos": {
+  "GJ SCB FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC560516.jpg",
+  "ECUREUILS FRANC ROSIER 1": "https://cdn-transverse.azureedge.net/phlogos/BC526932.jpg"
+ },
+ "matchs": [
+  {
+   "home": "GJ SCB FOOT 1",
+   "away": "ECUREUILS FRANC ROSIER 1",
+   "hs": 1,
+   "as": 4
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE ANGEL RECH, ALLEE DES SPORTS, CHAMBARON SUR MORGE",
+   "matchs": [
+    {
+     "home": "GJ SCB FOOT 1",
+     "away": "ECUREUILS FRANC ROSIER 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE ANGEL RECH, ALLEE DES SPORTS, CHAMBARON SUR MORGE",
+   "matchs": [
+    {
+     "home": "GJ SCB FOOT 1",
+     "away": "ECUREUILS FRANC ROSIER 1",
+     "hs": 1,
+     "as": 4
+    }
+   ]
+  }
+ ]
+}

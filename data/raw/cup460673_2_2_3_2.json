@@ -1,0 +1,64 @@
+{
+ "id": "cup460673_2_2_3_2",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE CAMILLE LECLANCHÉ N°1, 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "ESP. CEYRATOISE 1",
+  "F. C. CLERMONT METROPOLE 1"
+ ],
+ "logos": {
+  "F. C. CLERMONT METROPOLE 1": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
+  "ESP. CEYRATOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC529030.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F. C. CLERMONT METROPOLE 1",
+   "away": "ESP. CEYRATOISE 1",
+   "hs": 0,
+   "as": 6
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-23T15:42:16Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°1, 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 1",
+     "away": "ESP. CEYRATOISE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-23T15:42:16Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°1, 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 1",
+     "away": "ESP. CEYRATOISE 1",
+     "hs": 0,
+     "as": 6
+    }
+   ]
+  }
+ ]
+}

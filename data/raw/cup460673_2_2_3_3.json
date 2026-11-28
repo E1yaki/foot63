@@ -1,0 +1,64 @@
+{
+ "id": "cup460673_2_2_3_3",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE DU BREUIL, CHEMIN DU BREUIL, ROYAT",
+ "organisateur": "",
+ "equipes": [
+  "A.S. ROYAT A.C. 1",
+  "GROUPEMENT DE L'AUZON 1"
+ ],
+ "logos": {
+  "A.S. ROYAT A.C. 1": "https://cdn-transverse.azureedge.net/phlogos/BC524117.jpg",
+  "GROUPEMENT DE L'AUZON 1": "https://cdn-transverse.azureedge.net/phlogos/BC581946.jpg"
+ },
+ "matchs": [
+  {
+   "home": "A.S. ROYAT A.C. 1",
+   "away": "GROUPEMENT DE L'AUZON 1",
+   "hs": 4,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE DU BREUIL, CHEMIN DU BREUIL, ROYAT",
+   "matchs": [
+    {
+     "home": "A.S. ROYAT A.C. 1",
+     "away": "GROUPEMENT DE L'AUZON 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE DU BREUIL, CHEMIN DU BREUIL, ROYAT",
+   "matchs": [
+    {
+     "home": "A.S. ROYAT A.C. 1",
+     "away": "GROUPEMENT DE L'AUZON 1",
+     "hs": 4,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

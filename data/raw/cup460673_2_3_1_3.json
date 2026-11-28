@@ -1,0 +1,51 @@
+{
+ "id": "cup460673_2_3_1_3",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-07T11:00",
+ "heure_connue": true,
+ "lieu": "STADE ANGEL RECH, ALLEE DES SPORTS, CHAMBARON SUR MORGE",
+ "organisateur": "",
+ "equipes": [
+  "A. S. CLERMONT SAINT JACQUES FOOT 2",
+  "GJ SCB FOOT 1"
+ ],
+ "logos": {
+  "GJ SCB FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC560516.jpg",
+  "A. S. CLERMONT SAINT JACQUES FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC525985.jpg"
+ },
+ "matchs": [
+  {
+   "home": "GJ SCB FOOT 1",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+   "hs": 1,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-07T11:00",
+   "lieu": "STADE ANGEL RECH, ALLEE DES SPORTS, CHAMBARON SUR MORGE",
+   "matchs": [
+    {
+     "home": "GJ SCB FOOT 1",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "hs": 1,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "cup460675_2_3_2_1",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "C.S. DE VOLVIC 3",
+  "U.S. MARINGUOISE 1"
+ ],
+ "logos": {
+  "C.S. DE VOLVIC 3": "https://cdn-transverse.azureedge.net/phlogos/BC506562.jpg",
+  "U.S. MARINGUOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506518.jpg"
+ },
+ "matchs": [
+  {
+   "home": "C.S. DE VOLVIC 3",
+   "away": "U.S. MARINGUOISE 1",
+   "hs": 1,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "C.S. DE VOLVIC 3",
+     "away": "U.S. MARINGUOISE 1",
+     "hs": 1,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

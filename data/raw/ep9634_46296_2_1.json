@@ -1,0 +1,163 @@
+{
+ "id": "ep9634_46296_2_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "22",
+ "poule_label": "Poule 22",
+ "start": "2026-11-21T10:00",
+ "heure_connue": true,
+ "lieu": "STADE CROIX SAINT GÉRAUD 1, RUE DE CLERMONT, 63112 BLANZAT",
+ "organisateur": "F.C. BLANZAT",
+ "equipes": [
+  "A.S.  MONTFERRANDAISE 3",
+  "C.S. DE VOLVIC 2",
+  "CLERMONT FOOT 63 4",
+  "F.C. BLANZAT 1",
+  "F.C. BLANZAT 2",
+  "F.C. CHATEL GUYON 2"
+ ],
+ "logos": {
+  "F.C. BLANZAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC533382.jpg",
+  "C.S. DE VOLVIC 2": "https://cdn-transverse.azureedge.net/phlogos/BC506562.jpg",
+  "F.C. BLANZAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC533382.jpg",
+  "F.C. CHATEL GUYON 2": "https://cdn-transverse.azureedge.net/phlogos/BC520289.jpg",
+  "A.S.  MONTFERRANDAISE 3": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg",
+  "CLERMONT FOOT 63 4": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg"
+ },
+ "matchs": [
+  {
+   "home": "A.S.  MONTFERRANDAISE 3",
+   "away": "F.C. BLANZAT 1",
+   "hs": 5,
+   "as": 0
+  },
+  {
+   "home": "CLERMONT FOOT 63 4",
+   "away": "F.C. CHATEL GUYON 2",
+   "hs": 6,
+   "as": 0
+  },
+  {
+   "home": "C.S. DE VOLVIC 2",
+   "away": "F.C. BLANZAT 2",
+   "hs": 1,
+   "as": 3
+  },
+  {
+   "home": "CLERMONT FOOT 63 4",
+   "away": "F.C. BLANZAT 1",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "home": "A.S.  MONTFERRANDAISE 3",
+   "away": "F.C. BLANZAT 2",
+   "hs": 7,
+   "as": 0
+  },
+  {
+   "home": "C.S. DE VOLVIC 2",
+   "away": "F.C. CHATEL GUYON 2",
+   "hs": 4,
+   "as": 4
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-23T10:06:34Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "STADE CROIX SAINT GÉRAUD 1, RUE DE CLERMONT, 63112 BLANZAT",
+   "matchs": [
+    {
+     "home": "A.S.  MONTFERRANDAISE 3",
+     "away": "F.C. BLANZAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "CLERMONT FOOT 63 4",
+     "away": "F.C. CHATEL GUYON 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. DE VOLVIC 2",
+     "away": "F.C. BLANZAT 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "CLERMONT FOOT 63 4",
+     "away": "F.C. BLANZAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A.S.  MONTFERRANDAISE 3",
+     "away": "F.C. BLANZAT 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. DE VOLVIC 2",
+     "away": "F.C. CHATEL GUYON 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-23T10:06:34Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "STADE CROIX SAINT GÉRAUD 1, RUE DE CLERMONT, 63112 BLANZAT",
+   "matchs": [
+    {
+     "home": "A.S.  MONTFERRANDAISE 3",
+     "away": "F.C. BLANZAT 1",
+     "hs": 5,
+     "as": 0
+    },
+    {
+     "home": "CLERMONT FOOT 63 4",
+     "away": "F.C. CHATEL GUYON 2",
+     "hs": 6,
+     "as": 0
+    },
+    {
+     "home": "C.S. DE VOLVIC 2",
+     "away": "F.C. BLANZAT 2",
+     "hs": 1,
+     "as": 3
+    },
+    {
+     "home": "CLERMONT FOOT 63 4",
+     "away": "F.C. BLANZAT 1",
+     "hs": 3,
+     "as": 1
+    },
+    {
+     "home": "A.S.  MONTFERRANDAISE 3",
+     "away": "F.C. BLANZAT 2",
+     "hs": 7,
+     "as": 0
+    },
+    {
+     "home": "C.S. DE VOLVIC 2",
+     "away": "F.C. CHATEL GUYON 2",
+     "hs": 4,
+     "as": 4
+    }
+   ]
+  }
+ ]
+}

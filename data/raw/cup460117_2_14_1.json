@@ -1,0 +1,102 @@
+{
+ "id": "cup460117_2_14_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "14",
+ "poule_label": "POULE 14",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "STADE PAUL MOSNIER, RUE DU STADE, ENNEZAT",
+ "organisateur": "",
+ "equipes": [
+  "A.S. MONTFERRANDAISE 2",
+  "F. C. CLERMONT METROPOLE 3",
+  "U.S. ENNEZAT 2"
+ ],
+ "logos": {
+  "A.S. MONTFERRANDAISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg",
+  "F. C. CLERMONT METROPOLE 3": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
+  "U.S. ENNEZAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC506501.jpg"
+ },
+ "matchs": [
+  {
+   "home": "A.S. MONTFERRANDAISE 2",
+   "away": "F. C. CLERMONT METROPOLE 3",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "home": "A.S. MONTFERRANDAISE 2",
+   "away": "U.S. ENNEZAT 2",
+   "hs": 23,
+   "as": 0
+  },
+  {
+   "home": "F. C. CLERMONT METROPOLE 3",
+   "away": "U.S. ENNEZAT 2",
+   "hs": 3,
+   "as": 2
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-18T11:29:37Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE PAUL MOSNIER, RUE DU STADE, ENNEZAT",
+   "matchs": [
+    {
+     "home": "A.S. MONTFERRANDAISE 2",
+     "away": "F. C. CLERMONT METROPOLE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A.S. MONTFERRANDAISE 2",
+     "away": "U.S. ENNEZAT 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F. C. CLERMONT METROPOLE 3",
+     "away": "U.S. ENNEZAT 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-18T11:29:37Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE PAUL MOSNIER, RUE DU STADE, ENNEZAT",
+   "matchs": [
+    {
+     "home": "A.S. MONTFERRANDAISE 2",
+     "away": "F. C. CLERMONT METROPOLE 3",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "A.S. MONTFERRANDAISE 2",
+     "away": "U.S. ENNEZAT 2",
+     "hs": 23,
+     "as": 0
+    },
+    {
+     "home": "F. C. CLERMONT METROPOLE 3",
+     "away": "U.S. ENNEZAT 2",
+     "hs": 3,
+     "as": 2
+    }
+   ]
+  }
+ ]
+}

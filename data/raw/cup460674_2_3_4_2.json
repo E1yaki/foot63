@@ -1,0 +1,66 @@
+{
+ "id": "cup460674_2_3_4_2",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-28T14:00",
+ "heure_connue": true,
+ "lieu": "STADE DU VERNADEL, CHEMIN DES CHARRETIERS, LEZOUX",
+ "organisateur": "",
+ "equipes": [
+  "A. S. CLERMONT SAINT JACQUES FOOT 1",
+  "F.C. LEZOUX 1"
+ ],
+ "logos": {
+  "F. C. CLERMONT METROPOLE 2": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
+  "S.A. THIERNOIS 3": "https://cdn-transverse.azureedge.net/phlogos/BC508776.jpg",
+  "F.C. LEZOUX 1": "https://cdn-transverse.azureedge.net/phlogos/BC517723.jpg",
+  "A. S. CLERMONT SAINT JACQUES FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC525985.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. LEZOUX 1",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-27T13:25:23Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE DU PARC DE LA FRATERNITÉ, Rue Alphonse Daudet, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 2",
+     "away": "S.A. THIERNOIS 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-27T13:25:23Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE DU VERNADEL, CHEMIN DES CHARRETIERS, LEZOUX",
+   "matchs": [
+    {
+     "home": "F.C. LEZOUX 1",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

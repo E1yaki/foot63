@@ -1,0 +1,102 @@
+{
+ "id": "cup460117_2_1_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "1",
+ "poule_label": "POULE 1",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "STADE ETIENNE BONHOMME, AVENUE PIERRE DE COUBERTIN, COURPIERE",
+ "organisateur": "",
+ "equipes": [
+  "FOOTBALL CLUB PUY DE MUR 2",
+  "GROUPEMENT DE L'AUZON 1",
+  "U.S. COURPIEROISE 1"
+ ],
+ "logos": {
+  "GROUPEMENT DE L'AUZON 1": "https://cdn-transverse.azureedge.net/phlogos/BC581946.jpg",
+  "U.S. COURPIEROISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506497.jpg",
+  "FOOTBALL CLUB PUY DE MUR 2": "https://cdn-transverse.azureedge.net/phlogos/BC564682.jpg"
+ },
+ "matchs": [
+  {
+   "home": "GROUPEMENT DE L'AUZON 1",
+   "away": "U.S. COURPIEROISE 1",
+   "hs": 4,
+   "as": 1
+  },
+  {
+   "home": "GROUPEMENT DE L'AUZON 1",
+   "away": "FOOTBALL CLUB PUY DE MUR 2",
+   "hs": 13,
+   "as": 0
+  },
+  {
+   "home": "U.S. COURPIEROISE 1",
+   "away": "FOOTBALL CLUB PUY DE MUR 2",
+   "hs": 4,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-19T10:14:35Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE ETIENNE BONHOMME, AVENUE PIERRE DE COUBERTIN, COURPIERE",
+   "matchs": [
+    {
+     "home": "GROUPEMENT DE L'AUZON 1",
+     "away": "U.S. COURPIEROISE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "GROUPEMENT DE L'AUZON 1",
+     "away": "FOOTBALL CLUB PUY DE MUR 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. COURPIEROISE 1",
+     "away": "FOOTBALL CLUB PUY DE MUR 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-19T10:14:35Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE ETIENNE BONHOMME, AVENUE PIERRE DE COUBERTIN, COURPIERE",
+   "matchs": [
+    {
+     "home": "GROUPEMENT DE L'AUZON 1",
+     "away": "U.S. COURPIEROISE 1",
+     "hs": 4,
+     "as": 1
+    },
+    {
+     "home": "GROUPEMENT DE L'AUZON 1",
+     "away": "FOOTBALL CLUB PUY DE MUR 2",
+     "hs": 13,
+     "as": 0
+    },
+    {
+     "home": "U.S. COURPIEROISE 1",
+     "away": "FOOTBALL CLUB PUY DE MUR 2",
+     "hs": 4,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

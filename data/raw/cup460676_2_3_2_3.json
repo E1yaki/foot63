@@ -1,0 +1,51 @@
+{
+ "id": "cup460676_2_3_2_3",
+ "cat": "u13-d4",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "STADE DE LA VOUÉE 1, BOULEVARD DESAIX, CHATEL GUYON",
+ "organisateur": "",
+ "equipes": [
+  "AULNAT SP. 2",
+  "F.C. CHATEL GUYON 2"
+ ],
+ "logos": {
+  "F.C. CHATEL GUYON 2": "https://cdn-transverse.azureedge.net/phlogos/BC520289.jpg",
+  "AULNAT SP. 2": "https://cdn-transverse.azureedge.net/phlogos/BC521920.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. CHATEL GUYON 2",
+   "away": "AULNAT SP. 2",
+   "hs": 9,
+   "as": 5
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "STADE DE LA VOUÉE 1, BOULEVARD DESAIX, CHATEL GUYON",
+   "matchs": [
+    {
+     "home": "F.C. CHATEL GUYON 2",
+     "away": "AULNAT SP. 2",
+     "hs": 9,
+     "as": 5
+    }
+   ]
+  }
+ ]
+}

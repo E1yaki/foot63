@@ -1,0 +1,126 @@
+{
+ "id": "9638_9007_15130_39907_38100_2",
+ "cat": "u13-d2",
+ "cat_label": "U13 D2",
+ "phase": 1,
+ "phase_label": "Phase 1",
+ "poule": "C",
+ "poule_label": "Poule C",
+ "start": "2026-10-10T14:00",
+ "lieu": "BROMONT LAMOTHE - STADE MUNICIPAL",
+ "organisateur": "VAL DE SIOULE FOOT",
+ "equipes": [
+  "U.S. ST GERVAISIENNE 1",
+  "F.C. CHATEL GUYON 1",
+  "VAL DE SIOULE FOOT 1"
+ ],
+ "logos": {
+  "U.S. ST GERVAISIENNE 1": "logos/BC514515.jpg",
+  "F.C. CHATEL GUYON 1": "logos/BC520289.jpg",
+  "VAL DE SIOULE FOOT 1": "logos/BC582409.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. ST GERVAISIENNE 1",
+   "away": "F.C. CHATEL GUYON 1",
+   "hs": 0,
+   "as": 3
+  },
+  {
+   "home": "U.S. ST GERVAISIENNE 1",
+   "away": "VAL DE SIOULE FOOT 1",
+   "hs": 1,
+   "as": 7
+  },
+  {
+   "home": "F.C. CHATEL GUYON 1",
+   "away": "VAL DE SIOULE FOOT 1",
+   "hs": 3,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "first_seen": "2026-09-20T18:03:12Z",
+ "last_seen": "2026-10-31T14:47:38Z",
+ "last_change": "2026-10-12T11:41:37Z",
+ "history": [
+  {
+   "ts": "2026-09-20T18:03:12Z",
+   "start": "2026-10-10T14:00",
+   "lieu": "CHAPDES BEAUFORT - STADE HENRI LONGCHAMBON",
+   "matchs": [
+    {
+     "home": "U.S. ST GERVAISIENNE 1",
+     "away": "F.C. CHATEL GUYON 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. ST GERVAISIENNE 1",
+     "away": "VAL DE SIOULE FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. CHATEL GUYON 1",
+     "away": "VAL DE SIOULE FOOT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-11T10:08:54Z",
+   "start": "2026-10-10T14:00",
+   "lieu": "BROMONT LAMOTHE - STADE MUNICIPAL",
+   "matchs": [
+    {
+     "home": "U.S. ST GERVAISIENNE 1",
+     "away": "F.C. CHATEL GUYON 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. ST GERVAISIENNE 1",
+     "away": "VAL DE SIOULE FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. CHATEL GUYON 1",
+     "away": "VAL DE SIOULE FOOT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-12T11:41:37Z",
+   "start": "2026-10-10T14:00",
+   "lieu": "BROMONT LAMOTHE - STADE MUNICIPAL",
+   "matchs": [
+    {
+     "home": "U.S. ST GERVAISIENNE 1",
+     "away": "F.C. CHATEL GUYON 1",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "home": "U.S. ST GERVAISIENNE 1",
+     "away": "VAL DE SIOULE FOOT 1",
+     "hs": 1,
+     "as": 7
+    },
+    {
+     "home": "F.C. CHATEL GUYON 1",
+     "away": "VAL DE SIOULE FOOT 1",
+     "hs": 3,
+     "as": 3
+    }
+   ]
+  }
+ ],
+ "glyph_fps": [],
+ "mini": {}
+}

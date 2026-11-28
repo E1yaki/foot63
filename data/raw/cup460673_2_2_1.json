@@ -1,0 +1,133 @@
+{
+ "id": "cup460673_2_2_1",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-07T13:00",
+ "heure_connue": true,
+ "lieu": "PARC DES SPORTS DU CEREY 3, AVENUE DE L'EUROPE, RIOM",
+ "organisateur": "",
+ "equipes": [
+  "A.S. MONTFERRANDAISE 2",
+  "A.S. ROYAT A.C. 1",
+  "ESP. CEYRATOISE 1",
+  "F. C. CLERMONT METROPOLE 1",
+  "F.C. RIOMOIS 2",
+  "GROUPEMENT DE L'AUZON 1"
+ ],
+ "logos": {
+  "ESP. CEYRATOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC529030.jpg",
+  "GROUPEMENT DE L'AUZON 1": "https://cdn-transverse.azureedge.net/phlogos/BC581946.jpg",
+  "F. C. CLERMONT METROPOLE 1": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
+  "A.S. MONTFERRANDAISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg",
+  "F.C. RIOMOIS 2": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg",
+  "A.S. ROYAT A.C. 1": "https://cdn-transverse.azureedge.net/phlogos/BC524117.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. RIOMOIS 2",
+   "away": "A.S. ROYAT A.C. 1",
+   "hs": 7,
+   "as": 4
+  },
+  {
+   "home": "ESP. CEYRATOISE 1",
+   "away": "GROUPEMENT DE L'AUZON 1",
+   "hs": 4,
+   "as": 0
+  },
+  {
+   "home": "F. C. CLERMONT METROPOLE 1",
+   "away": "A.S. MONTFERRANDAISE 2",
+   "hs": 2,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-31T13:07:39Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-07T15:58:22Z",
+ "history": [
+  {
+   "ts": "2026-10-31T13:07:39Z",
+   "start": "2026-11-07T13:00",
+   "lieu": "PARC DES SPORTS DU CEREY 3, AVENUE DE L'EUROPE, RIOM",
+   "matchs": [
+    {
+     "home": "ESP. CEYRATOISE 1",
+     "away": "GROUPEMENT DE L'AUZON 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F. C. CLERMONT METROPOLE 1",
+     "away": "A.S. MONTFERRANDAISE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. RIOMOIS 2",
+     "away": "A.S. ROYAT A.C. 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T13:56:19Z",
+   "start": "2026-11-07T13:00",
+   "lieu": "PARC DES SPORTS DU CEREY 3, AVENUE DE L'EUROPE, RIOM",
+   "matchs": [
+    {
+     "home": "ESP. CEYRATOISE 1",
+     "away": "GROUPEMENT DE L'AUZON 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F. C. CLERMONT METROPOLE 1",
+     "away": "A.S. MONTFERRANDAISE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. RIOMOIS 2",
+     "away": "A.S. ROYAT A.C. 1",
+     "hs": 7,
+     "as": 4
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T15:58:22Z",
+   "start": "2026-11-07T13:00",
+   "lieu": "PARC DES SPORTS DU CEREY 3, AVENUE DE L'EUROPE, RIOM",
+   "matchs": [
+    {
+     "home": "ESP. CEYRATOISE 1",
+     "away": "GROUPEMENT DE L'AUZON 1",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "F. C. CLERMONT METROPOLE 1",
+     "away": "A.S. MONTFERRANDAISE 2",
+     "hs": 2,
+     "as": 3
+    },
+    {
+     "home": "F.C. RIOMOIS 2",
+     "away": "A.S. ROYAT A.C. 1",
+     "hs": 7,
+     "as": 4
+    }
+   ]
+  }
+ ]
+}

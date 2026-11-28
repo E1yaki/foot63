@@ -1,0 +1,64 @@
+{
+ "id": "cup460677_2_3_4_3",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-28T13:00",
+ "heure_connue": true,
+ "lieu": "STADE DU BREUIL, CHEMIN DU BREUIL, ROYAT",
+ "organisateur": "",
+ "equipes": [
+  "A.S. ROYAT A.C. 3",
+  "U.S. ISSOIRE A. DU MAS 3"
+ ],
+ "logos": {
+  "A.S. ROYAT A.C. 3": "https://cdn-transverse.azureedge.net/phlogos/BC524117.jpg",
+  "U.S. ISSOIRE A. DU MAS 3": "https://cdn-transverse.azureedge.net/phlogos/BC506507.jpg"
+ },
+ "matchs": [
+  {
+   "home": "A.S. ROYAT A.C. 3",
+   "away": "U.S. ISSOIRE A. DU MAS 3",
+   "hs": 1,
+   "as": 8
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-27T13:25:23Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-28T13:36:33Z",
+ "history": [
+  {
+   "ts": "2026-11-27T13:25:23Z",
+   "start": "2026-11-28T13:00",
+   "lieu": "STADE DU BREUIL, CHEMIN DU BREUIL, ROYAT",
+   "matchs": [
+    {
+     "home": "A.S. ROYAT A.C. 3",
+     "away": "U.S. ISSOIRE A. DU MAS 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-28T13:36:33Z",
+   "start": "2026-11-28T13:00",
+   "lieu": "STADE DU BREUIL, CHEMIN DU BREUIL, ROYAT",
+   "matchs": [
+    {
+     "home": "A.S. ROYAT A.C. 3",
+     "away": "U.S. ISSOIRE A. DU MAS 3",
+     "hs": 1,
+     "as": 8
+    }
+   ]
+  }
+ ]
+}

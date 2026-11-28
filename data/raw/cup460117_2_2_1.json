@@ -1,0 +1,127 @@
+{
+ "id": "cup460117_2_2_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "2",
+ "poule_label": "POULE 2",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "STADE LÉON BAGET, CHEMIN DES VORTILLES, PONT DU CHATEAU",
+ "organisateur": "",
+ "equipes": [
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 3",
+  "C.S. PONT DU CHATEAU 2",
+  "F.C. COURNON D AUVERGNE 3"
+ ],
+ "logos": {
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 3": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg",
+  "F.C. COURNON D AUVERGNE 3": "https://cdn-transverse.azureedge.net/phlogos/BC547699.jpg",
+  "C.S. PONT DU CHATEAU 2": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg"
+ },
+ "matchs": [
+  {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 3",
+   "away": "F.C. COURNON D AUVERGNE 3",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 3",
+   "away": "C.S. PONT DU CHATEAU 2",
+   "hs": 0,
+   "as": 0
+  },
+  {
+   "home": "F.C. COURNON D AUVERGNE 3",
+   "away": "C.S. PONT DU CHATEAU 2",
+   "hs": 0,
+   "as": 9
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-19T10:14:35Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE LÉON BAGET, CHEMIN DES VORTILLES, PONT DU CHATEAU",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 3",
+     "away": "F.C. COURNON D AUVERGNE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 3",
+     "away": "C.S. PONT DU CHATEAU 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. COURNON D AUVERGNE 3",
+     "away": "C.S. PONT DU CHATEAU 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-19T06:48:40Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE LÉON BAGET, CHEMIN DES VORTILLES, PONT DU CHATEAU",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 3",
+     "away": "F.C. COURNON D AUVERGNE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 3",
+     "away": "C.S. PONT DU CHATEAU 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. COURNON D AUVERGNE 3",
+     "away": "C.S. PONT DU CHATEAU 2",
+     "hs": 0,
+     "as": 9
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-19T10:14:35Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE LÉON BAGET, CHEMIN DES VORTILLES, PONT DU CHATEAU",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 3",
+     "away": "F.C. COURNON D AUVERGNE 3",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 3",
+     "away": "C.S. PONT DU CHATEAU 2",
+     "hs": 0,
+     "as": 0
+    },
+    {
+     "home": "F.C. COURNON D AUVERGNE 3",
+     "away": "C.S. PONT DU CHATEAU 2",
+     "hs": 0,
+     "as": 9
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "9638_9007_15130_39905_38100_1",
+ "cat": "u13-d2",
+ "cat_label": "U13 D2",
+ "phase": 1,
+ "phase_label": "Phase 1",
+ "poule": "A",
+ "poule_label": "Poule A",
+ "start": "2026-10-10T13:30",
+ "lieu": "CLERMONT FERRAND - STADE DE L' ESPÉRANCE ST JACQUES",
+ "organisateur": "AS CLERMONT ST JACQU",
+ "equipes": [
+  "ENT.F.C. ST AMANT ET TALLENDE 1",
+  "A. S. CLERMONT SAINT JACQUES FOOT 2",
+  "F. C. CLERMONT METROPOLE 3"
+ ],
+ "logos": {
+  "ENT.F.C. ST AMANT ET TALLENDE 1": "logos/BC546413.jpg",
+  "A. S. CLERMONT SAINT JACQUES FOOT 2": "logos/BC525985.jpg",
+  "F. C. CLERMONT METROPOLE 3": "logos/BC582731.jpg"
+ },
+ "matchs": [
+  {
+   "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+   "away": "F. C. CLERMONT METROPOLE 3",
+   "hs": 5,
+   "as": 0
+  },
+  {
+   "home": "F. C. CLERMONT METROPOLE 3",
+   "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+   "hs": 0,
+   "as": 3
+  },
+  {
+   "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+   "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+   "hs": 4,
+   "as": 1
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "first_seen": "2026-09-20T18:03:12Z",
+ "last_seen": "2026-10-31T14:47:38Z",
+ "last_change": "2026-10-12T15:50:10Z",
+ "history": [
+  {
+   "ts": "2026-09-20T18:03:12Z",
+   "start": "2026-10-10T14:00",
+   "lieu": "CLERMONT FERRAND - DANIEL PAPILLAUD-2",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 3",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "away": "F. C. CLERMONT METROPOLE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-11T10:08:54Z",
+   "start": "2026-10-10T13:30",
+   "lieu": "CLERMONT FERRAND - STADE DE L' ESPÉRANCE ST JACQUES",
+   "matchs": [
+    {
+     "home": "F. C. CLERMONT METROPOLE 3",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "away": "F. C. CLERMONT METROPOLE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-12T15:50:10Z",
+   "start": "2026-10-10T13:30",
+   "lieu": "CLERMONT FERRAND - STADE DE L' ESPÉRANCE ST JACQUES",
+   "matchs": [
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "away": "F. C. CLERMONT METROPOLE 3",
+     "hs": 5,
+     "as": 0
+    },
+    {
+     "home": "F. C. CLERMONT METROPOLE 3",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": 4,
+     "as": 1
+    }
+   ]
+  }
+ ],
+ "glyph_fps": [],
+ "mini": {}
+}

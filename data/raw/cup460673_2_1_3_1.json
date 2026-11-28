@@ -1,0 +1,64 @@
+{
+ "id": "cup460673_2_1_3_1",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "PLAINE DE JEUX DU MARAIS 1, RUE DU MARAIS, LEMPDES",
+ "organisateur": "",
+ "equipes": [
+  "F.C. COURNON D AUVERGNE 1",
+  "LEMPDES SP. 1"
+ ],
+ "logos": {
+  "LEMPDES SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC518527.jpg",
+  "F.C. COURNON D AUVERGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC547699.jpg"
+ },
+ "matchs": [
+  {
+   "home": "LEMPDES SP. 1",
+   "away": "F.C. COURNON D AUVERGNE 1",
+   "hs": 5,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "PLAINE DE JEUX DU MARAIS 1, RUE DU MARAIS, LEMPDES",
+   "matchs": [
+    {
+     "home": "LEMPDES SP. 1",
+     "away": "F.C. COURNON D AUVERGNE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "PLAINE DE JEUX DU MARAIS 1, RUE DU MARAIS, LEMPDES",
+   "matchs": [
+    {
+     "home": "LEMPDES SP. 1",
+     "away": "F.C. COURNON D AUVERGNE 1",
+     "hs": 5,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

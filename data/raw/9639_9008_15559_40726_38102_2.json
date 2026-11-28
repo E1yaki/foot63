@@ -1,0 +1,121 @@
+{
+ "id": "9639_9008_15559_40726_38102_2",
+ "cat": "u13-brassage",
+ "cat_label": "U13 Brassage",
+ "phase": 1,
+ "phase_label": "Phase 1",
+ "poule": "E",
+ "poule_label": "Poule E",
+ "start": "2026-10-03T14:00",
+ "lieu": "LES MARTRES DE VEYRE - STADE ÉMILE RIVE 2",
+ "organisateur": "MARTRES DE VEYRE",
+ "equipes": [
+  "F.C. AYDAT 1",
+  "F.C. COURNON D AUVERGNE 3",
+  "U.S. BEAUMONTOISE 1",
+  "U.S. LES MARTRES DE VEYRE 2"
+ ],
+ "logos": {
+  "F.C. AYDAT 1": "logos/BC524678.jpg",
+  "U.S. BEAUMONTOISE 1": "logos/BC508949.jpg",
+  "U.S. LES MARTRES DE VEYRE 2": "logos/BC506520.jpg",
+  "F.C. COURNON D AUVERGNE 3": "logos/BC547699.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. AYDAT 1",
+   "away": "F.C. COURNON D AUVERGNE 3",
+   "hs": 0,
+   "as": 9
+  },
+  {
+   "home": "U.S. BEAUMONTOISE 1",
+   "away": "F.C. COURNON D AUVERGNE 3",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "home": "U.S. BEAUMONTOISE 1",
+   "away": "U.S. LES MARTRES DE VEYRE 2",
+   "hs": 5,
+   "as": 1
+  },
+  {
+   "home": "F.C. AYDAT 1",
+   "away": "U.S. LES MARTRES DE VEYRE 2",
+   "hs": 1,
+   "as": 5
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "first_seen": "2026-09-20T18:03:12Z",
+ "last_seen": "2026-10-31T14:47:38Z",
+ "last_change": "2026-10-06T10:30:11Z",
+ "history": [
+  {
+   "ts": "2026-09-20T18:03:12Z",
+   "start": "2026-10-03T14:00",
+   "lieu": "LES MARTRES DE VEYRE - STADE ÉMILE RIVE 2",
+   "matchs": [
+    {
+     "home": "U.S. BEAUMONTOISE 1",
+     "away": "F.C. COURNON D AUVERGNE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. AYDAT 1",
+     "away": "F.C. COURNON D AUVERGNE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. BEAUMONTOISE 1",
+     "away": "U.S. LES MARTRES DE VEYRE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. AYDAT 1",
+     "away": "U.S. LES MARTRES DE VEYRE 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-06T10:30:11Z",
+   "start": "2026-10-03T14:00",
+   "lieu": "LES MARTRES DE VEYRE - STADE ÉMILE RIVE 2",
+   "matchs": [
+    {
+     "home": "F.C. AYDAT 1",
+     "away": "F.C. COURNON D AUVERGNE 3",
+     "hs": 0,
+     "as": 9
+    },
+    {
+     "home": "U.S. BEAUMONTOISE 1",
+     "away": "F.C. COURNON D AUVERGNE 3",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "home": "U.S. BEAUMONTOISE 1",
+     "away": "U.S. LES MARTRES DE VEYRE 2",
+     "hs": 5,
+     "as": 1
+    },
+    {
+     "home": "F.C. AYDAT 1",
+     "away": "U.S. LES MARTRES DE VEYRE 2",
+     "hs": 1,
+     "as": 5
+    }
+   ]
+  }
+ ],
+ "glyph_fps": [],
+ "mini": {}
+}

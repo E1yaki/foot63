@@ -1,0 +1,120 @@
+{
+ "id": "ep9634_46279_3_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "5",
+ "poule_label": "Poule 5",
+ "start": "2026-11-28T10:00",
+ "heure_connue": true,
+ "lieu": "STADE OLIVIER VERNADAL, Chemin Bartin, Rue de la Paix, 63122 CEYRAT",
+ "organisateur": "ESP. CEYRATOISE",
+ "equipes": [
+  "A. S. CLERMONT SAINT JACQUES FOOT 1",
+  "DOMES SANCY FOOT 2",
+  "ESP. CEYRATOISE 1",
+  "F.C. AUBIEROIS 1",
+  "F.C. CHAMALIERES 1",
+  "U.S. LES MARTRES DE VEYRE 1"
+ ],
+ "logos": {
+  "A. S. CLERMONT SAINT JACQUES FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC525985.jpg",
+  "ESP. CEYRATOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC529030.jpg",
+  "F.C. AUBIEROIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC533145.jpg",
+  "F.C. CHAMALIERES 1": "https://cdn-transverse.azureedge.net/phlogos/BC520923.jpg",
+  "U.S. LES MARTRES DE VEYRE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506520.jpg",
+  "DOMES SANCY FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC563697.jpg"
+ },
+ "matchs": [
+  {
+   "home": "DOMES SANCY FOOT 2",
+   "away": "U.S. LES MARTRES DE VEYRE 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "ESP. CEYRATOISE 1",
+   "away": "F.C. CHAMALIERES 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "F.C. AUBIEROIS 1",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "DOMES SANCY FOOT 2",
+   "away": "ESP. CEYRATOISE 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "F.C. CHAMALIERES 1",
+   "away": "F.C. AUBIEROIS 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+   "away": "U.S. LES MARTRES DE VEYRE 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-20T08:51:29Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-11-28T10:00",
+   "lieu": "STADE OLIVIER VERNADAL, Chemin Bartin, Rue de la Paix, 63122 CEYRAT",
+   "matchs": [
+    {
+     "home": "DOMES SANCY FOOT 2",
+     "away": "U.S. LES MARTRES DE VEYRE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "ESP. CEYRATOISE 1",
+     "away": "F.C. CHAMALIERES 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. AUBIEROIS 1",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "DOMES SANCY FOOT 2",
+     "away": "ESP. CEYRATOISE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. CHAMALIERES 1",
+     "away": "F.C. AUBIEROIS 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "away": "U.S. LES MARTRES DE VEYRE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

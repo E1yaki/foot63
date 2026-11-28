@@ -1,0 +1,51 @@
+{
+ "id": "cup460673_2_1_2_3",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-14T16:00",
+ "heure_connue": true,
+ "lieu": "STADE LOUIS JOUHET, TERRAIN HONNEUR ALLEE DES MARRONNIERS, ST SATURNIN",
+ "organisateur": "",
+ "equipes": [
+  "ENT.F.C. ST AMANT ET TALLENDE 1",
+  "LEMPDES SP. 1"
+ ],
+ "logos": {
+  "ENT.F.C. ST AMANT ET TALLENDE 1": "https://cdn-transverse.azureedge.net/phlogos/BC546413.jpg",
+  "LEMPDES SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC518527.jpg"
+ },
+ "matchs": [
+  {
+   "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
+   "away": "LEMPDES SP. 1",
+   "hs": 6,
+   "as": 1
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T16:00",
+   "lieu": "STADE LOUIS JOUHET, TERRAIN HONNEUR ALLEE DES MARRONNIERS, ST SATURNIN",
+   "matchs": [
+    {
+     "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "away": "LEMPDES SP. 1",
+     "hs": 6,
+     "as": 1
+    }
+   ]
+  }
+ ]
+}

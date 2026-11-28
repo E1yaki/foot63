@@ -1,0 +1,51 @@
+{
+ "id": "cup460674_2_3_2_1",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "STADE CAMILLE LECLANCHÉ N°2, TERRAIN ANNEXE FOOT / RUGBY 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "CLERMONT FOOT 63 3",
+  "S.A. THIERNOIS 3"
+ ],
+ "logos": {
+  "CLERMONT FOOT 63 3": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg",
+  "S.A. THIERNOIS 3": "https://cdn-transverse.azureedge.net/phlogos/BC508776.jpg"
+ },
+ "matchs": [
+  {
+   "home": "CLERMONT FOOT 63 3",
+   "away": "S.A. THIERNOIS 3",
+   "hs": 8,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°2, TERRAIN ANNEXE FOOT / RUGBY 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "CLERMONT FOOT 63 3",
+     "away": "S.A. THIERNOIS 3",
+     "hs": 8,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

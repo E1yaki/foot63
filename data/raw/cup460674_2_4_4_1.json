@@ -1,0 +1,51 @@
+{
+ "id": "cup460674_2_4_4_1",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-28T14:00",
+ "heure_connue": true,
+ "lieu": "COMPLEXE SPORTIF LA PRADE 1, RUE DES COUTILS, CEBAZAT",
+ "organisateur": "",
+ "equipes": [
+  "CEBAZAT SP. 1",
+  "HAUTE COMBRAILLE FOOT 1"
+ ],
+ "logos": {
+  "CEBAZAT SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC510828.jpg",
+  "HAUTE COMBRAILLE FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC580473.jpg"
+ },
+ "matchs": [
+  {
+   "home": "CEBAZAT SP. 1",
+   "away": "HAUTE COMBRAILLE FOOT 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "COMPLEXE SPORTIF LA PRADE 1, RUE DES COUTILS, CEBAZAT",
+   "matchs": [
+    {
+     "home": "CEBAZAT SP. 1",
+     "away": "HAUTE COMBRAILLE FOOT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

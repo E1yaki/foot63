@@ -1,0 +1,64 @@
+{
+ "id": "cup460675_2_1_3_3",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE ÉMILE RIVE 1, RUE DE L'INDUSTRIE, LES MARTRES DE VEYRE",
+ "organisateur": "",
+ "equipes": [
+  "A.S. MONTFERRANDAISE 4",
+  "U.S. LES MARTRES DE VEYRE 1"
+ ],
+ "logos": {
+  "U.S. LES MARTRES DE VEYRE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506520.jpg",
+  "A.S. MONTFERRANDAISE 4": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. LES MARTRES DE VEYRE 1",
+   "away": "A.S. MONTFERRANDAISE 4",
+   "hs": 3,
+   "as": 1
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE ÉMILE RIVE 1, RUE DE L'INDUSTRIE, LES MARTRES DE VEYRE",
+   "matchs": [
+    {
+     "home": "U.S. LES MARTRES DE VEYRE 1",
+     "away": "A.S. MONTFERRANDAISE 4",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE ÉMILE RIVE 1, RUE DE L'INDUSTRIE, LES MARTRES DE VEYRE",
+   "matchs": [
+    {
+     "home": "U.S. LES MARTRES DE VEYRE 1",
+     "away": "A.S. MONTFERRANDAISE 4",
+     "hs": 3,
+     "as": 1
+    }
+   ]
+  }
+ ]
+}

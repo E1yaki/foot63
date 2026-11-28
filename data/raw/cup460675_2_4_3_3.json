@@ -1,0 +1,64 @@
+{
+ "id": "cup460675_2_4_3_3",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE SERGE LANCELOT, LA PRADE, MONTAIGUT EN COMBRAILLE",
+ "organisateur": "",
+ "equipes": [
+  "ECUREUILS FRANC ROSIER 2",
+  "F.C. NORD COMBRAILLE 1"
+ ],
+ "logos": {
+  "F.C. NORD COMBRAILLE 1": "https://cdn-transverse.azureedge.net/phlogos/BC547675.jpg",
+  "ECUREUILS FRANC ROSIER 2": "https://cdn-transverse.azureedge.net/phlogos/BC526932.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. NORD COMBRAILLE 1",
+   "away": "ECUREUILS FRANC ROSIER 2",
+   "hs": 4,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE SERGE LANCELOT, LA PRADE, MONTAIGUT EN COMBRAILLE",
+   "matchs": [
+    {
+     "home": "F.C. NORD COMBRAILLE 1",
+     "away": "ECUREUILS FRANC ROSIER 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE SERGE LANCELOT, LA PRADE, MONTAIGUT EN COMBRAILLE",
+   "matchs": [
+    {
+     "home": "F.C. NORD COMBRAILLE 1",
+     "away": "ECUREUILS FRANC ROSIER 2",
+     "hs": 4,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

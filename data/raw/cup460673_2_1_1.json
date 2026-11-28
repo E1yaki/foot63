@@ -1,0 +1,108 @@
+{
+ "id": "cup460673_2_1_1",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-07T14:00",
+ "heure_connue": true,
+ "lieu": "PLAINE DE JEUX DU MARAIS 1, RUE DU MARAIS, LEMPDES",
+ "organisateur": "",
+ "equipes": [
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+  "ENT.F.C. ST AMANT ET TALLENDE 1",
+  "F.C. COURNON D AUVERGNE 1",
+  "LEMPDES SP. 1",
+  "U.S. ISSOIRE A. DU MAS 1",
+  "U.S. VIC LE COMTE 1"
+ ],
+ "logos": {
+  "F.C. COURNON D AUVERGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC547699.jpg",
+  "ENT.F.C. ST AMANT ET TALLENDE 1": "https://cdn-transverse.azureedge.net/phlogos/BC546413.jpg",
+  "LEMPDES SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC518527.jpg",
+  "U.S. ISSOIRE A. DU MAS 1": "https://cdn-transverse.azureedge.net/phlogos/BC506507.jpg",
+  "U.S. VIC LE COMTE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506559.jpg",
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg"
+ },
+ "matchs": [
+  {
+   "home": "LEMPDES SP. 1",
+   "away": "U.S. ISSOIRE A. DU MAS 1",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "home": "F.C. COURNON D AUVERGNE 1",
+   "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+   "hs": 2,
+   "as": 4
+  },
+  {
+   "home": "U.S. VIC LE COMTE 1",
+   "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+   "hs": 2,
+   "as": 4
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-31T13:07:39Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-07T15:12:20Z",
+ "history": [
+  {
+   "ts": "2026-10-31T13:07:39Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "PLAINE DE JEUX DU MARAIS 1, RUE DU MARAIS, LEMPDES",
+   "matchs": [
+    {
+     "home": "F.C. COURNON D AUVERGNE 1",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "LEMPDES SP. 1",
+     "away": "U.S. ISSOIRE A. DU MAS 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. VIC LE COMTE 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T15:12:20Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "PLAINE DE JEUX DU MARAIS 1, RUE DU MARAIS, LEMPDES",
+   "matchs": [
+    {
+     "home": "F.C. COURNON D AUVERGNE 1",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": 2,
+     "as": 4
+    },
+    {
+     "home": "LEMPDES SP. 1",
+     "away": "U.S. ISSOIRE A. DU MAS 1",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "U.S. VIC LE COMTE 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "hs": 2,
+     "as": 4
+    }
+   ]
+  }
+ ]
+}

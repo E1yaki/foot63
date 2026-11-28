@@ -1,0 +1,51 @@
+{
+ "id": "cup460674_2_4_2_2",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-14T13:00",
+ "heure_connue": true,
+ "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, RIOM",
+ "organisateur": "",
+ "equipes": [
+  "F.C. RIOMOIS 3",
+  "U.S. ENNEZAT 1"
+ ],
+ "logos": {
+  "F.C. RIOMOIS 3": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg",
+  "U.S. ENNEZAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC506501.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. RIOMOIS 3",
+   "away": "U.S. ENNEZAT 1",
+   "hs": 7,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T13:00",
+   "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, RIOM",
+   "matchs": [
+    {
+     "home": "F.C. RIOMOIS 3",
+     "away": "U.S. ENNEZAT 1",
+     "hs": 7,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

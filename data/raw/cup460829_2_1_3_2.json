@@ -1,0 +1,64 @@
+{
+ "id": "cup460829_2_1_3_2",
+ "cat": "u13-criterium",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE UNIQUE",
+ "start": "2026-11-21T11:00",
+ "heure_connue": true,
+ "lieu": "PARC DES SPORTS ANTONIN CHASTEL 2, TERRAIN B 115 AVENUE LEO LAGRANGE, THIERS",
+ "organisateur": "",
+ "equipes": [
+  "CLERMONT FOOT 63 2",
+  "S.A. THIERNOIS 1"
+ ],
+ "logos": {
+  "S.A. THIERNOIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508776.jpg",
+  "CLERMONT FOOT 63 1": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg"
+ },
+ "matchs": [
+  {
+   "home": "S.A. THIERNOIS 1",
+   "away": "CLERMONT FOOT 63 2",
+   "hs": 2,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-26T09:10:17Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T11:00",
+   "lieu": "PARC DES SPORTS ANTONIN CHASTEL 2, TERRAIN B 115 AVENUE LEO LAGRANGE, THIERS",
+   "matchs": [
+    {
+     "home": "S.A. THIERNOIS 1",
+     "away": "CLERMONT FOOT 63 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-26T09:10:17Z",
+   "start": "2026-11-21T11:00",
+   "lieu": "PARC DES SPORTS ANTONIN CHASTEL 2, TERRAIN B 115 AVENUE LEO LAGRANGE, THIERS",
+   "matchs": [
+    {
+     "home": "S.A. THIERNOIS 1",
+     "away": "CLERMONT FOOT 63 2",
+     "hs": 2,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "cup460677_2_6_1_3",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "6",
+ "poule_label": "POULE F",
+ "start": "2026-11-07T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, VERTOLAYE",
+ "organisateur": "",
+ "equipes": [
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+  "DUROLLE FOOT 1"
+ ],
+ "logos": {
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg",
+  "DUROLLE FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC580467.jpg"
+ },
+ "matchs": [
+  {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+   "away": "DUROLLE FOOT 1",
+   "hs": 1,
+   "as": 14
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, VERTOLAYE",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+     "away": "DUROLLE FOOT 1",
+     "hs": 1,
+     "as": 14
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+  "season": "2026-2027",
+  "base_url": "https://foot63.fff.fr/football-animation-et-loisirs/",
+  "user_agent": "foot63-resultats/1.0 (suivi personnel des plateaux du foot animation ; contact : à renseigner)",
+  "delay_seconds": 1.0,
+  "categories": [
+    {
+      "id": "u10-u11",
+      "label": "U10-U11",
+      "group": "u10-u11",
+      "source": "epreuves",
+      "epreuve": 9634,
+      "cdg": 21
+    },
+    {
+      "id": "u11-elite",
+      "label": "U11 Élite",
+      "group": "u11",
+      "source": "derived"
+    },
+    {
+      "id": "u11-geo",
+      "label": "U11 Géographique",
+      "group": "u11",
+      "source": "derived"
+    },
+    {
+      "id": "u13-brassage",
+      "label": "U13 Brassage",
+      "group": "u13",
+      "fal_id": 9639
+    },
+    {
+      "id": "u13-criterium",
+      "label": "U13 Critérium interdistrict",
+      "group": "u13",
+      "source": "api",
+      "competitions": [
+        {
+          "cp_no": 460829,
+          "phase_map": {
+            "1": 2
+          }
+        }
+      ],
+      "tour_labels": {
+        "2": "Phase 2"
+      },
+      "depts": {
+        "63": [
+          "Clermont Foot 63 2",
+          "A.S. Montferrandaise 3",
+          "Clt A.S.M. 3",
+          "S.a. Thiernois 1",
+          "Thiers S.A 1"
+        ],
+        "03": [
+          "Ac. S. Moulins Football 1",
+          "Ac. S. Moulins Foot 1",
+          "Moulins Yzeure Foot 03 Auvergne 1",
+          "M Y F 03 Auvergne 1",
+          "Montlucon Football 1"
+        ],
+        "15": [
+          "Cerc.s. Arpajonnais 1",
+          "Arpajon C.S. 1",
+          "Ent. Nord Lozere F. 1",
+          "Nord Lozere Ent. 1"
+        ]
+      }
+    },
+    {
+      "id": "u13-d1",
+      "label": "U13 D1",
+      "group": "u13",
+      "fal_id": 9637,
+      "source": "api",
+      "competitions": [
+        {
+          "cp_no": 460673,
+          "phase_map": {
+            "1": 2
+          }
+        }
+      ],
+      "tour_labels": {
+        "2": "Phase 2"
+      }
+    },
+    {
+      "id": "u13-d2",
+      "label": "U13 D2",
+      "group": "u13",
+      "fal_id": 9638,
+      "source": "api",
+      "competitions": [
+        {
+          "cp_no": 460674,
+          "phase_map": {
+            "1": 2
+          }
+        }
+      ],
+      "tour_labels": {
+        "2": "Phase 2"
+      }
+    },
+    {
+      "id": "u13-d3",
+      "label": "U13 D3",
+      "group": "u13",
+      "source": "api",
+      "competitions": [
+        {
+          "cp_no": 460675,
+          "phase_map": {
+            "1": 2
+          }
+        }
+      ],
+      "tour_labels": {
+        "2": "Phase 2"
+      }
+    },
+    {
+      "id": "u13-d4",
+      "label": "U13 D4",
+      "group": "u13",
+      "source": "api",
+      "competitions": [
+        {
+          "cp_no": 460676,
+          "phase_map": {
+            "1": 2
+          }
+        }
+      ],
+      "tour_labels": {
+        "2": "Phase 2"
+      }
+    },
+    {
+      "id": "u13-d5",
+      "label": "U13 D5",
+      "group": "u13",
+      "source": "api",
+      "competitions": [
+        {
+          "cp_no": 460677,
+          "phase_map": {
+            "1": 2
+          }
+        }
+      ],
+      "tour_labels": {
+        "2": "Phase 2"
+      }
+    },
+    {
+      "id": "u13-festival",
+      "label": "Festival U13",
+      "group": "u13",
+      "kind": "cup",
+      "cp_no": 459205,
+      "pdf_phases": [
+        {
+          "phase": 2,
+          "file": "festival_tour2.json"
+        }
+      ],
+      "competitions": [
+        {
+          "cp_no": 459205,
+          "phase_map": {
+            "1": 1
+          }
+        },
+        {
+          "cp_no": 460117,
+          "phase_map": {
+            "1": 2
+          }
+        }
+      ],
+      "tour_labels": {
+        "1": "1ER TOUR",
+        "2": "2ÈME TOUR",
+        "3": "3ÈME TOUR",
+        "4": "FINALE DÉPARTEMENTALE"
+      }
+    }
+  ],
+  "ntfy": {
+    "server": "https://ntfy.sh",
+    "prefix": "foot63"
+  },
+  "fetch_mode": "browser",
+  "browser_headless": true,
+  "bootstrap_club": {
+    "clNo": 10554,
+    "clCod": 525985,
+    "_note": "A. S. CLERMONT SAINT JACQUES FOOT : couple relevé avec recon, sert d'entrée pour lire la liste des clubs"
+  },
+  "donnees_manuelles": false
+}

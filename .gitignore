@@ -1,0 +1,22 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets et configurations locales
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Fichiers temporaires
+.DS_Store
+.vscode/
+
+# Fichiers spécifiques au scraper
+scraper/recon.har
+scraper/glyphs_todo.json
+scraper/recon/

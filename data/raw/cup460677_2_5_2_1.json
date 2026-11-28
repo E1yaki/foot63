@@ -1,0 +1,51 @@
+{
+ "id": "cup460677_2_5_2_1",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "5",
+ "poule_label": "POULE E",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "COMPLEXE SPORTIF LA PRADE 1, RUE DES COUTILS, CEBAZAT",
+ "organisateur": "",
+ "equipes": [
+  "C.S. DE VOLVIC 2",
+  "CEBAZAT SP. 2"
+ ],
+ "logos": {
+  "CEBAZAT SP. 2": "https://cdn-transverse.azureedge.net/phlogos/BC510828.jpg",
+  "C.S. DE VOLVIC 2": "https://cdn-transverse.azureedge.net/phlogos/BC506562.jpg"
+ },
+ "matchs": [
+  {
+   "home": "CEBAZAT SP. 2",
+   "away": "C.S. DE VOLVIC 2",
+   "hs": 4,
+   "as": 2
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "COMPLEXE SPORTIF LA PRADE 1, RUE DES COUTILS, CEBAZAT",
+   "matchs": [
+    {
+     "home": "CEBAZAT SP. 2",
+     "away": "C.S. DE VOLVIC 2",
+     "hs": 4,
+     "as": 2
+    }
+   ]
+  }
+ ]
+}

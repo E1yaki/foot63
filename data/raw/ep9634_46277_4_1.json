@@ -1,0 +1,120 @@
+{
+ "id": "ep9634_46277_4_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "Poule 3",
+ "start": "2026-12-05T10:00",
+ "heure_connue": true,
+ "lieu": "Plaine De Jeux Du Marais 2,  RUE DU MARAIS, 63370 LEMPDES",
+ "organisateur": "LEMPDES SP.",
+ "equipes": [
+  "C.S. PONT DU CHATEAU 1",
+  "E.S. ST GERMINOISE 1",
+  "F.C. PLAUZAT-CHAMPEIX 1",
+  "LEMPDES SP. 1",
+  "U.S. LES MARTRES DE VEYRE 2",
+  "U.S. VIC LE COMTE 1"
+ ],
+ "logos": {
+  "C.S. PONT DU CHATEAU 1": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg",
+  "E.S. ST GERMINOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC516806.jpg",
+  "F.C. PLAUZAT-CHAMPEIX 1": "https://cdn-transverse.azureedge.net/phlogos/BC529886.jpg",
+  "LEMPDES SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC518527.jpg",
+  "U.S. VIC LE COMTE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506559.jpg",
+  "U.S. LES MARTRES DE VEYRE 2": "https://cdn-transverse.azureedge.net/phlogos/BC506520.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. VIC LE COMTE 1",
+   "away": "C.S. PONT DU CHATEAU 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "U.S. LES MARTRES DE VEYRE 2",
+   "away": "F.C. PLAUZAT-CHAMPEIX 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "E.S. ST GERMINOISE 1",
+   "away": "LEMPDES SP. 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "C.S. PONT DU CHATEAU 1",
+   "away": "F.C. PLAUZAT-CHAMPEIX 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "U.S. LES MARTRES DE VEYRE 2",
+   "away": "LEMPDES SP. 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "U.S. VIC LE COMTE 1",
+   "away": "E.S. ST GERMINOISE 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-20T08:51:29Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "Plaine De Jeux Du Marais 2,  RUE DU MARAIS, 63370 LEMPDES",
+   "matchs": [
+    {
+     "home": "U.S. VIC LE COMTE 1",
+     "away": "C.S. PONT DU CHATEAU 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. LES MARTRES DE VEYRE 2",
+     "away": "F.C. PLAUZAT-CHAMPEIX 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "E.S. ST GERMINOISE 1",
+     "away": "LEMPDES SP. 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 1",
+     "away": "F.C. PLAUZAT-CHAMPEIX 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. LES MARTRES DE VEYRE 2",
+     "away": "LEMPDES SP. 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. VIC LE COMTE 1",
+     "away": "E.S. ST GERMINOISE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "cup460675_2_2_2_2",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-14T13:30",
+ "heure_connue": true,
+ "lieu": "STADE CHARLES SOULIGOUX, RUE MARTIN BONJEAN, BRASSAC LES MINES",
+ "organisateur": "",
+ "equipes": [
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+  "UNION SPORTIVE BASSIN MINIER 1"
+ ],
+ "logos": {
+  "UNION SPORTIVE BASSIN MINIER 1": "https://cdn-transverse.azureedge.net/phlogos/BC560477.jpg",
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg"
+ },
+ "matchs": [
+  {
+   "home": "UNION SPORTIVE BASSIN MINIER 1",
+   "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+   "hs": 2,
+   "as": 1
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T13:30",
+   "lieu": "STADE CHARLES SOULIGOUX, RUE MARTIN BONJEAN, BRASSAC LES MINES",
+   "matchs": [
+    {
+     "home": "UNION SPORTIVE BASSIN MINIER 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "hs": 2,
+     "as": 1
+    }
+   ]
+  }
+ ]
+}

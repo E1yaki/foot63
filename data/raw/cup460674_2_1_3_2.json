@@ -1,0 +1,64 @@
+{
+ "id": "cup460674_2_1_3_2",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "COMPLEXE SPORTIF DES MOULINS, LE BOURG, ST BABEL",
+ "organisateur": "",
+ "equipes": [
+  "C.O. VEYRE MONTON 1",
+  "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1"
+ ],
+ "logos": {
+  "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC560797.jpg",
+  "C.O. VEYRE MONTON 1": "https://cdn-transverse.azureedge.net/phlogos/BC532169.jpg"
+ },
+ "matchs": [
+  {
+   "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
+   "away": "C.O. VEYRE MONTON 1",
+   "hs": 3,
+   "as": 9
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "COMPLEXE SPORTIF DES MOULINS, LE BOURG, ST BABEL",
+   "matchs": [
+    {
+     "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
+     "away": "C.O. VEYRE MONTON 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "COMPLEXE SPORTIF DES MOULINS, LE BOURG, ST BABEL",
+   "matchs": [
+    {
+     "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
+     "away": "C.O. VEYRE MONTON 1",
+     "hs": 3,
+     "as": 9
+    }
+   ]
+  }
+ ]
+}

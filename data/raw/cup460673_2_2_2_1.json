@@ -1,0 +1,51 @@
+{
+ "id": "cup460673_2_2_2_1",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "COMPLEXE SPORTIF GRAVANCHES N°6, RUE DU PRECOMTAL, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "A.S. MONTFERRANDAISE 2",
+  "A.S. ROYAT A.C. 1"
+ ],
+ "logos": {
+  "A.S. MONTFERRANDAISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg",
+  "A.S. ROYAT A.C. 1": "https://cdn-transverse.azureedge.net/phlogos/BC524117.jpg"
+ },
+ "matchs": [
+  {
+   "home": "A.S. MONTFERRANDAISE 2",
+   "away": "A.S. ROYAT A.C. 1",
+   "hs": 5,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "COMPLEXE SPORTIF GRAVANCHES N°6, RUE DU PRECOMTAL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "A.S. MONTFERRANDAISE 2",
+     "away": "A.S. ROYAT A.C. 1",
+     "hs": 5,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

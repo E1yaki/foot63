@@ -1,0 +1,163 @@
+{
+ "id": "ep9634_46295_2_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "21",
+ "poule_label": "Poule 21",
+ "start": "2026-11-21T10:00",
+ "heure_connue": true,
+ "lieu": "COMPLEXE SPORTIF LA PRADE 1, RUE DES COUTILS, 63118 CEBAZAT",
+ "organisateur": "CEBAZAT SP.",
+ "equipes": [
+  "A. S. CLERMONT SAINT JACQUES FOOT 2",
+  "AULNAT SP. 1",
+  "AULNAT SP. 2",
+  "CEBAZAT SP. 2",
+  "CEBAZAT SP. 3",
+  "PERIGNAT F.C. 1"
+ ],
+ "logos": {
+  "PERIGNAT F.C. 1": "https://cdn-transverse.azureedge.net/phlogos/BC546837.jpg",
+  "AULNAT SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC521920.jpg",
+  "A. S. CLERMONT SAINT JACQUES FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC525985.jpg",
+  "CEBAZAT SP. 2": "https://cdn-transverse.azureedge.net/phlogos/BC510828.jpg",
+  "AULNAT SP. 2": "https://cdn-transverse.azureedge.net/phlogos/BC521920.jpg",
+  "CEBAZAT SP. 3": "https://cdn-transverse.azureedge.net/phlogos/BC510828.jpg"
+ },
+ "matchs": [
+  {
+   "home": "AULNAT SP. 1",
+   "away": "CEBAZAT SP. 2",
+   "hs": 4,
+   "as": 1
+  },
+  {
+   "home": "AULNAT SP. 2",
+   "away": "PERIGNAT F.C. 1",
+   "hs": 6,
+   "as": 1
+  },
+  {
+   "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+   "away": "CEBAZAT SP. 3",
+   "hs": 3,
+   "as": 0
+  },
+  {
+   "home": "AULNAT SP. 2",
+   "away": "CEBAZAT SP. 2",
+   "hs": 3,
+   "as": 1
+  },
+  {
+   "home": "AULNAT SP. 1",
+   "away": "CEBAZAT SP. 3",
+   "hs": 10,
+   "as": 0
+  },
+  {
+   "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+   "away": "PERIGNAT F.C. 1",
+   "hs": 1,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-23T18:01:21Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "COMPLEXE SPORTIF LA PRADE 1, RUE DES COUTILS, 63118 CEBAZAT",
+   "matchs": [
+    {
+     "home": "AULNAT SP. 1",
+     "away": "CEBAZAT SP. 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AULNAT SP. 2",
+     "away": "PERIGNAT F.C. 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "away": "CEBAZAT SP. 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AULNAT SP. 2",
+     "away": "CEBAZAT SP. 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AULNAT SP. 1",
+     "away": "CEBAZAT SP. 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "away": "PERIGNAT F.C. 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-23T18:01:21Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "COMPLEXE SPORTIF LA PRADE 1, RUE DES COUTILS, 63118 CEBAZAT",
+   "matchs": [
+    {
+     "home": "AULNAT SP. 1",
+     "away": "CEBAZAT SP. 2",
+     "hs": 4,
+     "as": 1
+    },
+    {
+     "home": "AULNAT SP. 2",
+     "away": "PERIGNAT F.C. 1",
+     "hs": 6,
+     "as": 1
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "away": "CEBAZAT SP. 3",
+     "hs": 3,
+     "as": 0
+    },
+    {
+     "home": "AULNAT SP. 2",
+     "away": "CEBAZAT SP. 2",
+     "hs": 3,
+     "as": 1
+    },
+    {
+     "home": "AULNAT SP. 1",
+     "away": "CEBAZAT SP. 3",
+     "hs": 10,
+     "as": 0
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "away": "PERIGNAT F.C. 1",
+     "hs": 1,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

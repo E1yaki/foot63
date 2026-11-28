@@ -1,0 +1,51 @@
+{
+ "id": "cup460676_2_3_5_3",
+ "cat": "u13-d4",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-12-05T14:00",
+ "heure_connue": true,
+ "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, AULNAT",
+ "organisateur": "",
+ "equipes": [
+  "AULNAT SP. 2",
+  "DOMES SANCY FOOT 2"
+ ],
+ "logos": {
+  "AULNAT SP. 2": "https://cdn-transverse.azureedge.net/phlogos/BC521920.jpg",
+  "DOMES SANCY FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC563697.jpg"
+ },
+ "matchs": [
+  {
+   "home": "AULNAT SP. 2",
+   "away": "DOMES SANCY FOOT 2",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, AULNAT",
+   "matchs": [
+    {
+     "home": "AULNAT SP. 2",
+     "away": "DOMES SANCY FOOT 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "id": "cup460117_2_17_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "17",
+ "poule_label": "POULE 17",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "STADE LOUIS JOUHET, TERRAIN HONNEUR ALLEE DES MARRONNIERS, ST SATURNIN",
+ "organisateur": "",
+ "equipes": [
+  "ENT.F.C. ST AMANT ET TALLENDE 1",
+  "SANCY CHAVANON FOOT 1",
+  "U.S. VIC LE COMTE 2"
+ ],
+ "logos": {
+  "SANCY CHAVANON FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC561027.jpg",
+  "ENT.F.C. ST AMANT ET TALLENDE 1": "https://cdn-transverse.azureedge.net/phlogos/BC546413.jpg",
+  "U.S. VIC LE COMTE 2": "https://cdn-transverse.azureedge.net/phlogos/BC506559.jpg"
+ },
+ "matchs": [
+  {
+   "home": "SANCY CHAVANON FOOT 1",
+   "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+   "hs": 1,
+   "as": 7
+  },
+  {
+   "home": "SANCY CHAVANON FOOT 1",
+   "away": "U.S. VIC LE COMTE 2",
+   "hs": 2,
+   "as": 4
+  },
+  {
+   "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
+   "away": "U.S. VIC LE COMTE 2",
+   "hs": 8,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-19T06:48:40Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "Stade Municipal Jean TixieR, ROUTE DE PLAUZAT, TALLENDE",
+   "matchs": [
+    {
+     "home": "SANCY CHAVANON FOOT 1",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "SANCY CHAVANON FOOT 1",
+     "away": "U.S. VIC LE COMTE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "away": "U.S. VIC LE COMTE 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-13T13:29:24Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE LOUIS JOUHET, TERRAIN HONNEUR ALLEE DES MARRONNIERS, ST SATURNIN",
+   "matchs": [
+    {
+     "home": "SANCY CHAVANON FOOT 1",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "SANCY CHAVANON FOOT 1",
+     "away": "U.S. VIC LE COMTE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "away": "U.S. VIC LE COMTE 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-19T06:48:40Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE LOUIS JOUHET, TERRAIN HONNEUR ALLEE DES MARRONNIERS, ST SATURNIN",
+   "matchs": [
+    {
+     "home": "SANCY CHAVANON FOOT 1",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": 1,
+     "as": 7
+    },
+    {
+     "home": "SANCY CHAVANON FOOT 1",
+     "away": "U.S. VIC LE COMTE 2",
+     "hs": 2,
+     "as": 4
+    },
+    {
+     "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "away": "U.S. VIC LE COMTE 2",
+     "hs": 8,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

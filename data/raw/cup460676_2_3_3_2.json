@@ -1,0 +1,77 @@
+{
+ "id": "cup460676_2_3_3_2",
+ "cat": "u13-d4",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MUNICIPAL, RUE DE LA GANNE, OLBY",
+ "organisateur": "",
+ "equipes": [
+  "DOMES SANCY FOOT 2",
+  "F.C. COURNON D AUVERGNE 3"
+ ],
+ "logos": {
+  "DOMES SANCY FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC563697.jpg",
+  "F.C. COURNON D AUVERGNE 2": "https://cdn-transverse.azureedge.net/phlogos/BC547699.jpg"
+ },
+ "matchs": [
+  {
+   "home": "DOMES SANCY FOOT 2",
+   "away": "F.C. COURNON D AUVERGNE 3",
+   "hs": 1,
+   "as": 8
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:14:51Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MUNICIPAL, RUE DE LA GANNE, OLBY",
+   "matchs": [
+    {
+     "home": "DOMES SANCY FOOT 2",
+     "away": "F.C. COURNON D AUVERGNE 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MUNICIPAL, RUE DE LA GANNE, OLBY",
+   "matchs": [
+    {
+     "home": "DOMES SANCY FOOT 2",
+     "away": "F.C. COURNON D AUVERGNE 2",
+     "hs": 1,
+     "as": 8
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:14:51Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MUNICIPAL, RUE DE LA GANNE, OLBY",
+   "matchs": [
+    {
+     "home": "DOMES SANCY FOOT 2",
+     "away": "F.C. COURNON D AUVERGNE 3",
+     "hs": 1,
+     "as": 8
+    }
+   ]
+  }
+ ]
+}

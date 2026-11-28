@@ -1,0 +1,133 @@
+{
+ "id": "cup460677_2_1_1",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-07T14:00",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "F.C. AUBIEROIS 2",
+  "F.C. PLAUZAT-CHAMPEIX 2",
+  "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2",
+  "REV.AM.S. BEAUREGARD L'EVEQUE 1",
+  "U.S. BEAUMONTOISE 2",
+  "U.S. ENNEZAT 2"
+ ],
+ "logos": {
+  "U.S. ENNEZAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC506501.jpg",
+  "REV.AM.S. BEAUREGARD L'EVEQUE 1": "https://cdn-transverse.azureedge.net/phlogos/BC517316.jpg",
+  "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC560797.jpg",
+  "U.S. BEAUMONTOISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC508949.jpg",
+  "F.C. PLAUZAT-CHAMPEIX 2": "https://cdn-transverse.azureedge.net/phlogos/BC529886.jpg",
+  "F.C. AUBIEROIS 2": "https://cdn-transverse.azureedge.net/phlogos/BC533145.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. ENNEZAT 2",
+   "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
+   "hs": 10,
+   "as": 1
+  },
+  {
+   "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2",
+   "away": "U.S. BEAUMONTOISE 2",
+   "hs": 3,
+   "as": 5
+  },
+  {
+   "home": "F.C. PLAUZAT-CHAMPEIX 2",
+   "away": "F.C. AUBIEROIS 2",
+   "hs": 3,
+   "as": 2
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-31T13:07:39Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-09T12:42:55Z",
+ "history": [
+  {
+   "ts": "2026-10-31T13:07:39Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "U.S. ENNEZAT 2",
+     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2",
+     "away": "U.S. BEAUMONTOISE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. PLAUZAT-CHAMPEIX 2",
+     "away": "F.C. AUBIEROIS 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T15:12:20Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "U.S. ENNEZAT 2",
+     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2",
+     "away": "U.S. BEAUMONTOISE 2",
+     "hs": 3,
+     "as": 5
+    },
+    {
+     "home": "F.C. PLAUZAT-CHAMPEIX 2",
+     "away": "F.C. AUBIEROIS 2",
+     "hs": 3,
+     "as": 2
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-09T12:42:55Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "U.S. ENNEZAT 2",
+     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
+     "hs": 10,
+     "as": 1
+    },
+    {
+     "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2",
+     "away": "U.S. BEAUMONTOISE 2",
+     "hs": 3,
+     "as": 5
+    },
+    {
+     "home": "F.C. PLAUZAT-CHAMPEIX 2",
+     "away": "F.C. AUBIEROIS 2",
+     "hs": 3,
+     "as": 2
+    }
+   ]
+  }
+ ]
+}

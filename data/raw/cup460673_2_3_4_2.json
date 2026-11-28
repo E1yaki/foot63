@@ -1,0 +1,51 @@
+{
+ "id": "cup460673_2_3_4_2",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-28T14:00",
+ "heure_connue": true,
+ "lieu": "STADE COLONEL BOUTET, TERRAIN ECUREUILS FRANC ROSIER 59 RUE DU RESSORT, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "AULNAT SP. 1",
+  "ECUREUILS FRANC ROSIER 1"
+ ],
+ "logos": {
+  "ECUREUILS FRANC ROSIER 1": "https://cdn-transverse.azureedge.net/phlogos/BC526932.jpg",
+  "AULNAT SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC521920.jpg"
+ },
+ "matchs": [
+  {
+   "home": "ECUREUILS FRANC ROSIER 1",
+   "away": "AULNAT SP. 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE COLONEL BOUTET, TERRAIN ECUREUILS FRANC ROSIER 59 RUE DU RESSORT, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "ECUREUILS FRANC ROSIER 1",
+     "away": "AULNAT SP. 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

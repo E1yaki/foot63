@@ -1,0 +1,163 @@
+{
+ "id": "ep9634_46283_2_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "9",
+ "poule_label": "Poule 9",
+ "start": "2026-11-21T10:00",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "GJ SCB FOOT",
+ "equipes": [
+  "ENTENTE CHARBLOT 1",
+  "F.C. NORD LIMAGNE 2",
+  "GJ SCB FOOT 2",
+  "U.S. MENETROL 1",
+  "U.S. MENETROL 2",
+  "U.S. MOZAC 2"
+ ],
+ "logos": {
+  "ENTENTE CHARBLOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC582290.jpg",
+  "U.S. MENETROL 1": "https://cdn-transverse.azureedge.net/phlogos/BC537754.jpg",
+  "F.C. NORD LIMAGNE 2": "https://cdn-transverse.azureedge.net/phlogos/BC563628.jpg",
+  "GJ SCB FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC560516.jpg",
+  "U.S. MENETROL 2": "https://cdn-transverse.azureedge.net/phlogos/BC537754.jpg",
+  "U.S. MOZAC 2": "https://cdn-transverse.azureedge.net/phlogos/BC521724.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. MENETROL 1",
+   "away": "ENTENTE CHARBLOT 1",
+   "hs": 1,
+   "as": 1
+  },
+  {
+   "home": "U.S. MENETROL 2",
+   "away": "GJ SCB FOOT 2",
+   "hs": 0,
+   "as": 5
+  },
+  {
+   "home": "F.C. NORD LIMAGNE 2",
+   "away": "U.S. MOZAC 2",
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "home": "U.S. MENETROL 2",
+   "away": "ENTENTE CHARBLOT 1",
+   "hs": 0,
+   "as": 2
+  },
+  {
+   "home": "U.S. MENETROL 1",
+   "away": "U.S. MOZAC 2",
+   "hs": 4,
+   "as": 0
+  },
+  {
+   "home": "F.C. NORD LIMAGNE 2",
+   "away": "GJ SCB FOOT 2",
+   "hs": 0,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-23T08:02:26Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "U.S. MENETROL 1",
+     "away": "ENTENTE CHARBLOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. MENETROL 2",
+     "away": "GJ SCB FOOT 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. NORD LIMAGNE 2",
+     "away": "U.S. MOZAC 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. MENETROL 1",
+     "away": "ENTENTE CHARBLOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. MENETROL 2",
+     "away": "U.S. MOZAC 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. NORD LIMAGNE 2",
+     "away": "GJ SCB FOOT 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-23T08:02:26Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "U.S. MENETROL 1",
+     "away": "ENTENTE CHARBLOT 1",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "U.S. MENETROL 2",
+     "away": "GJ SCB FOOT 2",
+     "hs": 0,
+     "as": 5
+    },
+    {
+     "home": "F.C. NORD LIMAGNE 2",
+     "away": "U.S. MOZAC 2",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "U.S. MENETROL 2",
+     "away": "ENTENTE CHARBLOT 1",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "home": "U.S. MENETROL 1",
+     "away": "U.S. MOZAC 2",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "F.C. NORD LIMAGNE 2",
+     "away": "GJ SCB FOOT 2",
+     "hs": 0,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "ep9634_46287_4_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "13",
+ "poule_label": "Poule 13",
+ "start": "2026-12-05T10:00",
+ "heure_connue": true,
+ "lieu": "PLAINE DE JEUX 1, ALLEE PIERRE DE COUBERTIN, 63800 COURNON D AUVERGNE",
+ "organisateur": "F.C. COURNON D AUVERGNE",
+ "equipes": [
+  "E.S. ST GERMINOISE 2",
+  "ENT.F.C. ST AMANT ET TALLENDE 2",
+  "ENT.F.C. ST AMANT ET TALLENDE 3",
+  "F.C. COURNON D AUVERGNE 1",
+  "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
+  "UNION SPORTIVE BASSIN MINIER 2"
+ ],
+ "logos": {
+  "F.C. COURNON D AUVERGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC547699.jpg",
+  "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC560797.jpg",
+  "ENT.F.C. ST AMANT ET TALLENDE 2": "https://cdn-transverse.azureedge.net/phlogos/BC546413.jpg",
+  "E.S. ST GERMINOISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC516806.jpg",
+  "UNION SPORTIVE BASSIN MINIER 2": "https://cdn-transverse.azureedge.net/phlogos/BC560477.jpg",
+  "ENT.F.C. ST AMANT ET TALLENDE 3": "https://cdn-transverse.azureedge.net/phlogos/BC546413.jpg"
+ },
+ "matchs": [
+  {
+   "home": "UNION SPORTIVE BASSIN MINIER 2",
+   "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "E.S. ST GERMINOISE 2",
+   "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "ENT.F.C. ST AMANT ET TALLENDE 2",
+   "away": "F.C. COURNON D AUVERGNE 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
+   "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "E.S. ST GERMINOISE 2",
+   "away": "F.C. COURNON D AUVERGNE 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "UNION SPORTIVE BASSIN MINIER 2",
+   "away": "ENT.F.C. ST AMANT ET TALLENDE 2",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-20T08:51:29Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "PLAINE DE JEUX 1, ALLEE PIERRE DE COUBERTIN, 63800 COURNON D AUVERGNE",
+   "matchs": [
+    {
+     "home": "UNION SPORTIVE BASSIN MINIER 2",
+     "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "E.S. ST GERMINOISE 2",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "ENT.F.C. ST AMANT ET TALLENDE 2",
+     "away": "F.C. COURNON D AUVERGNE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "E.S. ST GERMINOISE 2",
+     "away": "F.C. COURNON D AUVERGNE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "UNION SPORTIVE BASSIN MINIER 2",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

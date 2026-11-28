@@ -1,0 +1,51 @@
+{
+ "id": "cup460677_2_5_4_2",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "5",
+ "poule_label": "POULE E",
+ "start": "2026-11-28T14:00",
+ "heure_connue": true,
+ "lieu": "STADE CROIX SAINT GÉRAUD 1, RUE DE CLERMONT, BLANZAT",
+ "organisateur": "",
+ "equipes": [
+  "C.S. DE VOLVIC 2",
+  "F.C. BLANZAT 2"
+ ],
+ "logos": {
+  "F.C. BLANZAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC533382.jpg",
+  "C.S. DE VOLVIC 2": "https://cdn-transverse.azureedge.net/phlogos/BC506562.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. BLANZAT 2",
+   "away": "C.S. DE VOLVIC 2",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE CROIX SAINT GÉRAUD 1, RUE DE CLERMONT, BLANZAT",
+   "matchs": [
+    {
+     "home": "F.C. BLANZAT 2",
+     "away": "C.S. DE VOLVIC 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "cup460674_2_2_5_1",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-12-05T14:00",
+ "heure_connue": true,
+ "lieu": "Complexe Sportif Lavedrine Stade Vaury, COMPLEXE SPORTIF JACQUES LAVEDRI RUE JEAN MONET, ISSOIRE",
+ "organisateur": "",
+ "equipes": [
+  "GROUPEMENT FORMATEUR LIMAGNE 1",
+  "U.S. ISSOIRE A. DU MAS 2"
+ ],
+ "logos": {
+  "U.S. ISSOIRE A. DU MAS 2": "https://cdn-transverse.azureedge.net/phlogos/BC506507.jpg",
+  "GROUPEMENT FORMATEUR LIMAGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC554404.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. ISSOIRE A. DU MAS 2",
+   "away": "GROUPEMENT FORMATEUR LIMAGNE 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-25T11:15:00Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "U.S. ISSOIRE A. DU MAS 2",
+     "away": "GROUPEMENT FORMATEUR LIMAGNE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-25T11:15:00Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "Complexe Sportif Lavedrine Stade Vaury, COMPLEXE SPORTIF JACQUES LAVEDRI RUE JEAN MONET, ISSOIRE",
+   "matchs": [
+    {
+     "home": "U.S. ISSOIRE A. DU MAS 2",
+     "away": "GROUPEMENT FORMATEUR LIMAGNE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

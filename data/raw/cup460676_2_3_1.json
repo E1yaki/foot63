@@ -1,0 +1,158 @@
+{
+ "id": "cup460676_2_3_1",
+ "cat": "u13-d4",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-07T14:00",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "AULNAT SP. 2",
+  "DOMES SANCY FOOT 2",
+  "F.C. CHATEL GUYON 2",
+  "F.C. COURNON D AUVERGNE 3",
+  "U. J. CLERMONTOISE 2",
+  "U.S. MOZAC 1"
+ ],
+ "logos": {
+  "DOMES SANCY FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC563697.jpg",
+  "F.C. CHATEL GUYON 2": "https://cdn-transverse.azureedge.net/phlogos/BC520289.jpg",
+  "F.C. COURNON D AUVERGNE 2": "https://cdn-transverse.azureedge.net/phlogos/BC547699.jpg",
+  "U. J. CLERMONTOISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC590198.jpg",
+  "U.S. MOZAC 1": "https://cdn-transverse.azureedge.net/phlogos/BC521724.jpg",
+  "AULNAT SP. 2": "https://cdn-transverse.azureedge.net/phlogos/BC521920.jpg"
+ },
+ "matchs": [
+  {
+   "home": "DOMES SANCY FOOT 2",
+   "away": "F.C. CHATEL GUYON 2",
+   "hs": 2,
+   "as": 4
+  },
+  {
+   "home": "F.C. COURNON D AUVERGNE 3",
+   "away": "U. J. CLERMONTOISE 2",
+   "hs": 5,
+   "as": 2
+  },
+  {
+   "home": "U.S. MOZAC 1",
+   "away": "AULNAT SP. 2",
+   "hs": 5,
+   "as": 2
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-31T13:07:39Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:14:51Z",
+ "history": [
+  {
+   "ts": "2026-10-31T13:07:39Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "DOMES SANCY FOOT 2",
+     "away": "F.C. CHATEL GUYON 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. COURNON D AUVERGNE 2",
+     "away": "U. J. CLERMONTOISE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. MOZAC 1",
+     "away": "AULNAT SP. 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T15:12:20Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "DOMES SANCY FOOT 2",
+     "away": "F.C. CHATEL GUYON 2",
+     "hs": 2,
+     "as": 4
+    },
+    {
+     "home": "F.C. COURNON D AUVERGNE 2",
+     "away": "U. J. CLERMONTOISE 2",
+     "hs": 5,
+     "as": 2
+    },
+    {
+     "home": "U.S. MOZAC 1",
+     "away": "AULNAT SP. 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T17:57:06Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "DOMES SANCY FOOT 2",
+     "away": "F.C. CHATEL GUYON 2",
+     "hs": 2,
+     "as": 4
+    },
+    {
+     "home": "F.C. COURNON D AUVERGNE 2",
+     "away": "U. J. CLERMONTOISE 2",
+     "hs": 5,
+     "as": 2
+    },
+    {
+     "home": "U.S. MOZAC 1",
+     "away": "AULNAT SP. 2",
+     "hs": 5,
+     "as": 2
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:14:51Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "DOMES SANCY FOOT 2",
+     "away": "F.C. CHATEL GUYON 2",
+     "hs": 2,
+     "as": 4
+    },
+    {
+     "home": "F.C. COURNON D AUVERGNE 3",
+     "away": "U. J. CLERMONTOISE 2",
+     "hs": 5,
+     "as": 2
+    },
+    {
+     "home": "U.S. MOZAC 1",
+     "away": "AULNAT SP. 2",
+     "hs": 5,
+     "as": 2
+    }
+   ]
+  }
+ ]
+}

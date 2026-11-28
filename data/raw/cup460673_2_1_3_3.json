@@ -1,0 +1,64 @@
+{
+ "id": "cup460673_2_1_3_3",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, VERTOLAYE",
+ "organisateur": "",
+ "equipes": [
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+  "ENT.F.C. ST AMANT ET TALLENDE 1"
+ ],
+ "logos": {
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg",
+  "ENT.F.C. ST AMANT ET TALLENDE 1": "https://cdn-transverse.azureedge.net/phlogos/BC546413.jpg"
+ },
+ "matchs": [
+  {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+   "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+   "hs": 5,
+   "as": 1
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T16:28:02Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, VERTOLAYE",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T16:28:02Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, VERTOLAYE",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": 5,
+     "as": 1
+    }
+   ]
+  }
+ ]
+}

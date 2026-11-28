@@ -1,0 +1,81 @@
+{
+ "id": "cup460677_2_6_4_2",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "6",
+ "poule_label": "POULE F",
+ "start": "2026-11-28T14:00",
+ "heure_connue": true,
+ "lieu": "STADE DES SARRAIX, LES SARRAIX  RUE DU STADE, CELLES SUR DUROLLE",
+ "organisateur": "",
+ "equipes": [
+  "DUROLLE FOOT 1",
+  "GROUPEMENT DE L'AUZON 3"
+ ],
+ "logos": {
+  "E.S. ST GERMINOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC516806.jpg",
+  "S.A. THIERNOIS 4": "https://cdn-transverse.azureedge.net/phlogos/BC508776.jpg",
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg",
+  "A.S. JOB 1": "https://cdn-transverse.azureedge.net/phlogos/BC534731.jpg",
+  "DUROLLE FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC580467.jpg",
+  "GROUPEMENT DE L'AUZON 3": "https://cdn-transverse.azureedge.net/phlogos/BC581946.jpg"
+ },
+ "matchs": [
+  {
+   "home": "DUROLLE FOOT 1",
+   "away": "GROUPEMENT DE L'AUZON 3",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-25T11:15:00Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE JEAN COUSTÈS 1, ROUTE D'ARDES SUR COUZE, ST GERMAIN LEMBRON",
+   "matchs": [
+    {
+     "home": "E.S. ST GERMINOISE 1",
+     "away": "S.A. THIERNOIS 4",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-24T12:38:15Z",
+   "start": "2026-11-28T13:30",
+   "lieu": "STADE DE LA GRAVIÈRE, CHEMIN DE LA GRAVIERE, MARSAC EN LIVRADOIS",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+     "away": "A.S. JOB 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-25T11:15:00Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE DES SARRAIX, LES SARRAIX  RUE DU STADE, CELLES SUR DUROLLE",
+   "matchs": [
+    {
+     "home": "DUROLLE FOOT 1",
+     "away": "GROUPEMENT DE L'AUZON 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

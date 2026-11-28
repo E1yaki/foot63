@@ -1,0 +1,51 @@
+{
+ "id": "cup460829_2_1_2_1",
+ "cat": "u13-criterium",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE UNIQUE",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "CERC.S. ARPAJONNAIS 1",
+  "S.A. THIERNOIS 1"
+ ],
+ "logos": {
+  "CERC.S. ARPAJONNAIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508747.jpg",
+  "S.A. THIERNOIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508776.jpg"
+ },
+ "matchs": [
+  {
+   "home": "CERC.S. ARPAJONNAIS 1",
+   "away": "S.A. THIERNOIS 1",
+   "hs": 1,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "CERC.S. ARPAJONNAIS 1",
+     "away": "S.A. THIERNOIS 1",
+     "hs": 1,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

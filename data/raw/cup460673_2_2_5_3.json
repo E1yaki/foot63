@@ -1,0 +1,51 @@
+{
+ "id": "cup460673_2_2_5_3",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-12-05T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MAURICE FOURNIER 2, D52  RUE DES VERGERS, ORCET",
+ "organisateur": "",
+ "equipes": [
+  "F.C. RIOMOIS 2",
+  "GROUPEMENT DE L'AUZON 1"
+ ],
+ "logos": {
+  "GROUPEMENT DE L'AUZON 1": "https://cdn-transverse.azureedge.net/phlogos/BC581946.jpg",
+  "F.C. RIOMOIS 2": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg"
+ },
+ "matchs": [
+  {
+   "home": "GROUPEMENT DE L'AUZON 1",
+   "away": "F.C. RIOMOIS 2",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE MAURICE FOURNIER 2, D52  RUE DES VERGERS, ORCET",
+   "matchs": [
+    {
+     "home": "GROUPEMENT DE L'AUZON 1",
+     "away": "F.C. RIOMOIS 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

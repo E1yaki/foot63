@@ -1,0 +1,77 @@
+{
+ "id": "cup460117_2_22_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "22",
+ "poule_label": "POULE 22",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MUNICIPAL, RUE DU STADE, BROMONT LAMOTHE",
+ "organisateur": "",
+ "equipes": [
+  "F.C. CHATEL GUYON 2",
+  "LEMPDES SP. 1",
+  "VAL DE SIOULE FOOT 1"
+ ],
+ "logos": {
+  "F.C. CHATEL GUYON 2": "https://cdn-transverse.azureedge.net/phlogos/BC520289.jpg",
+  "LEMPDES SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC518527.jpg",
+  "VAL DE SIOULE FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC582409.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. CHATEL GUYON 2",
+   "away": "LEMPDES SP. 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "F.C. CHATEL GUYON 2",
+   "away": "VAL DE SIOULE FOOT 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "LEMPDES SP. 1",
+   "away": "VAL DE SIOULE FOOT 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-10-13T07:02:21Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "STADE MUNICIPAL, RUE DU STADE, BROMONT LAMOTHE",
+   "matchs": [
+    {
+     "home": "F.C. CHATEL GUYON 2",
+     "away": "LEMPDES SP. 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. CHATEL GUYON 2",
+     "away": "VAL DE SIOULE FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "LEMPDES SP. 1",
+     "away": "VAL DE SIOULE FOOT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

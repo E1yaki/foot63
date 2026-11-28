@@ -1,0 +1,51 @@
+{
+ "id": "cup460677_2_2_2_3",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "STADE MUNICIPAL 1, 43 AVENUE DE LA MONNE, VEYRE MONTON",
+ "organisateur": "",
+ "equipes": [
+  "C.O. VEYRE MONTON 2",
+  "F.C. AYDAT 1"
+ ],
+ "logos": {
+  "C.O. VEYRE MONTON 2": "https://cdn-transverse.azureedge.net/phlogos/BC532169.jpg",
+  "F.C. AYDAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC524678.jpg"
+ },
+ "matchs": [
+  {
+   "home": "C.O. VEYRE MONTON 2",
+   "away": "F.C. AYDAT 1",
+   "hs": 3,
+   "as": 1
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "STADE MUNICIPAL 1, 43 AVENUE DE LA MONNE, VEYRE MONTON",
+   "matchs": [
+    {
+     "home": "C.O. VEYRE MONTON 2",
+     "away": "F.C. AYDAT 1",
+     "hs": 3,
+     "as": 1
+    }
+   ]
+  }
+ ]
+}

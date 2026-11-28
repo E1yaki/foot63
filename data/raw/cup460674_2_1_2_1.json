@@ -1,0 +1,51 @@
+{
+ "id": "cup460674_2_1_2_1",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-11-14T15:30",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "C.O. VEYRE MONTON 1",
+  "U.S. BEAUMONTOISE 1"
+ ],
+ "logos": {
+  "C.O. VEYRE MONTON 1": "https://cdn-transverse.azureedge.net/phlogos/BC532169.jpg",
+  "U.S. BEAUMONTOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC508949.jpg"
+ },
+ "matchs": [
+  {
+   "home": "C.O. VEYRE MONTON 1",
+   "away": "U.S. BEAUMONTOISE 1",
+   "hs": 2,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T15:30",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "C.O. VEYRE MONTON 1",
+     "away": "U.S. BEAUMONTOISE 1",
+     "hs": 2,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

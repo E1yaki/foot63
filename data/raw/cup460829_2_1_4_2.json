@@ -1,0 +1,64 @@
+{
+ "id": "cup460829_2_1_4_2",
+ "cat": "u13-criterium",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE UNIQUE",
+ "start": "2026-11-25T18:30",
+ "heure_connue": true,
+ "lieu": "COMPLEXE SPORTIF GRAVANCHES N°6, RUE DU PRECOMTAL, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "A.S. MONTFERRANDAISE 3",
+  "S.A. THIERNOIS 1"
+ ],
+ "logos": {
+  "A.S. MONTFERRANDAISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg",
+  "S.A. THIERNOIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508776.jpg"
+ },
+ "matchs": [
+  {
+   "home": "A.S. MONTFERRANDAISE 3",
+   "away": "S.A. THIERNOIS 1",
+   "hs": 1,
+   "as": 5
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-26T09:10:17Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-25T18:30",
+   "lieu": "COMPLEXE SPORTIF GRAVANCHES N°6, RUE DU PRECOMTAL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "A.S. MONTFERRANDAISE 3",
+     "away": "S.A. THIERNOIS 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-26T09:10:17Z",
+   "start": "2026-11-25T18:30",
+   "lieu": "COMPLEXE SPORTIF GRAVANCHES N°6, RUE DU PRECOMTAL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "A.S. MONTFERRANDAISE 3",
+     "away": "S.A. THIERNOIS 1",
+     "hs": 1,
+     "as": 5
+    }
+   ]
+  }
+ ]
+}

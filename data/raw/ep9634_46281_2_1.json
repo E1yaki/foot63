@@ -1,0 +1,120 @@
+{
+ "id": "ep9634_46281_2_1",
+ "cat": "u10-u11",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "7",
+ "poule_label": "Poule 7",
+ "start": "2026-11-21T10:00",
+ "heure_connue": true,
+ "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, 63200 RIOM",
+ "organisateur": "F.C. RIOMOIS",
+ "equipes": [
+  "A.S.  MONTFERRANDAISE 2",
+  "CLERMONT ACADEMY 1",
+  "CLERMONT FOOT 63 1",
+  "F.C. CHAMALIERES 2",
+  "F.C. CHATEL GUYON 1",
+  "F.C. RIOMOIS 1"
+ ],
+ "logos": {
+  "CLERMONT ACADEMY 1": "https://cdn-transverse.azureedge.net/phlogos/BC565247.jpg",
+  "CLERMONT FOOT 63 1": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg",
+  "F.C. CHATEL GUYON 1": "https://cdn-transverse.azureedge.net/phlogos/BC520289.jpg",
+  "F.C. RIOMOIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg",
+  "A.S.  MONTFERRANDAISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg",
+  "F.C. CHAMALIERES 2": "https://cdn-transverse.azureedge.net/phlogos/BC520923.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. RIOMOIS 1",
+   "away": "F.C. CHATEL GUYON 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "A.S.  MONTFERRANDAISE 2",
+   "away": "CLERMONT FOOT 63 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "CLERMONT ACADEMY 1",
+   "away": "F.C. CHAMALIERES 2",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "A.S.  MONTFERRANDAISE 2",
+   "away": "F.C. CHATEL GUYON 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "F.C. RIOMOIS 1",
+   "away": "F.C. CHAMALIERES 2",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "CLERMONT ACADEMY 1",
+   "away": "CLERMONT FOOT 63 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "source": "epreuves",
+ "first_seen": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-23T18:01:21Z",
+ "last_change": "2026-11-20T08:51:29Z",
+ "history": [
+  {
+   "ts": "2026-11-20T08:51:29Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, 63200 RIOM",
+   "matchs": [
+    {
+     "home": "F.C. RIOMOIS 1",
+     "away": "F.C. CHATEL GUYON 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A.S.  MONTFERRANDAISE 2",
+     "away": "CLERMONT FOOT 63 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "CLERMONT ACADEMY 1",
+     "away": "F.C. CHAMALIERES 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A.S.  MONTFERRANDAISE 2",
+     "away": "F.C. CHATEL GUYON 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. RIOMOIS 1",
+     "away": "F.C. CHAMALIERES 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "CLERMONT ACADEMY 1",
+     "away": "CLERMONT FOOT 63 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

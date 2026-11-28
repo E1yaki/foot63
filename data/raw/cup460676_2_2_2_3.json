@@ -1,0 +1,51 @@
+{
+ "id": "cup460676_2_2_2_3",
+ "cat": "u13-d4",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-14T15:00",
+ "heure_connue": true,
+ "lieu": "STADE JEAN JAURÈS 2, 99 avenue de l'Auzon, LE CENDRE",
+ "organisateur": "",
+ "equipes": [
+  "GROUPEMENT DE L'AUZON 2",
+  "PERIGNAT F.C. 1"
+ ],
+ "logos": {
+  "GROUPEMENT DE L'AUZON 2": "https://cdn-transverse.azureedge.net/phlogos/BC581946.jpg",
+  "PERIGNAT F.C. 1": "https://cdn-transverse.azureedge.net/phlogos/BC546837.jpg"
+ },
+ "matchs": [
+  {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "PERIGNAT F.C. 1",
+   "hs": 2,
+   "as": 5
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T15:00",
+   "lieu": "STADE JEAN JAURÈS 2, 99 avenue de l'Auzon, LE CENDRE",
+   "matchs": [
+    {
+     "home": "GROUPEMENT DE L'AUZON 2",
+     "away": "PERIGNAT F.C. 1",
+     "hs": 2,
+     "as": 5
+    }
+   ]
+  }
+ ]
+}

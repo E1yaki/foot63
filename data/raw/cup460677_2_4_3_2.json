@@ -1,0 +1,64 @@
+{
+ "id": "cup460677_2_4_3_2",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "4",
+ "poule_label": "POULE D",
+ "start": "2026-11-21T14:00",
+ "heure_connue": true,
+ "lieu": "STADE JOSEPH GARDETTE, AVENUE PIERRE ET MARIE CURIE, COURPIERE",
+ "organisateur": "",
+ "equipes": [
+  "ENTENTE CHARBLOT 1",
+  "U.S. COURPIEROISE 2"
+ ],
+ "logos": {
+  "U.S. COURPIEROISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC506497.jpg",
+  "ENTENTE CHARBLOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC582290.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. COURPIEROISE 2",
+   "away": "ENTENTE CHARBLOT 1",
+   "hs": 4,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:01:49Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE JOSEPH GARDETTE, AVENUE PIERRE ET MARIE CURIE, COURPIERE",
+   "matchs": [
+    {
+     "home": "U.S. COURPIEROISE 2",
+     "away": "ENTENTE CHARBLOT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:01:49Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE JOSEPH GARDETTE, AVENUE PIERRE ET MARIE CURIE, COURPIERE",
+   "matchs": [
+    {
+     "home": "U.S. COURPIEROISE 2",
+     "away": "ENTENTE CHARBLOT 1",
+     "hs": 4,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

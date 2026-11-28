@@ -1,0 +1,133 @@
+{
+ "id": "cup460677_2_5_1",
+ "cat": "u13-d5",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "5",
+ "poule_label": "POULE E",
+ "start": "2026-11-07T14:00",
+ "heure_connue": true,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "A. OUVOIMOJA 1",
+  "C.S. DE VOLVIC 2",
+  "CEBAZAT SP. 2",
+  "F.C. BLANZAT 2",
+  "GROUPEMENT DORE ALLIER FOOTBALL 1",
+  "R. S. LUZILLAT CHARNAT VINZELLES 1"
+ ],
+ "logos": {
+  "C.S. DE VOLVIC 2": "https://cdn-transverse.azureedge.net/phlogos/BC506562.jpg",
+  "R. S. LUZILLAT CHARNAT VINZELLES 1": "https://cdn-transverse.azureedge.net/phlogos/BC582673.jpg",
+  "CEBAZAT SP. 2": "https://cdn-transverse.azureedge.net/phlogos/BC510828.jpg",
+  "GROUPEMENT DORE ALLIER FOOTBALL 1": "https://cdn-transverse.azureedge.net/phlogos/BC564204.jpg",
+  "F.C. BLANZAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC533382.jpg",
+  "A. OUVOIMOJA 1": "https://cdn-transverse.azureedge.net/phlogos/BC551537.jpg"
+ },
+ "matchs": [
+  {
+   "home": "C.S. DE VOLVIC 2",
+   "away": "R. S. LUZILLAT CHARNAT VINZELLES 1",
+   "hs": 4,
+   "as": 2
+  },
+  {
+   "home": "CEBAZAT SP. 2",
+   "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "home": "F.C. BLANZAT 2",
+   "away": "A. OUVOIMOJA 1",
+   "hs": 2,
+   "as": 15
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-31T13:07:39Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-21T15:14:51Z",
+ "history": [
+  {
+   "ts": "2026-10-31T13:07:39Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "C.S. DE VOLVIC 2",
+     "away": "R. S. LUZILLAT CHARNAT VINZELLES 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "CEBAZAT SP. 2",
+     "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. BLANZAT 2",
+     "away": "A. OUVOIMOJA 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-07T15:12:20Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "C.S. DE VOLVIC 2",
+     "away": "R. S. LUZILLAT CHARNAT VINZELLES 1",
+     "hs": 4,
+     "as": 2
+    },
+    {
+     "home": "CEBAZAT SP. 2",
+     "away": "GROUPEMENT DORE ALLIER FOOTBALL 2",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "home": "F.C. BLANZAT 2",
+     "away": "A. OUVOIMOJA 1",
+     "hs": 2,
+     "as": 15
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-21T15:14:51Z",
+   "start": "2026-11-07T14:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "C.S. DE VOLVIC 2",
+     "away": "R. S. LUZILLAT CHARNAT VINZELLES 1",
+     "hs": 4,
+     "as": 2
+    },
+    {
+     "home": "CEBAZAT SP. 2",
+     "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "home": "F.C. BLANZAT 2",
+     "away": "A. OUVOIMOJA 1",
+     "hs": 2,
+     "as": 15
+    }
+   ]
+  }
+ ]
+}

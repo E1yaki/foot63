@@ -1,0 +1,51 @@
+{
+ "id": "cup460829_2_1_2_2",
+ "cat": "u13-criterium",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE UNIQUE",
+ "start": "2026-11-14T10:30",
+ "heure_connue": true,
+ "lieu": "STADE DE CHAMP DAILLANT, BOULEVARD LOUIS GUILLOT, YZEURE",
+ "organisateur": "",
+ "equipes": [
+  "MONTLUCON FOOTBALL 1",
+  "MOULINS YZEURE FOOT 03 AUVERGNE 1"
+ ],
+ "logos": {
+  "MOULINS YZEURE FOOT 03 AUVERGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC508740.jpg",
+  "MONTLUCON FOOTBALL 1": "https://cdn-transverse.azureedge.net/phlogos/BC550852.jpg"
+ },
+ "matchs": [
+  {
+   "home": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+   "away": "MONTLUCON FOOTBALL 1",
+   "hs": 0,
+   "as": 6
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-19T16:22:06Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T10:30",
+   "lieu": "STADE DE CHAMP DAILLANT, BOULEVARD LOUIS GUILLOT, YZEURE",
+   "matchs": [
+    {
+     "home": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+     "away": "MONTLUCON FOOTBALL 1",
+     "hs": 0,
+     "as": 6
+    }
+   ]
+  }
+ ]
+}

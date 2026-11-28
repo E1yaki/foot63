@@ -1,0 +1,64 @@
+{
+ "id": "cup460674_2_2_2_2",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-11-14T14:00",
+ "heure_connue": true,
+ "lieu": "STADE GUSTAVE LIGNE, CHEMIN DES TORRENTS, PESCHADOIRES",
+ "organisateur": "",
+ "equipes": [
+  "C.S. PONT DE DORE 1",
+  "GJ SCB FOOT 2"
+ ],
+ "logos": {
+  "C.S. PONT DE DORE 1": "https://cdn-transverse.azureedge.net/phlogos/BC526934.jpg",
+  "GJ SCB FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC560516.jpg"
+ },
+ "matchs": [
+  {
+   "home": "C.S. PONT DE DORE 1",
+   "away": "GJ SCB FOOT 2",
+   "hs": 0,
+   "as": 3
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-20T12:27:59Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "STADE GUSTAVE LIGNE, CHEMIN DES TORRENTS, PESCHADOIRES",
+   "matchs": [
+    {
+     "home": "C.S. PONT DE DORE 1",
+     "away": "GJ SCB FOOT 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-20T12:27:59Z",
+   "start": "2026-11-14T14:00",
+   "lieu": "STADE GUSTAVE LIGNE, CHEMIN DES TORRENTS, PESCHADOIRES",
+   "matchs": [
+    {
+     "home": "C.S. PONT DE DORE 1",
+     "away": "GJ SCB FOOT 2",
+     "hs": 0,
+     "as": 3
+    }
+   ]
+  }
+ ]
+}

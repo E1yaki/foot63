@@ -1,0 +1,66 @@
+{
+ "id": "cup460829_2_1_4_3",
+ "cat": "u13-criterium",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE UNIQUE",
+ "start": "2026-11-28T14:00",
+ "heure_connue": true,
+ "lieu": "STADE DE CHAMP DAILLANT, BOULEVARD LOUIS GUILLOT, YZEURE",
+ "organisateur": "",
+ "equipes": [
+  "CLERMONT FOOT 63 2",
+  "MOULINS YZEURE FOOT 03 AUVERGNE 1"
+ ],
+ "logos": {
+  "ENT. NORD LOZERE F. 1": "https://cdn-transverse.azureedge.net/phlogos/BC520389.jpg",
+  "AC. S.  MOULINS FOOTBALL 1": "https://cdn-transverse.azureedge.net/phlogos/BC581843.jpg",
+  "MOULINS YZEURE FOOT 03 AUVERGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC508740.jpg",
+  "CLERMONT FOOT 63 1": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg"
+ },
+ "matchs": [
+  {
+   "home": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+   "away": "CLERMONT FOOT 63 2",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-25T07:07:29Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE DE LA BAÏSSE 1, route de st chely d' apcher, ST ALBAN SUR LIMAGNOLE",
+   "matchs": [
+    {
+     "home": "ENT. NORD LOZERE F. 1",
+     "away": "AC. S.  MOULINS FOOTBALL 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-25T07:07:29Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE DE CHAMP DAILLANT, BOULEVARD LOUIS GUILLOT, YZEURE",
+   "matchs": [
+    {
+     "home": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+     "away": "CLERMONT FOOT 63 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

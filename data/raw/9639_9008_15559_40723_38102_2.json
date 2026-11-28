@@ -1,0 +1,101 @@
+{
+ "id": "9639_9008_15559_40723_38102_2",
+ "cat": "u13-brassage",
+ "cat_label": "U13 Brassage",
+ "phase": 1,
+ "phase_label": "Phase 1",
+ "poule": "B",
+ "poule_label": "Poule B",
+ "start": "2026-10-03T14:00",
+ "lieu": "VOLVIC - STADE MICHEL CHAMPLEBOUX 1",
+ "organisateur": "VOLVIC CS",
+ "equipes": [
+  "C.S. DE VOLVIC 3",
+  "F.C. BLANZAT 2",
+  "A.S. MONTFERRANDAISE 1"
+ ],
+ "logos": {
+  "C.S. DE VOLVIC 3": "logos/BC506562.jpg",
+  "F.C. BLANZAT 2": "logos/BC533382.jpg",
+  "A.S. MONTFERRANDAISE 1": "logos/BC508763.jpg"
+ },
+ "matchs": [
+  {
+   "home": "C.S. DE VOLVIC 3",
+   "away": "A.S. MONTFERRANDAISE 1",
+   "hs": 4,
+   "as": 2
+  },
+  {
+   "home": "A.S. MONTFERRANDAISE 1",
+   "away": "F.C. BLANZAT 2",
+   "hs": 5,
+   "as": 1
+  },
+  {
+   "home": "C.S. DE VOLVIC 3",
+   "away": "F.C. BLANZAT 2",
+   "hs": 7,
+   "as": 2
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "first_seen": "2026-09-20T18:03:12Z",
+ "last_seen": "2026-10-31T14:47:38Z",
+ "last_change": "2026-10-26T10:38:44Z",
+ "history": [
+  {
+   "ts": "2026-09-20T18:03:12Z",
+   "start": "2026-10-03T14:00",
+   "lieu": "VOLVIC - STADE MICHEL CHAMPLEBOUX 1",
+   "matchs": [
+    {
+     "home": "A.S. MONTFERRANDAISE 1",
+     "away": "F.C. BLANZAT 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. DE VOLVIC 3",
+     "away": "A.S. MONTFERRANDAISE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. DE VOLVIC 3",
+     "away": "F.C. BLANZAT 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-26T10:38:44Z",
+   "start": "2026-10-03T14:00",
+   "lieu": "VOLVIC - STADE MICHEL CHAMPLEBOUX 1",
+   "matchs": [
+    {
+     "home": "C.S. DE VOLVIC 3",
+     "away": "A.S. MONTFERRANDAISE 1",
+     "hs": 4,
+     "as": 2
+    },
+    {
+     "home": "A.S. MONTFERRANDAISE 1",
+     "away": "F.C. BLANZAT 2",
+     "hs": 5,
+     "as": 1
+    },
+    {
+     "home": "C.S. DE VOLVIC 3",
+     "away": "F.C. BLANZAT 2",
+     "hs": 7,
+     "as": 2
+    }
+   ]
+  }
+ ],
+ "glyph_fps": [],
+ "mini": {}
+}

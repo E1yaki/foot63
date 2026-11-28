@@ -1,0 +1,64 @@
+{
+ "id": "cup460674_2_2_3_3",
+ "cat": "u13-d2",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "2",
+ "poule_label": "POULE B",
+ "start": "2026-12-19T14:00",
+ "heure_connue": true,
+ "lieu": "STADE ETIENNE BONHOMME, AVENUE PIERRE DE COUBERTIN, COURPIERE",
+ "organisateur": "",
+ "equipes": [
+  "C.S. PONT DE DORE 1",
+  "U.S. COURPIEROISE 1"
+ ],
+ "logos": {
+  "U.S. COURPIEROISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506497.jpg",
+  "C.S. PONT DE DORE 1": "https://cdn-transverse.azureedge.net/phlogos/BC526934.jpg"
+ },
+ "matchs": [
+  {
+   "home": "U.S. COURPIEROISE 1",
+   "away": "C.S. PONT DE DORE 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-23T15:42:16Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE ETIENNE BONHOMME, AVENUE PIERRE DE COUBERTIN, COURPIERE",
+   "matchs": [
+    {
+     "home": "U.S. COURPIEROISE 1",
+     "away": "C.S. PONT DE DORE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-23T15:42:16Z",
+   "start": "2026-12-19T14:00",
+   "lieu": "STADE ETIENNE BONHOMME, AVENUE PIERRE DE COUBERTIN, COURPIERE",
+   "matchs": [
+    {
+     "home": "U.S. COURPIEROISE 1",
+     "away": "C.S. PONT DE DORE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

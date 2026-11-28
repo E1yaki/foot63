@@ -1,0 +1,102 @@
+{
+ "id": "cup460117_2_18_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "18",
+ "poule_label": "POULE 18",
+ "start": "2026-10-17T14:00",
+ "heure_connue": true,
+ "lieu": "PLAINE DE JEUX 1, ALLEE PIERRE DE COUBERTIN, COURNON D AUVERGNE",
+ "organisateur": "",
+ "equipes": [
+  "F.C. COURNON D AUVERGNE 1",
+  "GJ SCB FOOT 2",
+  "U.S. ISSOIRE A. DU MAS 2"
+ ],
+ "logos": {
+  "F.C. COURNON D AUVERGNE 1": "https://cdn-transverse.azureedge.net/phlogos/BC547699.jpg",
+  "U.S. ISSOIRE A. DU MAS 2": "https://cdn-transverse.azureedge.net/phlogos/BC506507.jpg",
+  "GJ SCB FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC560516.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. COURNON D AUVERGNE 1",
+   "away": "U.S. ISSOIRE A. DU MAS 2",
+   "hs": 1,
+   "as": 2
+  },
+  {
+   "home": "F.C. COURNON D AUVERGNE 1",
+   "away": "GJ SCB FOOT 2",
+   "hs": 5,
+   "as": 0
+  },
+  {
+   "home": "U.S. ISSOIRE A. DU MAS 2",
+   "away": "GJ SCB FOOT 2",
+   "hs": 5,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-10-13T07:02:21Z",
+ "last_seen": "2026-10-31T15:21:00Z",
+ "last_change": "2026-10-19T06:48:40Z",
+ "history": [
+  {
+   "ts": "2026-10-13T07:02:21Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "PLAINE DE JEUX 1, ALLEE PIERRE DE COUBERTIN, COURNON D AUVERGNE",
+   "matchs": [
+    {
+     "home": "F.C. COURNON D AUVERGNE 1",
+     "away": "U.S. ISSOIRE A. DU MAS 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. COURNON D AUVERGNE 1",
+     "away": "GJ SCB FOOT 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. ISSOIRE A. DU MAS 2",
+     "away": "GJ SCB FOOT 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-10-19T06:48:40Z",
+   "start": "2026-10-17T14:00",
+   "lieu": "PLAINE DE JEUX 1, ALLEE PIERRE DE COUBERTIN, COURNON D AUVERGNE",
+   "matchs": [
+    {
+     "home": "F.C. COURNON D AUVERGNE 1",
+     "away": "U.S. ISSOIRE A. DU MAS 2",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "home": "F.C. COURNON D AUVERGNE 1",
+     "away": "GJ SCB FOOT 2",
+     "hs": 5,
+     "as": 0
+    },
+    {
+     "home": "U.S. ISSOIRE A. DU MAS 2",
+     "away": "GJ SCB FOOT 2",
+     "hs": 5,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "cup460673_2_3_4_1",
+ "cat": "u13-d1",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "3",
+ "poule_label": "POULE C",
+ "start": "2026-11-28T10:30",
+ "heure_connue": true,
+ "lieu": "PARC DES SPORTS DU CEREY 3, AVENUE DE L'EUROPE, RIOM",
+ "organisateur": "",
+ "equipes": [
+  "F.C. RIOMOIS 1",
+  "GJ SCB FOOT 1"
+ ],
+ "logos": {
+  "GJ SCB FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC560516.jpg",
+  "F.C. RIOMOIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg"
+ },
+ "matchs": [
+  {
+   "home": "F.C. RIOMOIS 1",
+   "away": "GJ SCB FOOT 1",
+   "hs": 13,
+   "as": 0
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T13:56:56Z",
+ "last_change": "2026-11-28T13:36:33Z",
+ "history": [
+  {
+   "ts": "2026-11-19T16:22:06Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE ANGEL RECH, ALLEE DES SPORTS, CHAMBARON SUR MORGE",
+   "matchs": [
+    {
+     "home": "GJ SCB FOOT 1",
+     "away": "F.C. RIOMOIS 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-23T10:06:34Z",
+   "start": "2026-11-28T10:30",
+   "lieu": "PARC DES SPORTS DU CEREY 3, AVENUE DE L'EUROPE, RIOM",
+   "matchs": [
+    {
+     "home": "F.C. RIOMOIS 1",
+     "away": "GJ SCB FOOT 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-28T13:36:33Z",
+   "start": "2026-11-28T10:30",
+   "lieu": "PARC DES SPORTS DU CEREY 3, AVENUE DE L'EUROPE, RIOM",
+   "matchs": [
+    {
+     "home": "F.C. RIOMOIS 1",
+     "away": "GJ SCB FOOT 1",
+     "hs": 13,
+     "as": 0
+    }
+   ]
+  }
+ ]
+}
