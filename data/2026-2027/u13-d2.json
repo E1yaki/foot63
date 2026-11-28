@@ -1544,12 +1544,12 @@
         {
          "home": "F.C. CHAMALIERES 3",
          "away": "U.S. BEAUMONTOISE 1",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T15:04:21Z"
       },
       {
        "id": "cup460674_2_1_5_1",
@@ -2148,12 +2148,12 @@
         {
          "home": "F. C. CLERMONT METROPOLE 2",
          "away": "S.A. THIERNOIS 3",
-         "hs": null,
-         "as": null
+         "hs": 7,
+         "as": 5
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-27T13:25:23Z"
+       "last_change": "2026-11-28T15:04:21Z"
       },
       {
        "id": "cup460674_2_3_5_1",
@@ -2438,12 +2438,12 @@
         {
          "home": "U.S. ENNEZAT 1",
          "away": "C.S. DE VOLVIC 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T15:04:21Z"
       },
       {
        "id": "cup460674_2_4_5_1",
@@ -2510,5 +2510,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T14:46:02Z"
+ "updated_at": "2026-11-28T15:04:21Z"
 }

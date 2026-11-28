@@ -22,8 +22,8 @@
   {
    "home": "CLERMONT ACADEMY 1",
    "away": "F.C. COURNON D AUVERGNE 3",
-   "hs": null,
-   "as": null
+   "hs": 8,
+   "as": 1
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-11-28T14:46:02Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T15:04:21Z",
+ "last_change": "2026-11-28T15:04:21Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -44,6 +44,19 @@
      "away": "F.C. COURNON D AUVERGNE 3",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-28T15:04:21Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°4, TERRAIN ANNEXE 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "CLERMONT ACADEMY 1",
+     "away": "F.C. COURNON D AUVERGNE 3",
+     "hs": 8,
+     "as": 1
     }
    ]
   }

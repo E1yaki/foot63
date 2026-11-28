@@ -228,12 +228,12 @@
         {
          "home": "U.S. ENNEZAT 2",
          "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T15:04:21Z"
       },
       {
        "id": "cup460677_2_1_4_1",
@@ -1790,12 +1790,12 @@
         {
          "home": "E.S. ST GERMINOISE 1",
          "away": "S.A. THIERNOIS 4",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-24T12:38:15Z"
+       "last_change": "2026-11-28T15:04:21Z"
       },
       {
        "id": "cup460677_2_6_5_1",
@@ -1862,5 +1862,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T14:46:02Z"
+ "updated_at": "2026-11-28T15:04:21Z"
 }

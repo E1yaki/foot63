@@ -22,8 +22,8 @@
   {
    "home": "ENT. NORD LOZERE F. 1",
    "away": "AC. S.  MOULINS FOOTBALL 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 6
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-25T07:07:29Z",
- "last_seen": "2026-11-28T14:46:02Z",
- "last_change": "2026-11-25T07:07:29Z",
+ "last_seen": "2026-11-28T15:04:21Z",
+ "last_change": "2026-11-28T15:04:21Z",
  "history": [
   {
    "ts": "2026-11-25T07:07:29Z",
@@ -44,6 +44,19 @@
      "away": "AC. S.  MOULINS FOOTBALL 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-28T15:04:21Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE DE LA BAÏSSE 1, route de st chely d' apcher, ST ALBAN SUR LIMAGNOLE",
+   "matchs": [
+    {
+     "home": "ENT. NORD LOZERE F. 1",
+     "away": "AC. S.  MOULINS FOOTBALL 1",
+     "hs": 1,
+     "as": 6
     }
    ]
   }

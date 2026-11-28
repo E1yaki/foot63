@@ -22,8 +22,8 @@
   {
    "home": "U.S. ENNEZAT 1",
    "away": "C.S. DE VOLVIC 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 3
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-11-28T14:46:02Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T15:04:21Z",
+ "last_change": "2026-11-28T15:04:21Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -44,6 +44,19 @@
      "away": "C.S. DE VOLVIC 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-28T15:04:21Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE PAUL MOSNIER, RUE DU STADE, ENNEZAT",
+   "matchs": [
+    {
+     "home": "U.S. ENNEZAT 1",
+     "away": "C.S. DE VOLVIC 1",
+     "hs": 0,
+     "as": 3
     }
    ]
   }

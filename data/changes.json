@@ -1,5 +1,239 @@
 [
  {
+  "id": "2026-11-28T15:04:21Z-cup460829_2_1_4_4-0",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "ENT. NORD LOZERE F. 1",
+   "AC. S.  MOULINS FOOTBALL 1"
+  ],
+  "cat": "u13-criterium",
+  "phase": 2,
+  "poule": "1",
+  "match": {
+   "home": "ENT. NORD LOZERE F. 1",
+   "away": "AC. S.  MOULINS FOOTBALL 1",
+   "hs": 1,
+   "as": 6
+  }
+ },
+ {
+  "id": "2026-11-28T15:04:21Z-cup460673_2_2_4_1-1",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "F. C. CLERMONT METROPOLE 1",
+   "F.C. RIOMOIS 2"
+  ],
+  "cat": "u13-d1",
+  "phase": 2,
+  "poule": "2",
+  "match": {
+   "home": "F. C. CLERMONT METROPOLE 1",
+   "away": "F.C. RIOMOIS 2",
+   "hs": 6,
+   "as": 2
+  }
+ },
+ {
+  "id": "2026-11-28T15:04:21Z-cup460673_2_2_4_3-2",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "ESP. CEYRATOISE 1",
+   "A.S. ROYAT A.C. 1"
+  ],
+  "cat": "u13-d1",
+  "phase": 2,
+  "poule": "2",
+  "match": {
+   "home": "ESP. CEYRATOISE 1",
+   "away": "A.S. ROYAT A.C. 1",
+   "hs": 6,
+   "as": 2
+  }
+ },
+ {
+  "id": "2026-11-28T15:04:21Z-cup460674_2_4_4_3-3",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "U.S. ENNEZAT 1",
+   "C.S. DE VOLVIC 1"
+  ],
+  "cat": "u13-d2",
+  "phase": 2,
+  "poule": "4",
+  "match": {
+   "home": "U.S. ENNEZAT 1",
+   "away": "C.S. DE VOLVIC 1",
+   "hs": 0,
+   "as": 3
+  }
+ },
+ {
+  "id": "2026-11-28T15:04:21Z-cup460674_2_1_4_3-4",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "F.C. CHAMALIERES 3",
+   "U.S. BEAUMONTOISE 1"
+  ],
+  "cat": "u13-d2",
+  "phase": 2,
+  "poule": "1",
+  "match": {
+   "home": "F.C. CHAMALIERES 3",
+   "away": "U.S. BEAUMONTOISE 1",
+   "hs": 4,
+   "as": 3
+  }
+ },
+ {
+  "id": "2026-11-28T15:04:21Z-cup460674_2_3_4_3-5",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "F. C. CLERMONT METROPOLE 2",
+   "S.A. THIERNOIS 3"
+  ],
+  "cat": "u13-d2",
+  "phase": 2,
+  "poule": "3",
+  "match": {
+   "home": "F. C. CLERMONT METROPOLE 2",
+   "away": "S.A. THIERNOIS 3",
+   "hs": 7,
+   "as": 5
+  }
+ },
+ {
+  "id": "2026-11-28T15:04:21Z-cup460675_2_2_4-6",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "E.S. ST GERMINOISE 1",
+   "ENT.F.C. ST AMANT ET TALLENDE 3"
+  ],
+  "cat": "u13-d3",
+  "phase": 2,
+  "poule": "2",
+  "match": {
+   "home": "E.S. ST GERMINOISE 1",
+   "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
+   "hs": 9,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-11-28T15:04:21Z-cup460675_2_4_4_2-7",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "C.S. PONT DU CHATEAU 2",
+   "F.C. NORD LIMAGNE 1"
+  ],
+  "cat": "u13-d3",
+  "phase": 2,
+  "poule": "4",
+  "match": {
+   "home": "C.S. PONT DU CHATEAU 2",
+   "away": "F.C. NORD LIMAGNE 1",
+   "hs": 1,
+   "as": 2
+  }
+ },
+ {
+  "id": "2026-11-28T15:04:21Z-cup460675_2_4_4_3-8",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "F.C. NORD COMBRAILLE 1",
+   "U.S. ST GERVAISIENNE 1"
+  ],
+  "cat": "u13-d3",
+  "phase": 2,
+  "poule": "4",
+  "match": {
+   "home": "F.C. NORD COMBRAILLE 1",
+   "away": "U.S. ST GERVAISIENNE 1",
+   "hs": 4,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-11-28T15:04:21Z-cup460676_2_3_4_1-9",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "F.C. COURNON D AUVERGNE 3",
+   "AULNAT SP. 2"
+  ],
+  "cat": "u13-d4",
+  "phase": 2,
+  "poule": "3",
+  "match": {
+   "home": "F.C. COURNON D AUVERGNE 3",
+   "away": "AULNAT SP. 2",
+   "hs": 10,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-11-28T15:04:21Z-cup460676_2_4_4_2-10",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "CLERMONT ACADEMY 1",
+   "F.C. COURNON D AUVERGNE 3"
+  ],
+  "cat": "u13-d4",
+  "phase": 2,
+  "poule": "4",
+  "match": {
+   "home": "CLERMONT ACADEMY 1",
+   "away": "F.C. COURNON D AUVERGNE 3",
+   "hs": 8,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-11-28T15:04:21Z-cup460677_2_6_4_3-11",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "E.S. ST GERMINOISE 1",
+   "S.A. THIERNOIS 4"
+  ],
+  "cat": "u13-d5",
+  "phase": 2,
+  "poule": "6",
+  "match": {
+   "home": "E.S. ST GERMINOISE 1",
+   "away": "S.A. THIERNOIS 4",
+   "hs": 5,
+   "as": 3
+  }
+ },
+ {
+  "id": "2026-11-28T15:04:21Z-cup460677_2_1_4_3-12",
+  "ts": "2026-11-28T15:04:21Z",
+  "type": "score",
+  "teams": [
+   "U.S. ENNEZAT 2",
+   "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2"
+  ],
+  "cat": "u13-d5",
+  "phase": 2,
+  "poule": "1",
+  "match": {
+   "home": "U.S. ENNEZAT 2",
+   "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2",
+   "hs": 3,
+   "as": 2
+  }
+ },
+ {
   "id": "2026-11-28T14:46:02Z-cup460673_2_3_4_3-0",
   "ts": "2026-11-28T14:46:02Z",
   "type": "score",
@@ -4922,182 +5156,5 @@
   "phase": 2,
   "poule": "6",
   "text": "Plateau modifié : 2026-11-07 à 10:30"
- },
- {
-  "id": "2026-11-02T22:04:16Z-cup460674_2_1_1-0",
-  "ts": "2026-11-02T22:04:16Z",
-  "type": "report",
-  "teams": [
-   "C.O. VEYRE MONTON 1",
-   "ENT.F.C. ST AMANT ET TALLENDE 2",
-   "F.C. CHAMALIERES 3",
-   "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-   "U.S. BEAUMONTOISE 1",
-   "VAL DE SIOULE FOOT 1"
-  ],
-  "cat": "u13-d2",
-  "phase": 2,
-  "poule": "1",
-  "text": "Plateau modifié : 2026-11-07 à 13:00"
- },
- {
-  "id": "2026-11-02T22:04:16Z-cup460676_2_2_1-1",
-  "ts": "2026-11-02T22:04:16Z",
-  "type": "report",
-  "teams": [
-   "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
-   "C.S. PONT DU CHATEAU 3",
-   "F.C. CHAMALIERES 2",
-   "GROUPEMENT DE L'AUZON 2",
-   "PERIGNAT F.C. 1",
-   "U.S. VAL DE COUZE CHAMBON 1"
-  ],
-  "cat": "u13-d4",
-  "phase": 2,
-  "poule": "2",
-  "text": "Plateau modifié : 2026-11-07 à 13:00"
- },
- {
-  "id": "2026-10-31T23:07:07Z-cup460673_2_3_2-0",
-  "ts": "2026-10-31T23:07:07Z",
-  "type": "report",
-  "teams": [
-   "ECUREUILS FRANC ROSIER 1",
-   "F.C. Riomois 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Plateau modifié : 2026-11-14 à 14:00"
- },
- {
-  "id": "2026-10-31T23:07:07Z-cup460673_2_3_3-1",
-  "ts": "2026-10-31T23:07:07Z",
-  "type": "report",
-  "teams": [
-   "A. S. CLERMONT SAINT JACQUES FOOT 2",
-   "F.C. Riomois 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Plateau modifié : 2026-11-21 à 14:00"
- },
- {
-  "id": "2026-10-31T23:07:07Z-cup460673_2_3_4-2",
-  "ts": "2026-10-31T23:07:07Z",
-  "type": "report",
-  "teams": [
-   "A. S. CLERMONT SAINT JACQUES FOOT 2",
-   "C.S. PONT DU CHATEAU 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Plateau modifié : 2026-11-28 à 14:00"
- },
- {
-  "id": "2026-10-31T23:07:07Z-cup460673_2_3_5-3",
-  "ts": "2026-10-31T23:07:07Z",
-  "type": "report",
-  "teams": [
-   "A. S. CLERMONT SAINT JACQUES FOOT 2",
-   "ECUREUILS FRANC ROSIER 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Plateau modifié : 2026-12-5 à 14:00"
- },
- {
-  "id": "2026-10-31T23:03:52Z-cup460673_2_3_2-0",
-  "ts": "2026-10-31T23:03:52Z",
-  "type": "report",
-  "teams": [
-   "ECUREUILS FRANC ROSIER 1",
-   "F.C. Riomois 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Plateau modifié : 2026-11-14 à 14:00"
- },
- {
-  "id": "2026-10-31T23:03:52Z-cup460673_2_3_3-1",
-  "ts": "2026-10-31T23:03:52Z",
-  "type": "report",
-  "teams": [
-   "A. S. CLERMONT SAINT JACQUES FOOT 2",
-   "F.C. Riomois 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Plateau modifié : 2026-11-21 à 14:00"
- },
- {
-  "id": "2026-10-31T23:03:52Z-cup460673_2_3_4-2",
-  "ts": "2026-10-31T23:03:52Z",
-  "type": "nouveau",
-  "teams": [
-   "A. S. CLERMONT SAINT JACQUES FOOT 2",
-   "C.S. PONT DU CHATEAU 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Nouveau plateau le 2026-11-28 à 14:00"
- },
- {
-  "id": "2026-10-31T23:03:52Z-cup460673_2_3_5-3",
-  "ts": "2026-10-31T23:03:52Z",
-  "type": "nouveau",
-  "teams": [
-   "A. S. CLERMONT SAINT JACQUES FOOT 2",
-   "ECUREUILS FRANC ROSIER 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Nouveau plateau le 2026-12-5 à 14:00"
- },
- {
-  "id": "2026-10-31T22:51:39Z-cup460673_2_3_2-0",
-  "ts": "2026-10-31T22:51:39Z",
-  "type": "report",
-  "teams": [
-   "A. S. CLERMONT SAINT JACQUES FOOT 2",
-   "AULNAT SP. 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Plateau modifié : 2026-11-14 à 14:00"
- },
- {
-  "id": "2026-10-31T22:48:07Z-cup460673_2_3_2-0",
-  "ts": "2026-10-31T22:48:07Z",
-  "type": "nouveau",
-  "teams": [
-   "Equipe domicile 1",
-   "Equipe exterieur 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Nouveau plateau le 2026-11-14 à 15:00"
- },
- {
-  "id": "2026-10-31T22:48:07Z-cup460673_2_3_3-1",
-  "ts": "2026-10-31T22:48:07Z",
-  "type": "nouveau",
-  "teams": [
-   "Equipe domicile 1",
-   "Equipe exterieur 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Nouveau plateau le 2026-11-14 à 15:00"
  }
 ]

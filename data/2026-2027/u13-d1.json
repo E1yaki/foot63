@@ -1339,12 +1339,12 @@
         {
          "home": "F. C. CLERMONT METROPOLE 1",
          "away": "F.C. RIOMOIS 2",
-         "hs": null,
-         "as": null
+         "hs": 6,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T15:04:21Z"
       },
       {
        "id": "cup460673_2_2_4_3",
@@ -1359,12 +1359,12 @@
         {
          "home": "ESP. CEYRATOISE 1",
          "away": "A.S. ROYAT A.C. 1",
-         "hs": null,
-         "as": null
+         "hs": 6,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T15:04:21Z"
       },
       {
        "id": "cup460673_2_2_4_2",
@@ -1765,5 +1765,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T14:46:02Z"
+ "updated_at": "2026-11-28T15:04:21Z"
 }

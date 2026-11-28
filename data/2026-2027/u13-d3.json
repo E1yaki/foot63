@@ -457,8 +457,8 @@
         {
          "home": "E.S. ST GERMINOISE 1",
          "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
-         "hs": null,
-         "as": null
+         "hs": 9,
+         "as": 1
         },
         {
          "home": "U.S. VIC LE COMTE 2",
@@ -468,7 +468,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-28T14:46:02Z"
+       "last_change": "2026-11-28T15:04:21Z"
       },
       {
        "id": "cup460675_2_2_5_1",
@@ -1023,12 +1023,12 @@
         {
          "home": "C.S. PONT DU CHATEAU 2",
          "away": "F.C. NORD LIMAGNE 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T15:04:21Z"
       },
       {
        "id": "cup460675_2_4_4_3",
@@ -1043,12 +1043,12 @@
         {
          "home": "F.C. NORD COMBRAILLE 1",
          "away": "U.S. ST GERVAISIENNE 1",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T15:04:21Z"
       },
       {
        "id": "cup460675_2_4_5_1",
@@ -1115,5 +1115,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T14:46:02Z"
+ "updated_at": "2026-11-28T15:04:21Z"
 }
