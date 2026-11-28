@@ -582,7 +582,7 @@
   /* Pourquoi une zone est « assurée » ou « provisoire » : affiché au survol et dans la fiche équipe. */
   function zoneText(t) {
     if (!t.tier) return '';
-    const isUp = k => k === 'up' || k === 'upb' || k === 'upc';
+    const isUp = k => String(k).startsWith('up');
     const w = isUp(t.tier.kind) ? 'Montée' : t.tier.kind === 'down' ? 'Descente' : 'Destination';
     if (!t.sure && t.rem === 0) return `${w} provisoire : ${t.tier.label}. Poule terminée pour elle (${nth(t.pos)} de sa poule) ; sa place dans la division dépend encore des autres poules.`;
     if (!t.sure) return `${w} provisoire : ${t.tier.label}. Il reste ${games(t.rem)} : en théorie, elle peut encore finir de ${nth(t.bestPos)} à ${nth(t.worstPos)} de sa poule (de ${t.pts} à ${t.maxF} pts).`;
@@ -1021,7 +1021,7 @@
     if (t ? st.sure !== true : st.rem !== 0) return '';
     let cls = 'keep', txt = 'Maintien';
     if (t) {
-      cls = t.kind === 'up' || t.kind === 'upb' || t.kind === 'upc' ? t.kind : t.kind === 'down' ? 'down' : 'keep';
+      cls = String(t.kind).startsWith('up') ? t.kind : t.kind === 'down' ? 'down' : 'keep';
       txt = t.label || (t.kind === 'down' ? 'Descente' : 'Montée');
     }
     return `<span class="stamp ${cls}">${esc(txt)}</span>`;
@@ -1034,7 +1034,7 @@
     const past = evs.filter(e => !isUpcoming(e)).sort((x, y) => y.when - x.when);
     const n = ap.po.standings.length;
     // repères : seulement les zones exprimées en rang de poule (les zones de division ne se lisent pas sur la courbe de poule)
-    const colorOf = t => (t.kind === 'up' || t.kind === 'upb' || t.kind === 'upc' || t.kind === 'down') ? `var(--k-${t.kind})` : 'var(--ink-2)';
+    const colorOf = t => (String(t.kind).startsWith('up') || t.kind === 'down') ? `var(--k-${t.kind})` : 'var(--ink-2)';
     const ov = ap.ph.overall.find(t => t.name === name);
     const divScope = (ap.ph.tiers || []).some(t => t.scope !== 'poule' && t.scope !== 'dept');
     const useDiv = divScope && ov && ov.divHist && ov.divHist.length > 1;
@@ -1357,7 +1357,7 @@
       if (e.target.closest('.tr')) return;
       if (fav) { toggleFav(fav.dataset.fav); return; }
       const op = e.target.closest('[data-open]');
-      if (op) { if ($('#search').open) $('#search').close(); openSheet(op.dataset.open, Number(op.dataset.i || 0)); return; }
+      if (op) { if ($('#search').open) requestClose($('#search')); openSheet(op.dataset.open, Number(op.dataset.i || 0)); return; }
       const act = e.target.closest('[data-action]');
       if (act && actions[act.dataset.action]) actions[act.dataset.action](act);
       const navLink = e.target.closest && e.target.closest('a[href^="#/"]');
@@ -1375,6 +1375,8 @@
     // Fenêtre modale + bouton « précédent » du téléphone : ouvrir pousse un point d'arrêt dans
     // l'historique, pour que le retour du navigateur ferme la fenêtre au lieu de changer de page.
     window.addEventListener('popstate', e => {
+      // entrée d'une fenêtre déjà fermée (fermée par un lien, un changement de hash…) : on la passe, sans toucher l'écran
+      if (e.state && e.state.modal && !$('#' + e.state.modal).open) { history.back(); return; }
       ['sheet', 'search'].forEach(id => {
         const dlg = $('#' + id);
         if (dlg.open && !(e.state && e.state.modal === id)) { modalNav = true; dlg.close(); modalNav = false; }
@@ -1413,7 +1415,7 @@
   }
 
   async function init() {
-    console.info('[Foot animation 63] version app 2026-10-24');
+    console.info('[Foot animation 63] version app 2026-10-25');
     applyTheme();
     $('#theme-btn').addEventListener('click', toggleTheme);
     prepare(await loadData());

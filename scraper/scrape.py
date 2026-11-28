@@ -1515,6 +1515,8 @@ def refresh_reason(rec: dict | None, upcoming: bool = False, now: datetime | Non
     Pas de limite d'âge : un plateau jamais complété reste surveillé."""
     if rec is None:
         return "nouveau"
+    if rec.get("phase") == 1 and str(rec.get("cat", "")).startswith("u13-"):
+        return None   # phase 1 U13 figée : on ne la relit plus
     now = now or paris_now()
     start = datetime.strptime(rec["start"], "%Y-%m-%dT%H:%M")
     if start > now:

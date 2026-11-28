@@ -3,6 +3,11 @@
    et des plateaux présentés comme la feuille de plateau papier des éducateurs. */
 
 :root {
+  --k-upe1: #137A4C; --k-upe1-l: color-mix(in srgb, var(--k-upe1) 38%, var(--card));
+  --k-upe2: #2D6FB5; --k-upe2-l: color-mix(in srgb, var(--k-upe2) 38%, var(--card));
+  --k-upe3: #B7791F; --k-upe3-l: color-mix(in srgb, var(--k-upe3) 38%, var(--card));
+  --k-upg1: #0E7C86; --k-upg1-l: color-mix(in srgb, var(--k-upg1) 38%, var(--card));
+
   color-scheme: light dark;
   --paper: #F1F5F0;
   --card: #FFFFFF;
@@ -446,3 +451,8 @@ dialog[open] { animation: rise .22s ease-out; }
 .tr { cursor: default; }
 .trophy-lines { list-style: none; margin: 8px 0 10px; padding: 0; display: grid; gap: 6px; }
 .trophy-lines li { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
+
+.stamp.upe1 { color: var(--k-upe1); }
+.stamp.upe2 { color: var(--k-upe2); }
+.stamp.upe3 { color: var(--k-upe3); }
+.stamp.upg1 { color: var(--k-upg1); }

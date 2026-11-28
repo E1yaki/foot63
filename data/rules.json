@@ -467,5 +467,51 @@
    },
    "note": "Finale départementale (4e tour) : pas de tour suivant, donc pas de zone de qualification."
   }
+ },
+ "u11-elite": {
+  "2": {
+   "composition": {
+    "poules": 8,
+    "size": 6,
+    "teams": 48
+   },
+   "tiers": [
+    {
+     "kind": "upe1",
+     "label": "Monte en U11 Élite-1",
+     "from": 1,
+     "to": 12
+    },
+    {
+     "kind": "upe2",
+     "label": "Va en U11 Élite-2",
+     "from": 13,
+     "to": 24
+    },
+    {
+     "kind": "upe3",
+     "label": "Va en U11 Élite-3",
+     "from": 25,
+     "to": 48
+    }
+   ]
+  }
+ },
+ "u11-geo": {
+  "2": {
+   "composition": {
+    "poules": 14,
+    "size": 6
+   },
+   "tiers": [
+    {
+     "kind": "upg1",
+     "label": "Monte en U11 Géo-1",
+     "scope": "poule",
+     "from": 1,
+     "to": 3
+    }
+   ]
+  }
  }
 }
