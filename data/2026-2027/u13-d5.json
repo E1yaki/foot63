@@ -1770,12 +1770,12 @@
         {
          "home": "DUROLLE FOOT 1",
          "away": "GROUPEMENT DE L'AUZON 3",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-25T11:15:00Z"
+       "last_change": "2026-11-28T19:45:29Z"
       },
       {
        "id": "cup460677_2_6_4_3",
@@ -1862,5 +1862,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T17:11:01Z"
+ "updated_at": "2026-11-28T19:45:29Z"
 }

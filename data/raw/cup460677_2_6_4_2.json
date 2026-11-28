@@ -26,8 +26,8 @@
   {
    "home": "DUROLLE FOOT 1",
    "away": "GROUPEMENT DE L'AUZON 3",
-   "hs": null,
-   "as": null
+   "hs": 5,
+   "as": 2
   }
  ],
  "score_illisible": false,
@@ -35,8 +35,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-11-28T17:11:01Z",
- "last_change": "2026-11-25T11:15:00Z",
+ "last_seen": "2026-11-28T19:45:29Z",
+ "last_change": "2026-11-28T19:45:29Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -74,6 +74,19 @@
      "away": "GROUPEMENT DE L'AUZON 3",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-28T19:45:29Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE DES SARRAIX, LES SARRAIX  RUE DU STADE, CELLES SUR DUROLLE",
+   "matchs": [
+    {
+     "home": "DUROLLE FOOT 1",
+     "away": "GROUPEMENT DE L'AUZON 3",
+     "hs": 5,
+     "as": 2
     }
    ]
   }

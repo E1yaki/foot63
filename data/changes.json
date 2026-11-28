@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-11-28T19:45:29Z-cup460677_2_6_4_2-0",
+  "ts": "2026-11-28T19:45:29Z",
+  "type": "score",
+  "teams": [
+   "DUROLLE FOOT 1",
+   "GROUPEMENT DE L'AUZON 3"
+  ],
+  "cat": "u13-d5",
+  "phase": 2,
+  "poule": "6",
+  "match": {
+   "home": "DUROLLE FOOT 1",
+   "away": "GROUPEMENT DE L'AUZON 3",
+   "hs": 5,
+   "as": 2
+  }
+ },
+ {
   "id": "2026-11-28T17:11:01Z-cup460673_2_2_4_2-0",
   "ts": "2026-11-28T17:11:01Z",
   "type": "score",
@@ -5142,24 +5160,5 @@
   "phase": 2,
   "poule": "2",
   "text": "Plateau modifié : 2026-11-07 à 14:00"
- },
- {
-  "id": "2026-11-05T10:40:16Z-cup460829_2_1_4-0",
-  "ts": "2026-11-05T10:40:16Z",
-  "type": "report",
-  "teams": [
-   "A.S. MONTFERRANDAISE 3",
-   "AC. S.  MOULINS FOOTBALL 1",
-   "CERC.S. ARPAJONNAIS 1",
-   "CLERMONT FOOT 63 2",
-   "ENT. NORD LOZERE F. 1",
-   "MONTLUCON FOOTBALL 1",
-   "MOULINS YZEURE FOOT 03 AUVERGNE 1",
-   "S.A. THIERNOIS 1"
-  ],
-  "cat": "u13-criterium",
-  "phase": 2,
-  "poule": "1",
-  "text": "Plateau modifié : 2026-11-28 à 14:00"
  }
 ]
