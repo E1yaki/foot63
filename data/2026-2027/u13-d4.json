@@ -821,12 +821,12 @@
         {
          "home": "U. J. CLERMONTOISE 2",
          "away": "F.C. CHATEL GUYON 2",
-         "hs": null,
-         "as": null
+         "hs": 7,
+         "as": 8
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T17:11:01Z"
       },
       {
        "id": "cup460676_2_3_4_3",
@@ -1247,5 +1247,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T15:04:21Z"
+ "updated_at": "2026-11-28T17:11:01Z"
 }

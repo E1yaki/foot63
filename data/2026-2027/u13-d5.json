@@ -248,12 +248,12 @@
         {
          "home": "U.S. BEAUMONTOISE 2",
          "away": "F.C. PLAUZAT-CHAMPEIX 2",
-         "hs": null,
-         "as": null
+         "hs": 7,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-25T11:15:00Z"
+       "last_change": "2026-11-28T17:11:01Z"
       },
       {
        "id": "cup460677_2_1_5_1",
@@ -1862,5 +1862,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T15:20:56Z"
+ "updated_at": "2026-11-28T17:11:01Z"
 }

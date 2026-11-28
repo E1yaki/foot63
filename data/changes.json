@@ -1,5 +1,77 @@
 [
  {
+  "id": "2026-11-28T17:11:01Z-cup460673_2_2_4_2-0",
+  "ts": "2026-11-28T17:11:01Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 1",
+   "A.S. MONTFERRANDAISE 2"
+  ],
+  "cat": "u13-d1",
+  "phase": 2,
+  "poule": "2",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 1",
+   "away": "A.S. MONTFERRANDAISE 2",
+   "hs": 0,
+   "as": 2
+  }
+ },
+ {
+  "id": "2026-11-28T17:11:01Z-cup460673_2_1_4_2-1",
+  "ts": "2026-11-28T17:11:01Z",
+  "type": "score",
+  "teams": [
+   "F.C. COURNON D AUVERGNE 1",
+   "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1"
+  ],
+  "cat": "u13-d1",
+  "phase": 2,
+  "poule": "1",
+  "match": {
+   "home": "F.C. COURNON D AUVERGNE 1",
+   "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+   "hs": 0,
+   "as": 3
+  }
+ },
+ {
+  "id": "2026-11-28T17:11:01Z-cup460676_2_3_4_2-2",
+  "ts": "2026-11-28T17:11:01Z",
+  "type": "score",
+  "teams": [
+   "U. J. CLERMONTOISE 2",
+   "F.C. CHATEL GUYON 2"
+  ],
+  "cat": "u13-d4",
+  "phase": 2,
+  "poule": "3",
+  "match": {
+   "home": "U. J. CLERMONTOISE 2",
+   "away": "F.C. CHATEL GUYON 2",
+   "hs": 7,
+   "as": 8
+  }
+ },
+ {
+  "id": "2026-11-28T17:11:01Z-cup460677_2_1_4_1-3",
+  "ts": "2026-11-28T17:11:01Z",
+  "type": "score",
+  "teams": [
+   "U.S. BEAUMONTOISE 2",
+   "F.C. PLAUZAT-CHAMPEIX 2"
+  ],
+  "cat": "u13-d5",
+  "phase": 2,
+  "poule": "1",
+  "match": {
+   "home": "U.S. BEAUMONTOISE 2",
+   "away": "F.C. PLAUZAT-CHAMPEIX 2",
+   "hs": 7,
+   "as": 1
+  }
+ },
+ {
   "id": "2026-11-28T15:20:56Z-cup460829_2_1_4_3-0",
   "ts": "2026-11-28T15:20:56Z",
   "type": "score",
@@ -5088,76 +5160,6 @@
   "cat": "u13-criterium",
   "phase": 2,
   "poule": "1",
-  "text": "Plateau modifié : 2026-11-28 à 14:00"
- },
- {
-  "id": "2026-11-05T10:40:16Z-cup460829_2_1_6-1",
-  "ts": "2026-11-05T10:40:16Z",
-  "type": "report",
-  "teams": [
-   "A.S. MONTFERRANDAISE 3",
-   "AC. S.  MOULINS FOOTBALL 1",
-   "CERC.S. ARPAJONNAIS 1",
-   "CLERMONT FOOT 63 2",
-   "ENT. NORD LOZERE F. 1",
-   "MONTLUCON FOOTBALL 1",
-   "MOULINS YZEURE FOOT 03 AUVERGNE 1",
-   "S.A. THIERNOIS 1"
-  ],
-  "cat": "u13-criterium",
-  "phase": 2,
-  "poule": "1",
-  "text": "Plateau modifié : 2026-12-12 à 14:00"
- },
- {
-  "id": "2026-11-05T10:40:16Z-cup460673_2_2_2-2",
-  "ts": "2026-11-05T10:40:16Z",
-  "type": "report",
-  "teams": [
-   "A.S. MONTFERRANDAISE 2",
-   "A.S. ROYAT A.C. 1",
-   "ESP. CEYRATOISE 1",
-   "F. C. CLERMONT METROPOLE 1",
-   "F.C. RIOMOIS 2",
-   "GROUPEMENT DE L'AUZON 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "2",
-  "text": "Plateau modifié : 2026-11-14 à 14:00"
- },
- {
-  "id": "2026-11-05T10:40:16Z-cup460674_2_1_4-3",
-  "ts": "2026-11-05T10:40:16Z",
-  "type": "report",
-  "teams": [
-   "C.O. VEYRE MONTON 1",
-   "ENT.F.C. ST AMANT ET TALLENDE 2",
-   "F.C. CHAMALIERES 3",
-   "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-   "U.S. BEAUMONTOISE 1",
-   "VAL DE SIOULE FOOT 1"
-  ],
-  "cat": "u13-d2",
-  "phase": 2,
-  "poule": "1",
-  "text": "Plateau modifié : 2026-11-28 à 13:30"
- },
- {
-  "id": "2026-11-05T10:40:16Z-cup460676_2_2_4-4",
-  "ts": "2026-11-05T10:40:16Z",
-  "type": "report",
-  "teams": [
-   "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
-   "C.S. PONT DU CHATEAU 3",
-   "F.C. CHAMALIERES 2",
-   "GROUPEMENT DE L'AUZON 2",
-   "PERIGNAT F.C. 1",
-   "U.S. VAL DE COUZE CHAMBON 1"
-  ],
-  "cat": "u13-d4",
-  "phase": 2,
-  "poule": "2",
   "text": "Plateau modifié : 2026-11-28 à 14:00"
  }
 ]

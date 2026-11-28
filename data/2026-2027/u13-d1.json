@@ -1029,12 +1029,12 @@
         {
          "home": "F.C. COURNON D AUVERGNE 1",
          "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T17:11:01Z"
       },
       {
        "id": "cup460673_2_1_5_1",
@@ -1379,12 +1379,12 @@
         {
          "home": "GROUPEMENT DE L'AUZON 1",
          "away": "A.S. MONTFERRANDAISE 2",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T17:11:01Z"
       },
       {
        "id": "cup460673_2_2_5_1",
@@ -1765,5 +1765,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T15:04:21Z"
+ "updated_at": "2026-11-28T17:11:01Z"
 }

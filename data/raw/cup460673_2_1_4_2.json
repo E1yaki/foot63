@@ -22,8 +22,8 @@
   {
    "home": "F.C. COURNON D AUVERGNE 1",
    "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 3
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-11-28T15:31:37Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T17:11:01Z",
+ "last_change": "2026-11-28T17:11:01Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -44,6 +44,19 @@
      "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-28T17:11:01Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "Plaine De Jeux 2, ALLEE PIERRE DE COUBERTIN, COURNON D AUVERGNE",
+   "matchs": [
+    {
+     "home": "F.C. COURNON D AUVERGNE 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "hs": 0,
+     "as": 3
     }
    ]
   }
