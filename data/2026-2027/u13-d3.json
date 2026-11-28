@@ -205,12 +205,12 @@
         {
          "home": "U. J. CLERMONTOISE 1",
          "away": "A.S. MONTFERRANDAISE 4",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 6
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-28T15:20:56Z"
       },
       {
        "id": "cup460675_2_1_4_3",
@@ -1115,5 +1115,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T15:04:21Z"
+ "updated_at": "2026-11-28T15:20:56Z"
 }

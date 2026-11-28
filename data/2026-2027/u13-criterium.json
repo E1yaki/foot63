@@ -315,12 +315,12 @@
         {
          "home": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
          "away": "CLERMONT FOOT 63 2",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-25T07:07:29Z"
+       "last_change": "2026-11-28T15:20:56Z"
       },
       {
        "id": "cup460829_2_1_4_4",
@@ -551,7 +551,7 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T15:04:21Z",
+ "updated_at": "2026-11-28T15:20:56Z",
  "depts": {
   "CLERMONT FOOT 63 2": "63",
   "A.S. MONTFERRANDAISE 3": "63",

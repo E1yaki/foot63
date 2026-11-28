@@ -22,8 +22,8 @@
   {
    "home": "U. J. CLERMONTOISE 1",
    "away": "A.S. MONTFERRANDAISE 4",
-   "hs": null,
-   "as": null
+   "hs": 3,
+   "as": 6
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-11-28T15:18:54Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-11-28T15:20:56Z",
+ "last_change": "2026-11-28T15:20:56Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -44,6 +44,19 @@
      "away": "A.S. MONTFERRANDAISE 4",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-28T15:20:56Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°2, TERRAIN ANNEXE FOOT / RUGBY 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "U. J. CLERMONTOISE 1",
+     "away": "A.S. MONTFERRANDAISE 4",
+     "hs": 3,
+     "as": 6
     }
    ]
   }

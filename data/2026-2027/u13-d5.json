@@ -852,12 +852,12 @@
         {
          "home": "A.S. MONTFERRANDAISE 1",
          "away": "FOOTBALL CLUB GERZAT 2",
-         "hs": null,
-         "as": null
+         "hs": 8,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-27T13:25:23Z"
+       "last_change": "2026-11-28T15:20:56Z"
       },
       {
        "id": "cup460677_2_3_5_1",
@@ -1862,5 +1862,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T15:04:21Z"
+ "updated_at": "2026-11-28T15:20:56Z"
 }

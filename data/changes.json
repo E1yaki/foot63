@@ -1,5 +1,59 @@
 [
  {
+  "id": "2026-11-28T15:20:56Z-cup460829_2_1_4_3-0",
+  "ts": "2026-11-28T15:20:56Z",
+  "type": "score",
+  "teams": [
+   "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+   "CLERMONT FOOT 63 2"
+  ],
+  "cat": "u13-criterium",
+  "phase": 2,
+  "poule": "1",
+  "match": {
+   "home": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+   "away": "CLERMONT FOOT 63 2",
+   "hs": 4,
+   "as": 3
+  }
+ },
+ {
+  "id": "2026-11-28T15:20:56Z-cup460675_2_1_4_2-1",
+  "ts": "2026-11-28T15:20:56Z",
+  "type": "score",
+  "teams": [
+   "U. J. CLERMONTOISE 1",
+   "A.S. MONTFERRANDAISE 4"
+  ],
+  "cat": "u13-d3",
+  "phase": 2,
+  "poule": "1",
+  "match": {
+   "home": "U. J. CLERMONTOISE 1",
+   "away": "A.S. MONTFERRANDAISE 4",
+   "hs": 3,
+   "as": 6
+  }
+ },
+ {
+  "id": "2026-11-28T15:20:56Z-cup460677_2_3_4_2-2",
+  "ts": "2026-11-28T15:20:56Z",
+  "type": "score",
+  "teams": [
+   "A.S. MONTFERRANDAISE 1",
+   "FOOTBALL CLUB GERZAT 2"
+  ],
+  "cat": "u13-d5",
+  "phase": 2,
+  "poule": "3",
+  "match": {
+   "home": "A.S. MONTFERRANDAISE 1",
+   "away": "FOOTBALL CLUB GERZAT 2",
+   "hs": 8,
+   "as": 1
+  }
+ },
+ {
   "id": "2026-11-28T15:04:21Z-cup460829_2_1_4_4-0",
   "ts": "2026-11-28T15:04:21Z",
   "type": "score",
@@ -5105,56 +5159,5 @@
   "phase": 2,
   "poule": "2",
   "text": "Plateau modifié : 2026-11-28 à 14:00"
- },
- {
-  "id": "2026-11-04T14:07:56Z-cup460675_2_3_1-0",
-  "ts": "2026-11-04T14:07:56Z",
-  "type": "report",
-  "teams": [
-   "C.S. DE VOLVIC 3",
-   "CLERMONT FOOT 63 4",
-   "F.C. AUBIEROIS 1",
-   "F.C. BLANZAT 1",
-   "FOOTBALL CLUB PUY DE MUR 1",
-   "U.S. MARINGUOISE 1"
-  ],
-  "cat": "u13-d3",
-  "phase": 2,
-  "poule": "3",
-  "text": "Plateau modifié : 2026-11-07 à 10:00"
- },
- {
-  "id": "2026-11-04T07:16:38Z-cup460674_2_2_1-0",
-  "ts": "2026-11-04T07:16:38Z",
-  "type": "report",
-  "teams": [
-   "C.S. PONT DE DORE 1",
-   "GJ SCB FOOT 2",
-   "GROUPEMENT FORMATEUR LIMAGNE 1",
-   "S.A. THIERNOIS 2",
-   "U.S. COURPIEROISE 1",
-   "U.S. ISSOIRE A. DU MAS 2"
-  ],
-  "cat": "u13-d2",
-  "phase": 2,
-  "poule": "2",
-  "text": "Plateau modifié : 2026-11-07 à 10:30"
- },
- {
-  "id": "2026-11-04T07:16:38Z-cup460677_2_6_1-1",
-  "ts": "2026-11-04T07:16:38Z",
-  "type": "report",
-  "teams": [
-   "A.S. JOB 1",
-   "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
-   "DUROLLE FOOT 1",
-   "E.S. ST GERMINOISE 1",
-   "GROUPEMENT DE L'AUZON 3",
-   "S.A. THIERNOIS 4"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "6",
-  "text": "Plateau modifié : 2026-11-07 à 10:30"
  }
 ]
