@@ -752,8 +752,31 @@ def load_raw(sid: str) -> dict | None:
 
 
 def save_raw(rec: dict) -> None:
+    """Écriture atomique : un fichier à moitié écrit (coupure, arrêt) ne remplace jamais le bon."""
     RAW.mkdir(parents=True, exist_ok=True)
-    (RAW / f"{rec['id']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    p = RAW / f"{rec['id']}.json"
+    tmp = RAW / f"{rec['id']}.json.tmp"
+    tmp.write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    tmp.replace(p)
+
+
+def quarantine_corrupt_raw() -> None:
+    """Au lancement : les fichiers de données vides ou illisibles sont mis de côté (data/raw_corrompus/)
+    pour être relus, au lieu d'arrêter toute la synchronisation."""
+    if not RAW.exists():
+        return
+    bad = []
+    for p in RAW.glob("*.json"):
+        try:
+            json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            bad.append(p)
+    if bad:
+        dest = RAW.parent / "raw_corrompus"
+        dest.mkdir(parents=True, exist_ok=True)
+        for p in bad:
+            p.replace(dest / p.name)
+        print(f"  ! {len(bad)} fichier(s) de données illisible(s) mis de côté dans data/raw_corrompus/ (ils seront relus)", file=sys.stderr)
 
 
 def merge(old: dict | None, new: dict, ts: str) -> tuple[dict, list[dict]]:
@@ -2617,6 +2640,7 @@ def main() -> None:
     pr = sub.add_parser("probe"); pr.add_argument("--cp-no", type=int, required=True); pr.set_defaults(fn=cmd_probe)
     rc = sub.add_parser("recon-cup"); rc.add_argument("--cp-no", default="459205"); rc.set_defaults(fn=cmd_recon_cup)
     args = ap.parse_args()
+    quarantine_corrupt_raw()
     global PHASE1_ONCE
     PHASE1_ONCE = bool(getattr(args, "epreuve_phase1", False))
     if args.cmd in ("sync", "add", "discover", "glyphs"):
