@@ -456,3 +456,6 @@ dialog[open] { animation: rise .22s ease-out; }
 .stamp.upe2 { color: var(--k-upe2); }
 .stamp.upe3 { color: var(--k-upe3); }
 .stamp.upg1 { color: var(--k-upg1); }
+
+/* les trophées et les textes longs prennent toute la largeur de la grille des stats (sinon ils se rangent à droite) */
+.sh-stats > .trophy-lines, .sh-stats > .why, .sh-stats > .spark, .sh-stats > .kv { grid-column: 1 / -1; }

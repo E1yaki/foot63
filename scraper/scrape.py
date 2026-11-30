@@ -184,6 +184,19 @@ def run_browser_worker() -> None:
                     p.wait_for_timeout(req["settle_ms"])  # laisse le JavaScript de la page finir d'écrire le DOM
                 send({"ok": True, "content": p.content()})
 
+            elif cmd == "json_in_page":
+                # on ouvre d'abord la page du site (cookies de session), puis on demande l'API depuis cette page
+                p = page()
+                if req.get("warm") and state.get("warm_url") != req["warm"]:
+                    p.goto(req["warm"], wait_until="load", timeout=45000)
+                    p.wait_for_timeout(1500)
+                    state["warm_url"] = req["warm"]
+                res = p.evaluate("""async (u) => { const r = await fetch(u, {headers: {'Accept': 'application/json'}}); return {status: r.status, text: await r.text()}; }""", req["url"])
+                if res["status"] != 200:
+                    send({"ok": False, "error": f"HTTP {res['status']} (dans la page du site)"})
+                    continue
+                send({"ok": True, "content": res["text"]})
+
             elif cmd == "bytes":
                 resp = ctx().request.get(req["url"], timeout=25000, headers={"Referer": CONFIG["base_url"]})
                 if not resp.ok:
@@ -340,6 +353,10 @@ class Fetcher:
         seen.clear()
         seen.update(resp["seen"])
         return resp["found"]
+
+    def json_in_page(self, url: str, warm: str) -> dict:
+        """JSON d'un appel fait depuis une page du site ouverte dans Chromium (contourne le blocage des appels hors page)."""
+        return json.loads(self._rpc(cmd="json_in_page", url=url, warm=warm)["content"])
 
     def bytes(self, url: str) -> bytes:
         if self.mode != "browser":
@@ -1955,6 +1972,7 @@ EPREUVES_BASE = "https://epreuves.fff.fr/api/fal/cdg/21"
 EPREUVES_UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
                "Chrome/124.0 Safari/537.36")
 _EPREUVE_BROWSER = None   # navigateur de secours, créé à la première défaillance
+EPREUVE_ID = 9634
 import atexit
 atexit.register(lambda: _EPREUVE_BROWSER and _EPREUVE_BROWSER.close())
 
@@ -1974,7 +1992,7 @@ def epreuves_get(session: requests.Session, url: str) -> dict:
         if _EPREUVE_BROWSER is None:
             _EPREUVE_BROWSER = Fetcher("browser")
         try:
-            return json.loads(_EPREUVE_BROWSER.bytes(url).decode("utf-8"))
+            return _EPREUVE_BROWSER.json_in_page(url, warm=f"https://epreuves.fff.fr/animation-loisir/cdg/21/club/10554/epreuve/{EPREUVE_ID}")
         except Exception as e:
             raise RuntimeError(f"{direct_err} / navigateur : {str(e)[:100]}")
 
@@ -2629,6 +2647,19 @@ def cmd_recon(args) -> None:
     ], "summary")
 
 
+def cmd_recon_epreuve(args) -> None:
+    """Capture du réseau sur le site des épreuves (U10-U11). Tu fais les manipulations à la main ; le fichier
+    scraper/recon/recon_epreuve.txt liste toutes les requêtes (adresse, statut, réponse) à me transmettre."""
+    url = f"https://epreuves.fff.fr/animation-loisir/cdg/21/club/{args.club}/epreuve/{args.epreuve}"
+    _recon_session(url, [
+        "Attends l'affichage de la page des plateaux (dates et lieux).",
+        "Change de mois (flèche précédent / suivant) une fois, puis reviens au mois de départ.",
+        "Clique sur « Voir le détail » d'un plateau (une journée passée) : attends l'affichage des équipes.",
+        "Dans ce plateau, clique sur l'onglet « Matchs » et attends l'affichage des résultats.",
+        "Clique sur une autre équipe (menu équipe 2, 3…) puis sur un autre plateau.",
+    ], "recon_epreuve")
+
+
 def cmd_recon_cup(args) -> None:
     url = f"{CONFIG.get('competitions_url', 'https://foot63.fff.fr/competitions')}?id={args.cp_no}"
     _recon_session(url, [
@@ -2654,6 +2685,7 @@ def main() -> None:
     r = sub.add_parser("recon"); r.add_argument("--fal-id", default="9638"); r.set_defaults(fn=cmd_recon)
     sub.choices["sync"].add_argument("--epreuve-phase1", action="store_true", help="relire la phase 1 U10-U11 (une fois, pour reconstruire)")
     pr = sub.add_parser("probe"); pr.add_argument("--cp-no", type=int, required=True); pr.set_defaults(fn=cmd_probe)
+    rep_ = sub.add_parser("recon-epreuve"); rep_.add_argument("--club", default="10554"); rep_.add_argument("--epreuve", default="9634"); rep_.set_defaults(fn=cmd_recon_epreuve)
     rc = sub.add_parser("recon-cup"); rc.add_argument("--cp-no", default="459205"); rc.set_defaults(fn=cmd_recon_cup)
     args = ap.parse_args()
     quarantine_corrupt_raw()

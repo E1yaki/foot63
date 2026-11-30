@@ -195,7 +195,7 @@
     "prefix": "foot63"
   },
   "fetch_mode": "browser",
-  "browser_headless": true,
+  "browser_headless": false,
   "bootstrap_club": {
     "clNo": 10554,
     "clCod": 525985,

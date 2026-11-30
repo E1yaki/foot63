@@ -1380,7 +1380,7 @@
       if (e.state && e.state.modal && !$('#' + e.state.modal).open) { history.back(); return; }
       ['sheet', 'search'].forEach(id => {
         const dlg = $('#' + id);
-        if (dlg.open && !(e.state && e.state.modal === id)) { modalNav = true; dlg.close(); modalNav = false; }
+        if (dlg.open && !(e.state && e.state.modal === id)) dlg.close();
       });
     });
     // Naviguer ailleurs (ex. « Voir la poule ») ferme aussi les fenêtres ouvertes, sans passer par l'historique.
@@ -1416,7 +1416,7 @@
   }
 
   async function init() {
-    console.info('[Foot animation 63] version app 2026-10-26');
+    console.info('[Foot animation 63] version app 2026-10-27');
     applyTheme();
     $('#theme-btn').addEventListener('click', toggleTheme);
     prepare(await loadData());
