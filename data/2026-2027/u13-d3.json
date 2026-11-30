@@ -233,15 +233,51 @@
        "last_change": "2026-11-28T14:46:02Z"
       },
       {
-       "id": "cup460675_2_1_5",
-       "start": "2026-12-05T13:30",
-       "lieu": "STADE CAMILLE LECLANCHÉ N°2, TERRAIN ANNEXE FOOT / RUGBY 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+       "id": "cup460675_2_1_5_2",
+       "start": "2026-12-05T10:00",
+       "lieu": "COMPLEXE SPORTIF GRAVANCHES N°6, RUE DU PRECOMTAL, CLERMONT FERRAND",
        "organisateur": "",
        "equipes": [
         "A.S. MONTFERRANDAISE 4",
-        "CLERMONT FOOT 63 5",
+        "CLERMONT FOOT 63 5"
+       ],
+       "matchs": [
+        {
+         "home": "A.S. MONTFERRANDAISE 4",
+         "away": "CLERMONT FOOT 63 5",
+         "hs": null,
+         "as": null
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-11-30T15:16:30Z"
+      },
+      {
+       "id": "cup460675_2_1_5_1",
+       "start": "2026-12-05T13:30",
+       "lieu": "",
+       "organisateur": "",
+       "equipes": [
         "F. C. CLERMONT METROPOLE 3",
-        "SANCY CHAVANON FOOT 1",
+        "SANCY CHAVANON FOOT 1"
+       ],
+       "matchs": [
+        {
+         "home": "SANCY CHAVANON FOOT 1",
+         "away": "F. C. CLERMONT METROPOLE 3",
+         "hs": null,
+         "as": null
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-11-30T15:16:30Z"
+      },
+      {
+       "id": "cup460675_2_1_5_3",
+       "start": "2026-12-05T14:00",
+       "lieu": "STADE CAMILLE LECLANCHÉ N°2, TERRAIN ANNEXE FOOT / RUGBY 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+       "organisateur": "",
+       "equipes": [
         "U. J. CLERMONTOISE 1",
         "U.S. LES MARTRES DE VEYRE 1"
        ],
@@ -251,22 +287,10 @@
          "away": "U.S. LES MARTRES DE VEYRE 1",
          "hs": null,
          "as": null
-        },
-        {
-         "home": "SANCY CHAVANON FOOT 1",
-         "away": "F. C. CLERMONT METROPOLE 3",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "A.S. MONTFERRANDAISE 4",
-         "away": "CLERMONT FOOT 63 5",
-         "hs": null,
-         "as": null
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T11:31:45Z"
+       "last_change": "2026-11-30T15:16:30Z"
       },
       {
        "id": "cup460675_2_1_3_2",
@@ -1115,5 +1139,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-30T11:31:45Z"
+ "updated_at": "2026-11-30T15:16:30Z"
 }

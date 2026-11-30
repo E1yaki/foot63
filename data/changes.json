@@ -1,5 +1,101 @@
 [
  {
+  "id": "2026-11-30T15:16:30Z-ep9634_46292_2_1-0",
+  "ts": "2026-11-30T15:16:30Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 2",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-11-30T15:16:30Z-cup460673_2_2_5_1-1",
+  "ts": "2026-11-30T15:16:30Z",
+  "type": "report",
+  "teams": [
+   "A.S. ROYAT A.C. 1",
+   "F. C. CLERMONT METROPOLE 1"
+  ],
+  "cat": "u13-d1",
+  "phase": 2,
+  "poule": "2",
+  "text": "Plateau modifié : 2026-12-05 à 13:00"
+ },
+ {
+  "id": "2026-11-30T15:16:30Z-cup460673_2_2_5_2-2",
+  "ts": "2026-11-30T15:16:30Z",
+  "type": "report",
+  "teams": [
+   "F.C. RIOMOIS 2",
+   "GROUPEMENT DE L'AUZON 1"
+  ],
+  "cat": "u13-d1",
+  "phase": 2,
+  "poule": "2",
+  "text": "Plateau modifié : 2026-12-05 à 14:00"
+ },
+ {
+  "id": "2026-11-30T15:16:30Z-cup460673_2_2_5_3-3",
+  "ts": "2026-11-30T15:16:30Z",
+  "type": "report",
+  "teams": [
+   "A.S. MONTFERRANDAISE 2",
+   "ESP. CEYRATOISE 1"
+  ],
+  "cat": "u13-d1",
+  "phase": 2,
+  "poule": "2",
+  "text": "Plateau modifié : 2026-12-05 à 14:00"
+ },
+ {
+  "id": "2026-11-30T15:16:30Z-cup460675_2_1_5_1-4",
+  "ts": "2026-11-30T15:16:30Z",
+  "type": "nouveau",
+  "teams": [
+   "F. C. CLERMONT METROPOLE 3",
+   "SANCY CHAVANON FOOT 1"
+  ],
+  "cat": "u13-d3",
+  "phase": 2,
+  "poule": "1",
+  "text": "Nouveau plateau le 2026-12-05 à 13:30"
+ },
+ {
+  "id": "2026-11-30T15:16:30Z-cup460675_2_1_5_2-5",
+  "ts": "2026-11-30T15:16:30Z",
+  "type": "nouveau",
+  "teams": [
+   "A.S. MONTFERRANDAISE 4",
+   "CLERMONT FOOT 63 5"
+  ],
+  "cat": "u13-d3",
+  "phase": 2,
+  "poule": "1",
+  "text": "Nouveau plateau le 2026-12-05 à 10:00"
+ },
+ {
+  "id": "2026-11-30T15:16:30Z-cup460675_2_1_5_3-6",
+  "ts": "2026-11-30T15:16:30Z",
+  "type": "nouveau",
+  "teams": [
+   "U. J. CLERMONTOISE 1",
+   "U.S. LES MARTRES DE VEYRE 1"
+  ],
+  "cat": "u13-d3",
+  "phase": 2,
+  "poule": "1",
+  "text": "Nouveau plateau le 2026-12-05 à 14:00"
+ },
+ {
   "id": "2026-11-30T11:31:45Z-ep9634_46292_2_1-0",
   "ts": "2026-11-30T11:31:45Z",
   "type": "score",
@@ -5021,132 +5117,6 @@
    "away": "U.S. VIC LE COMTE 2",
    "hs": 2,
    "as": 6
-  }
- },
- {
-  "id": "2026-11-07T15:58:22Z-cup460677_2_4_1-3",
-  "ts": "2026-11-07T15:58:22Z",
-  "type": "score",
-  "teams": [
-   "GROUPEMENT FORMATEUR LIMAGNE 2",
-   "ENTENTE CHARBLOT 1"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "4",
-  "match": {
-   "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
-   "away": "ENTENTE CHARBLOT 1",
-   "hs": 3,
-   "as": 7
-  }
- },
- {
-  "id": "2026-11-07T14:04:20Z-cup460673_2_3_1-0",
-  "ts": "2026-11-07T14:04:20Z",
-  "type": "score",
-  "teams": [
-   "ECUREUILS FRANC ROSIER 1",
-   "C.S. PONT DU CHATEAU 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "ECUREUILS FRANC ROSIER 1",
-   "away": "C.S. PONT DU CHATEAU 1",
-   "hs": 2,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-07T14:04:20Z-cup460673_2_3_1-1",
-  "ts": "2026-11-07T14:04:20Z",
-  "type": "score",
-  "teams": [
-   "F.C. RIOMOIS 1",
-   "AULNAT SP. 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "F.C. RIOMOIS 1",
-   "away": "AULNAT SP. 1",
-   "hs": 6,
-   "as": 0
-  }
- },
- {
-  "id": "2026-11-07T14:04:20Z-cup460674_2_1_1-2",
-  "ts": "2026-11-07T14:04:20Z",
-  "type": "score",
-  "teams": [
-   "F.C. CHAMALIERES 3",
-   "ENT.F.C. ST AMANT ET TALLENDE 2"
-  ],
-  "cat": "u13-d2",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "F.C. CHAMALIERES 3",
-   "away": "ENT.F.C. ST AMANT ET TALLENDE 2",
-   "hs": 4,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-07T14:04:20Z-cup460676_2_2_1-3",
-  "ts": "2026-11-07T14:04:20Z",
-  "type": "score",
-  "teams": [
-   "F.C. CHAMALIERES 2",
-   "GROUPEMENT DE L'AUZON 2"
-  ],
-  "cat": "u13-d4",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "F.C. CHAMALIERES 2",
-   "away": "GROUPEMENT DE L'AUZON 2",
-   "hs": 4,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-07T13:56:19Z-cup460673_2_2_1-0",
-  "ts": "2026-11-07T13:56:19Z",
-  "type": "score",
-  "teams": [
-   "F.C. RIOMOIS 2",
-   "A.S. ROYAT A.C. 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "F.C. RIOMOIS 2",
-   "away": "A.S. ROYAT A.C. 1",
-   "hs": 7,
-   "as": 4
-  }
- },
- {
-  "id": "2026-11-07T13:43:36Z-cup460829_2_1_1-0",
-  "ts": "2026-11-07T13:43:36Z",
-  "type": "score",
-  "teams": [
-   "A.S. MONTFERRANDAISE 3",
-   "MOULINS YZEURE FOOT 03 AUVERGNE 1"
-  ],
-  "cat": "u13-criterium",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "A.S. MONTFERRANDAISE 3",
-   "away": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
-   "hs": 2,
-   "as": 7
   }
  }
 ]

@@ -1,0 +1,51 @@
+{
+ "id": "cup460675_2_1_5_2",
+ "cat": "u13-d3",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "Phase 2",
+ "poule": "1",
+ "poule_label": "POULE A",
+ "start": "2026-12-05T10:00",
+ "heure_connue": true,
+ "lieu": "COMPLEXE SPORTIF GRAVANCHES N°6, RUE DU PRECOMTAL, CLERMONT FERRAND",
+ "organisateur": "",
+ "equipes": [
+  "A.S. MONTFERRANDAISE 4",
+  "CLERMONT FOOT 63 5"
+ ],
+ "logos": {
+  "A.S. MONTFERRANDAISE 4": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg",
+  "CLERMONT FOOT 63 5": "https://cdn-transverse.azureedge.net/phlogos/BC535789.jpg"
+ },
+ "matchs": [
+  {
+   "home": "A.S. MONTFERRANDAISE 4",
+   "away": "CLERMONT FOOT 63 5",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-11-30T15:16:30Z",
+ "last_seen": "2026-11-30T15:16:30Z",
+ "last_change": "2026-11-30T15:16:30Z",
+ "history": [
+  {
+   "ts": "2026-11-30T15:16:30Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "COMPLEXE SPORTIF GRAVANCHES N°6, RUE DU PRECOMTAL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "A.S. MONTFERRANDAISE 4",
+     "away": "CLERMONT FOOT 63 5",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}
