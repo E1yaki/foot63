@@ -1,5 +1,239 @@
 [
  {
+  "id": "2026-11-30T16:44:05Z-ep9634_46280_3_1-0",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "U.S. ISSOIRE A. DU MAS 1",
+   "A. S. CLERMONT SAINT JACQUES FOOT 3"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "6",
+  "match": {
+   "home": "U.S. ISSOIRE A. DU MAS 1",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
+   "hs": 1,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-11-30T16:44:05Z-ep9634_46280_3_1-1",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "C.O. VEYRE MONTON 1",
+   "GROUPEMENT DE L'AUZON 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "6",
+  "match": {
+   "home": "C.O. VEYRE MONTON 1",
+   "away": "GROUPEMENT DE L'AUZON 1",
+   "hs": 0,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-11-30T16:44:05Z-ep9634_46280_3_1-2",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "CLERMONT FOOT 63 2",
+   "A.S. ORCINES 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "6",
+  "match": {
+   "home": "CLERMONT FOOT 63 2",
+   "away": "A.S. ORCINES 1",
+   "hs": 3,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-11-30T16:44:05Z-ep9634_46280_3_1-3",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "U.S. ISSOIRE A. DU MAS 1",
+   "C.O. VEYRE MONTON 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "6",
+  "match": {
+   "home": "U.S. ISSOIRE A. DU MAS 1",
+   "away": "C.O. VEYRE MONTON 1",
+   "hs": 4,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-11-30T16:44:05Z-ep9634_46280_3_1-4",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 1",
+   "CLERMONT FOOT 63 2"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "6",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 1",
+   "away": "CLERMONT FOOT 63 2",
+   "hs": 0,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-11-30T16:44:05Z-ep9634_46280_3_1-5",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "A.S. ORCINES 1",
+   "A. S. CLERMONT SAINT JACQUES FOOT 3"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "6",
+  "match": {
+   "home": "A.S. ORCINES 1",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
+   "hs": 1,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-11-30T16:44:05Z-ep9634_46284_3_1-6",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "DUROLLE FOOT 1",
+   "C.S. PONT DE DORE 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "10",
+  "match": {
+   "home": "DUROLLE FOOT 1",
+   "away": "C.S. PONT DE DORE 2",
+   "hs": 2,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-11-30T16:44:05Z-ep9634_46284_3_1-7",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "DUROLLE FOOT 2",
+   "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "10",
+  "match": {
+   "home": "DUROLLE FOOT 2",
+   "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+   "hs": 0,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-11-30T16:44:05Z-ep9634_46284_3_1-8",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "A.S. JOB 1",
+   "A.S. JOB 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "10",
+  "match": {
+   "home": "A.S. JOB 1",
+   "away": "A.S. JOB 2",
+   "hs": 3,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-11-30T16:44:05Z-ep9634_46284_3_1-9",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "DUROLLE FOOT 1",
+   "DUROLLE FOOT 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "10",
+  "match": {
+   "home": "DUROLLE FOOT 1",
+   "away": "DUROLLE FOOT 2",
+   "hs": 1,
+   "as": 4
+  }
+ },
+ {
+  "id": "2026-11-30T16:44:05Z-ep9634_46284_3_1-10",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+   "A.S. JOB 1"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "10",
+  "match": {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+   "away": "A.S. JOB 1",
+   "hs": 1,
+   "as": 2
+  }
+ },
+ {
+  "id": "2026-11-30T16:44:05Z-ep9634_46284_3_1-11",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "A.S. JOB 2",
+   "C.S. PONT DE DORE 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "10",
+  "match": {
+   "home": "A.S. JOB 2",
+   "away": "C.S. PONT DE DORE 2",
+   "hs": 0,
+   "as": 7
+  }
+ },
+ {
+  "id": "2026-11-30T16:44:05Z-ep9634_46292_2_1-12",
+  "ts": "2026-11-30T16:44:05Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 2",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
   "id": "2026-11-30T15:16:30Z-ep9634_46292_2_1-0",
   "ts": "2026-11-30T15:16:30Z",
   "type": "score",
@@ -4883,240 +5117,6 @@
    "away": "FOOTBALL CLUB GERZAT 2",
    "hs": 6,
    "as": 1
-  }
- },
- {
-  "id": "2026-11-09T12:42:55Z-cup460677_2_1_1-2",
-  "ts": "2026-11-09T12:42:55Z",
-  "type": "score",
-  "teams": [
-   "U.S. ENNEZAT 2",
-   "REV.AM.S. BEAUREGARD L'EVEQUE 1"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "U.S. ENNEZAT 2",
-   "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-   "hs": 10,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-09T12:42:55Z-cup460677_2_2_1-3",
-  "ts": "2026-11-09T12:42:55Z",
-  "type": "score",
-  "teams": [
-   "U.S. VIC LE COMTE 3",
-   "F.C. AYDAT 1"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "U.S. VIC LE COMTE 3",
-   "away": "F.C. AYDAT 1",
-   "hs": 7,
-   "as": 3
-  }
- },
- {
-  "id": "2026-11-08T19:54:57Z-cup460675_2_3_1-0",
-  "ts": "2026-11-08T19:54:57Z",
-  "type": "score",
-  "teams": [
-   "F.C. BLANZAT 1",
-   "CLERMONT FOOT 63 4"
-  ],
-  "cat": "u13-d3",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "F.C. BLANZAT 1",
-   "away": "CLERMONT FOOT 63 4",
-   "hs": 6,
-   "as": 0
-  }
- },
- {
-  "id": "2026-11-07T19:34:32Z-cup460676_2_4_1-0",
-  "ts": "2026-11-07T19:34:32Z",
-  "type": "score",
-  "teams": [
-   "LEMPDES SP. 2",
-   "GJ SCB FOOT 3"
-  ],
-  "cat": "u13-d4",
-  "phase": 2,
-  "poule": "4",
-  "match": {
-   "home": "LEMPDES SP. 2",
-   "away": "GJ SCB FOOT 3",
-   "hs": 5,
-   "as": 3
-  }
- },
- {
-  "id": "2026-11-07T17:57:06Z-cup460829_2_1_1-0",
-  "ts": "2026-11-07T17:57:06Z",
-  "type": "score",
-  "teams": [
-   "MONTLUCON FOOTBALL 1",
-   "CLERMONT FOOT 63 2"
-  ],
-  "cat": "u13-criterium",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "MONTLUCON FOOTBALL 1",
-   "away": "CLERMONT FOOT 63 2",
-   "hs": 3,
-   "as": 0
-  }
- },
- {
-  "id": "2026-11-07T17:57:06Z-cup460829_2_1_1-1",
-  "ts": "2026-11-07T17:57:06Z",
-  "type": "score",
-  "teams": [
-   "S.A. THIERNOIS 1",
-   "AC. S.  MOULINS FOOTBALL 1"
-  ],
-  "cat": "u13-criterium",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "S.A. THIERNOIS 1",
-   "away": "AC. S.  MOULINS FOOTBALL 1",
-   "hs": 3,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-07T17:57:06Z-cup460829_2_1_1-2",
-  "ts": "2026-11-07T17:57:06Z",
-  "type": "score",
-  "teams": [
-   "CERC.S. ARPAJONNAIS 1",
-   "ENT. NORD LOZERE F. 1"
-  ],
-  "cat": "u13-criterium",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "CERC.S. ARPAJONNAIS 1",
-   "away": "ENT. NORD LOZERE F. 1",
-   "hs": 5,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-07T17:57:06Z-cup460674_2_2_1-3",
-  "ts": "2026-11-07T17:57:06Z",
-  "type": "score",
-  "teams": [
-   "GROUPEMENT FORMATEUR LIMAGNE 1",
-   "C.S. PONT DE DORE 1"
-  ],
-  "cat": "u13-d2",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "GROUPEMENT FORMATEUR LIMAGNE 1",
-   "away": "C.S. PONT DE DORE 1",
-   "hs": 1,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-07T17:57:06Z-cup460676_2_3_1-4",
-  "ts": "2026-11-07T17:57:06Z",
-  "type": "score",
-  "teams": [
-   "U.S. MOZAC 1",
-   "AULNAT SP. 2"
-  ],
-  "cat": "u13-d4",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "U.S. MOZAC 1",
-   "away": "AULNAT SP. 2",
-   "hs": 5,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-07T17:57:06Z-cup460677_2_6_1-5",
-  "ts": "2026-11-07T17:57:06Z",
-  "type": "score",
-  "teams": [
-   "S.A. THIERNOIS 4",
-   "A.S. JOB 1"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "6",
-  "match": {
-   "home": "S.A. THIERNOIS 4",
-   "away": "A.S. JOB 1",
-   "hs": 2,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-07T15:58:22Z-cup460673_2_2_1-0",
-  "ts": "2026-11-07T15:58:22Z",
-  "type": "score",
-  "teams": [
-   "ESP. CEYRATOISE 1",
-   "GROUPEMENT DE L'AUZON 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "ESP. CEYRATOISE 1",
-   "away": "GROUPEMENT DE L'AUZON 1",
-   "hs": 4,
-   "as": 0
-  }
- },
- {
-  "id": "2026-11-07T15:58:22Z-cup460673_2_2_1-1",
-  "ts": "2026-11-07T15:58:22Z",
-  "type": "score",
-  "teams": [
-   "F. C. CLERMONT METROPOLE 1",
-   "A.S. MONTFERRANDAISE 2"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "F. C. CLERMONT METROPOLE 1",
-   "away": "A.S. MONTFERRANDAISE 2",
-   "hs": 2,
-   "as": 3
-  }
- },
- {
-  "id": "2026-11-07T15:58:22Z-cup460675_2_2_1-2",
-  "ts": "2026-11-07T15:58:22Z",
-  "type": "score",
-  "teams": [
-   "ESP. CEYRATOISE 2",
-   "U.S. VIC LE COMTE 2"
-  ],
-  "cat": "u13-d3",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "ESP. CEYRATOISE 2",
-   "away": "U.S. VIC LE COMTE 2",
-   "hs": 2,
-   "as": 6
   }
  }
 ]

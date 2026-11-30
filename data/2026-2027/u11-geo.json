@@ -462,42 +462,42 @@
         {
          "home": "DUROLLE FOOT 1",
          "away": "C.S. PONT DE DORE 2",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 0
         },
         {
          "home": "DUROLLE FOOT 2",
          "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 0
         },
         {
          "home": "A.S. JOB 1",
          "away": "A.S. JOB 2",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 0
         },
         {
          "home": "DUROLLE FOOT 1",
          "away": "DUROLLE FOOT 2",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 4
         },
         {
          "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
          "away": "A.S. JOB 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         },
         {
          "home": "A.S. JOB 2",
          "away": "C.S. PONT DE DORE 2",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 7
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-20T08:51:29Z"
+       "last_change": "2026-11-30T16:44:05Z"
       },
       {
        "id": "ep9634_46284_4_1",
@@ -2268,7 +2268,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T15:16:30Z"
+       "last_change": "2026-11-30T16:44:05Z"
       },
       {
        "id": "ep9634_46292_3_1",
@@ -3301,5 +3301,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-30T15:16:30Z"
+ "updated_at": "2026-11-30T16:44:05Z"
 }
