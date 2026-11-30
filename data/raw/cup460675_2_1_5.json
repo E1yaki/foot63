@@ -6,7 +6,7 @@
  "phase_label": "Phase 2",
  "poule": "1",
  "poule_label": "POULE A",
- "start": "2026-12-05T14:00",
+ "start": "2026-12-05T13:30",
  "heure_connue": true,
  "lieu": "STADE CAMILLE LECLANCHÉ N°2, TERRAIN ANNEXE FOOT / RUGBY 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
  "organisateur": "",
@@ -51,8 +51,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-02T22:49:10Z",
- "last_seen": "2026-11-30T11:14:51Z",
- "last_change": "2026-11-09T16:28:42Z",
+ "last_seen": "2026-11-30T11:31:45Z",
+ "last_change": "2026-11-30T11:31:45Z",
  "history": [
   {
    "ts": "2026-11-02T22:49:10Z",
@@ -99,6 +99,31 @@
     {
      "home": "U. J. CLERMONTOISE 1",
      "away": "U.S. LES MARTRES DE VEYRE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-30T11:31:45Z",
+   "start": "2026-12-05T13:30",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°2, TERRAIN ANNEXE FOOT / RUGBY 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "U. J. CLERMONTOISE 1",
+     "away": "U.S. LES MARTRES DE VEYRE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "SANCY CHAVANON FOOT 1",
+     "away": "F. C. CLERMONT METROPOLE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A.S. MONTFERRANDAISE 4",
+     "away": "CLERMONT FOOT 63 5",
      "hs": null,
      "as": null
     }

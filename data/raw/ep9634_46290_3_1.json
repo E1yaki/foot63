@@ -1,6 +1,6 @@
 {
  "id": "ep9634_46290_3_1",
- "cat": "u10-u11",
+ "cat": "u11-geo",
  "cat_label": null,
  "phase": 2,
  "phase_label": "Phase 2",
@@ -30,38 +30,38 @@
   {
    "home": "S.A. THIERNOIS 2",
    "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
-   "hs": null,
-   "as": null
+   "hs": 5,
+   "as": 1
   },
   {
    "home": "F.C. LEZOUX 2",
    "away": "U.S. MARINGUOISE 2",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 3
   },
   {
    "home": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
    "away": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
-   "hs": null,
-   "as": null
+   "hs": 5,
+   "as": 0
   },
   {
    "home": "S.A. THIERNOIS 2",
    "away": "F.C. LEZOUX 2",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 1
   },
   {
    "home": "U.S. MARINGUOISE 2",
    "away": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 0
   },
   {
    "home": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
    "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 2
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-11-23T18:01:21Z",
- "last_change": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-30T11:31:45Z",
+ "last_change": "2026-11-30T11:18:01Z",
  "history": [
   {
    "ts": "2026-11-20T08:51:29Z",
@@ -113,6 +113,49 @@
      "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-30T11:18:01Z",
+   "start": "2026-11-28T10:00",
+   "lieu": "STADE DE LA POIVRIÈRE, ROUTE DE ST YORRE, 63310 ST SYLVESTRE PRAGOULIN",
+   "matchs": [
+    {
+     "home": "S.A. THIERNOIS 2",
+     "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
+     "hs": 5,
+     "as": 1
+    },
+    {
+     "home": "F.C. LEZOUX 2",
+     "away": "U.S. MARINGUOISE 2",
+     "hs": 1,
+     "as": 3
+    },
+    {
+     "home": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
+     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
+     "hs": 5,
+     "as": 0
+    },
+    {
+     "home": "S.A. THIERNOIS 2",
+     "away": "F.C. LEZOUX 2",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "U.S. MARINGUOISE 2",
+     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "home": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
+     "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
+     "hs": 2,
+     "as": 2
     }
    ]
   }

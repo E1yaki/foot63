@@ -1,6 +1,6 @@
 {
  "id": "ep9634_46291_2_1",
- "cat": "u10-u11",
+ "cat": "u11-geo",
  "cat_label": null,
  "phase": 2,
  "phase_label": "Phase 2",
@@ -30,38 +30,26 @@
   {
    "home": "U.S. VIC LE COMTE 2",
    "away": "F.C. COURNON D AUVERGNE 3",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 0
   },
   {
    "home": "U.S. VIC LE COMTE 3",
    "away": "F. C. CLERMONT METROPOLE 3",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "F.C. COURNON D AUVERGNE 2",
-   "away": "U.S. VAL DE COUZE CHAMBON 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 11
   },
   {
    "home": "U.S. VIC LE COMTE 3",
    "away": "F.C. COURNON D AUVERGNE 3",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "U.S. VIC LE COMTE 2",
-   "away": "U.S. VAL DE COUZE CHAMBON 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 6
   },
   {
    "home": "F.C. COURNON D AUVERGNE 2",
    "away": "F. C. CLERMONT METROPOLE 3",
-   "hs": null,
-   "as": null
+   "hs": 5,
+   "as": 0
   }
  ],
  "score_illisible": false,
@@ -70,8 +58,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-11-23T18:01:21Z",
- "last_change": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-30T11:31:45Z",
+ "last_change": "2026-11-30T11:18:01Z",
  "history": [
   {
    "ts": "2026-11-20T08:51:29Z",
@@ -113,6 +101,37 @@
      "away": "F. C. CLERMONT METROPOLE 3",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-30T11:18:01Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "PLAINE DE JEUX 1, ALLEE PIERRE DE COUBERTIN, 63800 COURNON D AUVERGNE",
+   "matchs": [
+    {
+     "home": "U.S. VIC LE COMTE 2",
+     "away": "F.C. COURNON D AUVERGNE 3",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "U.S. VIC LE COMTE 3",
+     "away": "F. C. CLERMONT METROPOLE 3",
+     "hs": 0,
+     "as": 11
+    },
+    {
+     "home": "U.S. VIC LE COMTE 3",
+     "away": "F.C. COURNON D AUVERGNE 3",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "home": "F.C. COURNON D AUVERGNE 2",
+     "away": "F. C. CLERMONT METROPOLE 3",
+     "hs": 5,
+     "as": 0
     }
    ]
   }

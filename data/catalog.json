@@ -1,17 +1,23 @@
 {
  "season": "2026-2027",
- "checked_at": "2026-11-30T11:15:08Z",
- "updated_at": "2026-11-30T10:28:05Z",
+ "checked_at": "2026-11-30T11:36:25Z",
+ "updated_at": "2026-11-30T11:36:25Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "foot63"
  },
  "categories": [
   {
-   "id": "u10-u11",
-   "label": "U10-U11",
-   "group": "u10-u11",
-   "file": "2026-2027/u10-u11.json"
+   "id": "u11-elite",
+   "label": "U11 Élite",
+   "group": "u11",
+   "file": "2026-2027/u11-elite.json"
+  },
+  {
+   "id": "u11-geo",
+   "label": "U11 Géographique",
+   "group": "u11",
+   "file": "2026-2027/u11-geo.json"
   },
   {
    "id": "u13-brassage",

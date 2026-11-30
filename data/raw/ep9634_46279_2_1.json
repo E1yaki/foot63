@@ -1,6 +1,6 @@
 {
  "id": "ep9634_46279_2_1",
- "cat": "u10-u11",
+ "cat": "u11-elite",
  "cat_label": null,
  "phase": 2,
  "phase_label": "Phase 2",
@@ -30,26 +30,38 @@
   {
    "home": "ESP. CEYRATOISE 1",
    "away": "U.S. LES MARTRES DE VEYRE 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 3
   },
   {
    "home": "F.C. CHAMALIERES 1",
    "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 2
   },
   {
    "home": "ESP. CEYRATOISE 1",
    "away": "F.C. AUBIEROIS 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 3
   },
   {
    "home": "F.C. CHAMALIERES 1",
    "away": "U.S. LES MARTRES DE VEYRE 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 1
+  },
+  {
+   "home": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+   "away": "DOMES SANCY FOOT 2",
+   "hs": 3,
+   "as": 0
+  },
+  {
+   "home": "F.C. AUBIEROIS 1",
+   "away": "DOMES SANCY FOOT 2",
+   "hs": 3,
+   "as": 0
   }
  ],
  "score_illisible": false,
@@ -58,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-11-23T18:01:21Z",
- "last_change": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-30T11:31:45Z",
+ "last_change": "2026-11-30T11:18:01Z",
  "history": [
   {
    "ts": "2026-11-20T08:51:29Z",
@@ -101,6 +113,49 @@
      "away": "U.S. LES MARTRES DE VEYRE 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-30T11:18:01Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "STADE ÉMILE RIVE 2, RUE DE L'INDUSTRIE, 63730 LES MARTRES DE VEYRE",
+   "matchs": [
+    {
+     "home": "ESP. CEYRATOISE 1",
+     "away": "U.S. LES MARTRES DE VEYRE 1",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "home": "F.C. CHAMALIERES 1",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "home": "ESP. CEYRATOISE 1",
+     "away": "F.C. AUBIEROIS 1",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "home": "F.C. CHAMALIERES 1",
+     "away": "U.S. LES MARTRES DE VEYRE 1",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "away": "DOMES SANCY FOOT 2",
+     "hs": 3,
+     "as": 0
+    },
+    {
+     "home": "F.C. AUBIEROIS 1",
+     "away": "DOMES SANCY FOOT 2",
+     "hs": 3,
+     "as": 0
     }
    ]
   }

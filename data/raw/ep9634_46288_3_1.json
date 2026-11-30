@@ -1,6 +1,6 @@
 {
  "id": "ep9634_46288_3_1",
- "cat": "u10-u11",
+ "cat": "u11-geo",
  "cat_label": null,
  "phase": 2,
  "phase_label": "Phase 2",
@@ -30,38 +30,38 @@
   {
    "home": "F.C. PLAUZAT-CHAMPEIX 2",
    "away": "C.O. VEYRE MONTON 2",
-   "hs": null,
-   "as": null
+   "hs": 3,
+   "as": 1
   },
   {
    "home": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
    "away": "SANCY CHAVANON FOOT 1",
-   "hs": null,
-   "as": null
+   "hs": 3,
+   "as": 0
   },
   {
    "home": "U.S. LES MARTRES DE VEYRE 3",
    "away": "U.S. ISSOIRE A. DU MAS 2",
-   "hs": null,
-   "as": null
+   "hs": 3,
+   "as": 1
   },
   {
    "home": "F.C. PLAUZAT-CHAMPEIX 2",
    "away": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 0
   },
   {
    "home": "SANCY CHAVANON FOOT 1",
    "away": "U.S. LES MARTRES DE VEYRE 3",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 5
   },
   {
    "home": "U.S. ISSOIRE A. DU MAS 2",
    "away": "C.O. VEYRE MONTON 2",
-   "hs": null,
-   "as": null
+   "hs": 3,
+   "as": 2
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-11-23T18:01:21Z",
- "last_change": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-11-30T11:31:45Z",
+ "last_change": "2026-11-30T11:18:01Z",
  "history": [
   {
    "ts": "2026-11-20T08:51:29Z",
@@ -113,6 +113,49 @@
      "away": "C.O. VEYRE MONTON 2",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-30T11:18:01Z",
+   "start": "2026-11-28T10:00",
+   "lieu": "STADE MUNICIPAL 1, 43 AVENUE DE LA MONNE, 63960 VEYRE MONTON",
+   "matchs": [
+    {
+     "home": "F.C. PLAUZAT-CHAMPEIX 2",
+     "away": "C.O. VEYRE MONTON 2",
+     "hs": 3,
+     "as": 1
+    },
+    {
+     "home": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
+     "away": "SANCY CHAVANON FOOT 1",
+     "hs": 3,
+     "as": 0
+    },
+    {
+     "home": "U.S. LES MARTRES DE VEYRE 3",
+     "away": "U.S. ISSOIRE A. DU MAS 2",
+     "hs": 3,
+     "as": 1
+    },
+    {
+     "home": "F.C. PLAUZAT-CHAMPEIX 2",
+     "away": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
+     "hs": 0,
+     "as": 0
+    },
+    {
+     "home": "SANCY CHAVANON FOOT 1",
+     "away": "U.S. LES MARTRES DE VEYRE 3",
+     "hs": 2,
+     "as": 5
+    },
+    {
+     "home": "U.S. ISSOIRE A. DU MAS 2",
+     "away": "C.O. VEYRE MONTON 2",
+     "hs": 3,
+     "as": 2
     }
    ]
   }

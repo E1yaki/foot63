@@ -8,7 +8,7 @@
  "poule_label": "POULE C",
  "start": "2026-12-05T14:00",
  "heure_connue": true,
- "lieu": "STADE CAMILLE LECLANCHÉ N°1, 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+ "lieu": "STADE CAMILLE LECLANCHÉ N°2, TERRAIN ANNEXE FOOT / RUGBY 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
  "organisateur": "",
  "equipes": [
   "C.S. DE VOLVIC 3",
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-11-30T11:14:51Z",
- "last_change": "2026-11-25T11:15:00Z",
+ "last_seen": "2026-11-30T11:31:45Z",
+ "last_change": "2026-11-30T11:31:45Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -51,6 +51,19 @@
    "ts": "2026-11-25T11:15:00Z",
    "start": "2026-12-05T14:00",
    "lieu": "STADE CAMILLE LECLANCHÉ N°1, 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "CLERMONT FOOT 63 4",
+     "away": "C.S. DE VOLVIC 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-11-30T11:31:45Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°2, TERRAIN ANNEXE FOOT / RUGBY 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
    "matchs": [
     {
      "home": "CLERMONT FOOT 63 4",

@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-11-30T11:31:45Z-ep9634_46292_2_1-0",
+  "ts": "2026-11-30T11:31:45Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 2",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-11-30T11:31:45Z-cup460829_2_1_5_2-1",
+  "ts": "2026-11-30T11:31:45Z",
+  "type": "report",
+  "teams": [
+   "CLERMONT FOOT 63 2",
+   "ENT. NORD LOZERE F. 1"
+  ],
+  "cat": "u13-criterium",
+  "phase": 2,
+  "poule": "1",
+  "text": "Plateau modifié : 2026-12-05 à 14:00"
+ },
+ {
+  "id": "2026-11-30T11:31:45Z-cup460673_2_2_5_2-2",
+  "ts": "2026-11-30T11:31:45Z",
+  "type": "report",
+  "teams": [
+   "A.S. ROYAT A.C. 1",
+   "F. C. CLERMONT METROPOLE 1"
+  ],
+  "cat": "u13-d1",
+  "phase": 2,
+  "poule": "2",
+  "text": "Plateau modifié : 2026-12-05 à 13:00"
+ },
+ {
+  "id": "2026-11-30T11:31:45Z-cup460675_2_3_5_1-3",
+  "ts": "2026-11-30T11:31:45Z",
+  "type": "report",
+  "teams": [
+   "C.S. DE VOLVIC 3",
+   "CLERMONT FOOT 63 4"
+  ],
+  "cat": "u13-d3",
+  "phase": 2,
+  "poule": "3",
+  "text": "Plateau modifié : 2026-12-05 à 14:00"
+ },
+ {
+  "id": "2026-11-30T11:31:45Z-cup460675_2_1_5-4",
+  "ts": "2026-11-30T11:31:45Z",
+  "type": "report",
+  "teams": [
+   "A.S. MONTFERRANDAISE 4",
+   "CLERMONT FOOT 63 5",
+   "F. C. CLERMONT METROPOLE 3",
+   "SANCY CHAVANON FOOT 1",
+   "U. J. CLERMONTOISE 1",
+   "U.S. LES MARTRES DE VEYRE 1"
+  ],
+  "cat": "u13-d3",
+  "phase": 2,
+  "poule": "1",
+  "text": "Plateau modifié : 2026-12-05 à 13:30"
+ },
+ {
   "id": "2026-11-30T10:27:47Z-cup460673_2_3_4_2-0",
   "ts": "2026-11-30T10:27:47Z",
   "type": "score",
@@ -5074,92 +5148,5 @@
    "hs": 2,
    "as": 7
   }
- },
- {
-  "id": "2026-11-07T13:12:48Z-cup460673_2_3_1-0",
-  "ts": "2026-11-07T13:12:48Z",
-  "type": "score",
-  "teams": [
-   "GJ SCB FOOT 1",
-   "A. S. CLERMONT SAINT JACQUES FOOT 2"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "GJ SCB FOOT 1",
-   "away": "A. S. CLERMONT SAINT JACQUES FOOT 2",
-   "hs": 1,
-   "as": 3
-  }
- },
- {
-  "id": "2026-11-07T13:12:48Z-cup460675_2_3_1-1",
-  "ts": "2026-11-07T13:12:48Z",
-  "type": "score",
-  "teams": [
-   "C.S. DE VOLVIC 3",
-   "F.C. AUBIEROIS 1"
-  ],
-  "cat": "u13-d3",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "C.S. DE VOLVIC 3",
-   "away": "F.C. AUBIEROIS 1",
-   "hs": 2,
-   "as": 7
-  }
- },
- {
-  "id": "2026-11-06T16:24:30Z-cup460677_2_3_2-0",
-  "ts": "2026-11-06T16:24:30Z",
-  "type": "report",
-  "teams": [
-   "A.S. MONTFERRANDAISE 5",
-   "A.S. ROYAT A.C. 3",
-   "F.C. CHAMALIERES 3",
-   "F.C. NORD COMBRAILLE 2",
-   "FOOTBALL CLUB GERZAT 2",
-   "U.S. ISSOIRE A. DU MAS 3"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "3",
-  "text": "Plateau modifié : 2026-11-14 à 12:00"
- },
- {
-  "id": "2026-11-06T14:52:28Z-cup460673_2_3_1-0",
-  "ts": "2026-11-06T14:52:28Z",
-  "type": "report",
-  "teams": [
-   "A. S. CLERMONT SAINT JACQUES FOOT 2",
-   "AULNAT SP. 1",
-   "C.S. PONT DU CHATEAU 1",
-   "ECUREUILS FRANC ROSIER 1",
-   "F.C. RIOMOIS 1",
-   "GJ SCB FOOT 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Plateau modifié : 2026-11-07 à 11:00"
- },
- {
-  "id": "2026-11-06T14:52:28Z-cup460676_2_4_5-1",
-  "ts": "2026-11-06T14:52:28Z",
-  "type": "report",
-  "teams": [
-   "CLERMONT ACADEMY 1",
-   "F.C. COURNON D AUVERGNE 3",
-   "F.C. LEZOUX 2",
-   "GJ SCB FOOT 3",
-   "LEMPDES SP. 2",
-   "U.S. MOZAC 2"
-  ],
-  "cat": "u13-d4",
-  "phase": 2,
-  "poule": "4",
-  "text": "Plateau modifié : 2026-12-05 à 11:00"
  }
 ]
