@@ -1798,12 +1798,12 @@
         {
          "home": "C.S. PONT DE DORE 1",
          "away": "U.S. ISSOIRE A. DU MAS 2",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-11-30T10:27:47Z"
       },
       {
        "id": "cup460674_2_2_4_3",
@@ -2510,5 +2510,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T15:04:21Z"
+ "updated_at": "2026-11-30T10:27:47Z"
 }
