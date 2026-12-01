@@ -6,10 +6,10 @@
  "phase_label": "Phase 2",
  "poule": "18",
  "poule_label": "Poule 18",
- "start": "2026-11-14T10:00",
+ "start": "2026-12-05T10:00",
  "heure_connue": true,
- "lieu": "STADE MUNICIPAL, AVENUE DES ACACIAS, 63910 VERTAIZON",
- "organisateur": "FOOTBALL CLUB PUY DE MUR",
+ "lieu": "",
+ "organisateur": "GROUPEMENT DE L'AUZON",
  "equipes": [
   "FOOTBALL CLUB PUY DE MUR 2",
   "FOOTBALL CLUB PUY DE MUR 3",
@@ -27,24 +27,6 @@
  "matchs": [
   {
    "home": "FOOTBALL CLUB PUY DE MUR 2",
-   "away": "FOOTBALL CLUB PUY DE MUR 3",
-   "hs": 2,
-   "as": 2
-  },
-  {
-   "home": "GROUPEMENT DE L'AUZON 2",
-   "away": "GROUPEMENT DE L'AUZON 3",
-   "hs": 1,
-   "as": 1
-  },
-  {
-   "home": "LEMPDES SP. 2",
-   "away": "LEMPDES SP. 2",
-   "hs": 3,
-   "as": 1
-  },
-  {
-   "home": "FOOTBALL CLUB PUY DE MUR 2",
    "away": "GROUPEMENT DE L'AUZON 2",
    "hs": 0,
    "as": 2
@@ -60,6 +42,24 @@
    "away": "LEMPDES SP. 2",
    "hs": 0,
    "as": 3
+  },
+  {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "FOOTBALL CLUB PUY DE MUR 3",
+   "away": "LEMPDES SP. 2",
+   "hs": 1,
+   "as": 2
+  },
+  {
+   "home": "FOOTBALL CLUB PUY DE MUR 2",
+   "away": "GROUPEMENT DE L'AUZON 3",
+   "hs": null,
+   "as": null
   }
  ],
  "score_illisible": false,
@@ -68,8 +68,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-11-30T19:06:02Z",
- "last_change": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-12-01T07:27:06Z",
+ "last_change": "2026-12-01T07:27:06Z",
  "history": [
   {
    "ts": "2026-11-20T08:51:29Z",
@@ -111,6 +111,49 @@
      "away": "LEMPDES SP. 2",
      "hs": 0,
      "as": 3
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-01T07:27:06Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 2",
+     "away": "GROUPEMENT DE L'AUZON 2",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 3",
+     "away": "LEMPDES SP. 2",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "home": "GROUPEMENT DE L'AUZON 3",
+     "away": "LEMPDES SP. 2",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "home": "GROUPEMENT DE L'AUZON 2",
+     "away": "LEMPDES SP. 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 3",
+     "away": "LEMPDES SP. 2",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 2",
+     "away": "GROUPEMENT DE L'AUZON 3",
+     "hs": null,
+     "as": null
     }
    ]
   }

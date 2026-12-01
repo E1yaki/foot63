@@ -6,10 +6,10 @@
  "phase_label": "Phase 2",
  "poule": "21",
  "poule_label": "Poule 21",
- "start": "2026-11-14T10:00",
+ "start": "2026-12-05T10:00",
  "heure_connue": true,
- "lieu": "STADE MUNICIPAL, D978 AVENUE DE LA REPUBLIQUE, 63170 PERIGNAT LES SARLIEVE",
- "organisateur": "PERIGNAT F.C.",
+ "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, 63510 AULNAT",
+ "organisateur": "AULNAT SP.",
  "equipes": [
   "A. S. CLERMONT SAINT JACQUES FOOT 2",
   "AULNAT SP. 1",
@@ -29,24 +29,6 @@
  "matchs": [
   {
    "home": "AULNAT SP. 1",
-   "away": "AULNAT SP. 2",
-   "hs": 4,
-   "as": 1
-  },
-  {
-   "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
-   "away": "CEBAZAT SP. 2",
-   "hs": 3,
-   "as": 1
-  },
-  {
-   "home": "CEBAZAT SP. 3",
-   "away": "PERIGNAT F.C. 1",
-   "hs": 1,
-   "as": 4
-  },
-  {
-   "home": "AULNAT SP. 1",
    "away": "A. S. CLERMONT SAINT JACQUES FOOT 2",
    "hs": 8,
    "as": 1
@@ -62,6 +44,24 @@
    "away": "PERIGNAT F.C. 1",
    "hs": 8,
    "as": 1
+  },
+  {
+   "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+   "away": "CEBAZAT SP. 3",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "AULNAT SP. 2",
+   "away": "PERIGNAT F.C. 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "AULNAT SP. 1",
+   "away": "CEBAZAT SP. 2",
+   "hs": null,
+   "as": null
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-11-30T19:06:02Z",
- "last_change": "2026-11-20T08:51:29Z",
+ "last_seen": "2026-12-01T07:27:06Z",
+ "last_change": "2026-12-01T07:27:06Z",
  "history": [
   {
    "ts": "2026-11-20T08:51:29Z",
@@ -113,6 +113,49 @@
      "away": "PERIGNAT F.C. 1",
      "hs": 8,
      "as": 1
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-01T07:27:06Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, 63510 AULNAT",
+   "matchs": [
+    {
+     "home": "AULNAT SP. 1",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "hs": 8,
+     "as": 1
+    },
+    {
+     "home": "AULNAT SP. 2",
+     "away": "CEBAZAT SP. 3",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "CEBAZAT SP. 2",
+     "away": "PERIGNAT F.C. 1",
+     "hs": 8,
+     "as": 1
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "away": "CEBAZAT SP. 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AULNAT SP. 2",
+     "away": "PERIGNAT F.C. 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AULNAT SP. 1",
+     "away": "CEBAZAT SP. 2",
+     "hs": null,
+     "as": null
     }
    ]
   }
