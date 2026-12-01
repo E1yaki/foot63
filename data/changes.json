@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-01T10:13:29Z-cup460674_2_3_4_1-0",
+  "ts": "2026-12-01T10:13:29Z",
+  "type": "score",
+  "teams": [
+   "CLERMONT FOOT 63 3",
+   "A.S. ROYAT A.C. 2"
+  ],
+  "cat": "u13-d2",
+  "phase": 2,
+  "poule": "3",
+  "match": {
+   "home": "CLERMONT FOOT 63 3",
+   "away": "A.S. ROYAT A.C. 2",
+   "hs": 12,
+   "as": 1
+  }
+ },
+ {
   "id": "2026-12-01T07:27:06Z-ep9634_46293_1_1-0",
   "ts": "2026-12-01T07:27:06Z",
   "type": "report",
@@ -5093,23 +5111,5 @@
   "phase": 2,
   "poule": "1",
   "text": "Plateau modifié : 2026-11-14 à 13:00"
- },
- {
-  "id": "2026-11-14T14:14:10Z-cup460677_2_1_2-14",
-  "ts": "2026-11-14T14:14:10Z",
-  "type": "score",
-  "teams": [
-   "F.C. PLAUZAT-CHAMPEIX 2",
-   "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "F.C. PLAUZAT-CHAMPEIX 2",
-   "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2",
-   "hs": 3,
-   "as": 3
-  }
  }
 ]

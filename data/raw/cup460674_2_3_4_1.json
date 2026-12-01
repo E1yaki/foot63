@@ -22,8 +22,8 @@
   {
    "home": "CLERMONT FOOT 63 3",
    "away": "A.S. ROYAT A.C. 2",
-   "hs": null,
-   "as": null
+   "hs": 12,
+   "as": 1
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-01T07:27:06Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-01T10:13:29Z",
+ "last_change": "2026-12-01T10:13:29Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -44,6 +44,19 @@
      "away": "A.S. ROYAT A.C. 2",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-01T10:13:29Z",
+   "start": "2026-11-28T14:00",
+   "lieu": "STADE CAMILLE LECLANCHÉ N°4, TERRAIN ANNEXE 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "CLERMONT FOOT 63 3",
+     "away": "A.S. ROYAT A.C. 2",
+     "hs": 12,
+     "as": 1
     }
    ]
   }
