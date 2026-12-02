@@ -2066,14 +2066,29 @@ def sync_epreuves_category(session: requests.Session, cat: dict, ts: str, phase1
 
     # lecture en parallèle, peu de requêtes à la fois. En cas d'échecs, on continue avec ce qui a été lu :
     # on n'efface jamais un plateau archivé à cause d'une lecture incomplète.
+    lus: dict[tuple, dict] = {}
     with ThreadPoolExecutor(max_workers=1) as pool:   # un seul à la fois : le navigateur de secours est séquentiel
         for job, res in pool.map(lire, jobs):
             if res is None:
-                echecs += 1
                 continue
-            for s_ in res.get("epreuve", {}).get("sites", []):
-                sites.setdefault((s_["poNo"], s_["joNo"], s_["siNo"]), s_)
+            lus[job] = res
+    # nouvel essai, plus lent, pour les lectures échouées (le site répond parfois 503 quelques minutes)
+    manquants = [j for j in jobs if j not in lus]
+    if manquants:
+        print(f"    {len(manquants)} lecture(s) à refaire après une pause…", flush=True)
+        time.sleep(30)
+        for job in manquants:
+            _, res = lire(job)
+            if res is not None:
+                lus[job] = res
+    echecs = len(jobs) - len(lus)
+    complet = echecs == 0
+    for res in lus.values():
+        for s_ in res.get("epreuve", {}).get("sites", []):
+            sites.setdefault((s_["poNo"], s_["joNo"], s_["siNo"]), s_)
     print(f"    {len(jobs) - echecs}/{len(jobs)} lectures réussies, {len(sites)} plateau(x) trouvé(s)", flush=True)
+    if not complet:
+        print("  ! lecture incomplète : les plateaux absents ne sont pas supprimés", file=sys.stderr)
     if echecs > len(jobs) // 2:
         print("  ! epreuves.fff.fr répond mal : lecture partielle, les plateaux déjà archivés sont conservés", file=sys.stderr)
 
@@ -2130,6 +2145,15 @@ def sync_epreuves_category(session: requests.Session, cat: dict, ts: str, phase1
         save_raw(merged)
         changes += ch
         report_plateau(merged, ch, None)
+    # nettoyage : plateaux de phase 2 rangés à tort en U10-U11 (ancienne version), et plateaux disparus de l'API
+    if RAW.exists():
+        mois_pref = {f"{m[:4]}-{m[4:]}" for m in mois_list}
+        for f in RAW.glob(f"ep{ep}_*.json"):
+            r = json.loads(f.read_text(encoding="utf-8"))
+            if r.get("cat") == "u10-u11" and r.get("phase") != 1:
+                f.unlink()
+            elif complet and f.stem not in produits and str(r.get("start", ""))[:7] in mois_pref:
+                f.unlink()
     return changes
 
 

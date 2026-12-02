@@ -593,9 +593,9 @@
     return `${w} assurée : ${t.tier.label}. Quels que soient les résultats à venir, elle reste dans cette zone.`;
   }
 
-  function rowHTML(t, division, minJ) {
+  function rowHTML(t, division, maxJ) {
     const po = t.poule, zt = zoneText(t);
-    const showMJ = minJ != null && t.j === minJ;   // seulement les équipes les moins avancées
+    const showMJ = maxJ != null && t.j < maxJ;   // équipe en retard : moins de matchs joués que la plus avancée de la poule
     const multi = po._ph.poules.length > 1;
     const sub = division ? `<span class="sub">Poule ${esc(po.id)} · ${t.pos}${ord(t.pos)}</span>` : '';
     const ai = apIndexFor(t.key, po._cat, po._ph, po);
@@ -615,7 +615,7 @@
   function tableHTML(list, division) {
     const multi = list.length && list[0].poule._ph.poules.length > 1;
     const jVals = list.map(t => t.j);
-    const minJ = jVals.length && Math.min(...jVals) !== Math.max(...jVals) ? Math.min(...jVals) : null;
+    const maxJ = jVals.length && Math.min(...jVals) !== Math.max(...jVals) ? Math.max(...jVals) : null;
     const head = division
       ? `<th>Rang</th><th class="tl">Équipe</th><th class="wide">Forme</th><th class="wide" title="Joués">J</th><th class="wide" title="Points par match">Moy.</th><th title="Différence de buts">Diff</th><th title="Points">Pts</th><th></th>`
       : `<th>#</th><th class="tl">Équipe</th><th class="wide">Forme</th><th class="wide" title="Joués">J</th><th class="wide" title="Gagnés">G</th><th class="wide" title="Nuls">N</th><th class="wide" title="Perdus">P</th><th title="Différence de buts">Diff</th><th title="Points">Pts</th>${multi ? '<th class="wide" title="Rang dans la division (toutes poules)">Div.</th>' : ''}<th></th>`;
@@ -623,7 +623,7 @@
     const body = list.map(t => {
       const grp = division && prevPos !== null && t.pos !== prevPos;
       prevPos = t.pos;
-      return rowHTML(t, division, minJ).replace('<tr class="', `<tr class="${grp ? 'grp ' : ''}`);
+      return rowHTML(t, division, maxJ).replace('<tr class="', `<tr class="${grp ? 'grp ' : ''}`);
     }).join('');
     return `<div class="card"><table class="tbl"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
   }
@@ -1416,7 +1416,7 @@
   }
 
   async function init() {
-    console.info('[Foot animation 63] version app 2026-10-27');
+    console.info('[Foot animation 63] version app 2026-10-28');
     applyTheme();
     $('#theme-btn').addEventListener('click', toggleTheme);
     prepare(await loadData());
