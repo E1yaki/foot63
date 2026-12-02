@@ -1,5 +1,44 @@
 [
  {
+  "id": "2026-12-02T07:52:20Z-cup460677_2_5_5_1-0",
+  "ts": "2026-12-02T07:52:20Z",
+  "type": "report",
+  "teams": [
+   "C.S. DE VOLVIC 2",
+   "GROUPEMENT DORE ALLIER FOOTBALL 1"
+  ],
+  "cat": "u13-d5",
+  "phase": 2,
+  "poule": "5",
+  "text": "Plateau modifié : 2026-12-05 à 14:00"
+ },
+ {
+  "id": "2026-12-02T07:52:20Z-cup460677_2_5_5_2-1",
+  "ts": "2026-12-02T07:52:20Z",
+  "type": "report",
+  "teams": [
+   "A. OUVOIMOJA 1",
+   "CEBAZAT SP. 2"
+  ],
+  "cat": "u13-d5",
+  "phase": 2,
+  "poule": "5",
+  "text": "Plateau modifié : 2026-12-05 à 14:00"
+ },
+ {
+  "id": "2026-12-02T07:52:20Z-cup460677_2_5_5_3-2",
+  "ts": "2026-12-02T07:52:20Z",
+  "type": "report",
+  "teams": [
+   "F.C. BLANZAT 2",
+   "R. S. LUZILLAT CHARNAT VINZELLES 1"
+  ],
+  "cat": "u13-d5",
+  "phase": 2,
+  "poule": "5",
+  "text": "Plateau modifié : 2026-12-05 à 14:00"
+ },
+ {
   "id": "2026-12-01T10:13:29Z-cup460674_2_3_4_1-0",
   "ts": "2026-12-01T10:13:29Z",
   "type": "score",
@@ -5059,57 +5098,5 @@
    "hs": 6,
    "as": 1
   }
- },
- {
-  "id": "2026-11-14T14:14:10Z-cup460677_2_5_5-11",
-  "ts": "2026-11-14T14:14:10Z",
-  "type": "report",
-  "teams": [
-   "A. OUVOIMOJA 1",
-   "C.S. DE VOLVIC 2",
-   "CEBAZAT SP. 2",
-   "F.C. BLANZAT 2",
-   "GROUPEMENT DORE ALLIER FOOTBALL 2",
-   "R. S. LUZILLAT CHARNAT VINZELLES 1"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "5",
-  "text": "Plateau modifié : 2026-12-05 à 14:00"
- },
- {
-  "id": "2026-11-14T14:14:10Z-cup460677_2_4_2-12",
-  "ts": "2026-11-14T14:14:10Z",
-  "type": "score",
-  "teams": [
-   "ENTENTE CHARBLOT 1",
-   "AULNAT SP. 3"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "4",
-  "match": {
-   "home": "ENTENTE CHARBLOT 1",
-   "away": "AULNAT SP. 3",
-   "hs": 6,
-   "as": 0
-  }
- },
- {
-  "id": "2026-11-14T14:14:10Z-cup460677_2_1_2-13",
-  "ts": "2026-11-14T14:14:10Z",
-  "type": "report",
-  "teams": [
-   "F.C. AUBIEROIS 2",
-   "F.C. PLAUZAT-CHAMPEIX 2",
-   "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2",
-   "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-   "U.S. BEAUMONTOISE 2",
-   "U.S. ENNEZAT 2"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "1",
-  "text": "Plateau modifié : 2026-11-14 à 13:00"
  }
 ]

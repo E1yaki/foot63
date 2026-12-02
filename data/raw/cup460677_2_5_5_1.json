@@ -8,20 +8,22 @@
  "poule_label": "POULE E",
  "start": "2026-12-05T14:00",
  "heure_connue": true,
- "lieu": "STADE DE TRÉMONTEIX, 3 RUE JEAN MONNET ZAC DE TREMONTEIX, CLERMONT FERRAND",
+ "lieu": "STADE DE DARBOST, LA CROIX ST BONNET, PASLIERES",
  "organisateur": "",
  "equipes": [
-  "A. OUVOIMOJA 1",
-  "CEBAZAT SP. 2"
+  "C.S. DE VOLVIC 2",
+  "GROUPEMENT DORE ALLIER FOOTBALL 1"
  ],
  "logos": {
   "A. OUVOIMOJA 1": "https://cdn-transverse.azureedge.net/phlogos/BC551537.jpg",
-  "CEBAZAT SP. 2": "https://cdn-transverse.azureedge.net/phlogos/BC510828.jpg"
+  "CEBAZAT SP. 2": "https://cdn-transverse.azureedge.net/phlogos/BC510828.jpg",
+  "GROUPEMENT DORE ALLIER FOOTBALL 1": "https://cdn-transverse.azureedge.net/phlogos/BC564204.jpg",
+  "C.S. DE VOLVIC 2": "https://cdn-transverse.azureedge.net/phlogos/BC506562.jpg"
  },
  "matchs": [
   {
-   "home": "A. OUVOIMOJA 1",
-   "away": "CEBAZAT SP. 2",
+   "home": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+   "away": "C.S. DE VOLVIC 2",
    "hs": null,
    "as": null
   }
@@ -31,8 +33,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-01T13:04:12Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-02T07:52:20Z",
+ "last_change": "2026-12-02T07:52:20Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -42,6 +44,19 @@
     {
      "home": "A. OUVOIMOJA 1",
      "away": "CEBAZAT SP. 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-02T07:52:20Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE DE DARBOST, LA CROIX ST BONNET, PASLIERES",
+   "matchs": [
+    {
+     "home": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+     "away": "C.S. DE VOLVIC 2",
      "hs": null,
      "as": null
     }

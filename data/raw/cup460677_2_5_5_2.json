@@ -8,20 +8,22 @@
  "poule_label": "POULE E",
  "start": "2026-12-05T14:00",
  "heure_connue": true,
- "lieu": "STADE MUNICIPAL, ROUTE DE VIALLE, LUZILLAT",
+ "lieu": "STADE DE TRÉMONTEIX, 3 RUE JEAN MONNET ZAC DE TREMONTEIX, CLERMONT FERRAND",
  "organisateur": "",
  "equipes": [
-  "F.C. BLANZAT 2",
-  "R. S. LUZILLAT CHARNAT VINZELLES 1"
+  "A. OUVOIMOJA 1",
+  "CEBAZAT SP. 2"
  ],
  "logos": {
   "R. S. LUZILLAT CHARNAT VINZELLES 1": "https://cdn-transverse.azureedge.net/phlogos/BC582673.jpg",
-  "F.C. BLANZAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC533382.jpg"
+  "F.C. BLANZAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC533382.jpg",
+  "A. OUVOIMOJA 1": "https://cdn-transverse.azureedge.net/phlogos/BC551537.jpg",
+  "CEBAZAT SP. 2": "https://cdn-transverse.azureedge.net/phlogos/BC510828.jpg"
  },
  "matchs": [
   {
-   "home": "R. S. LUZILLAT CHARNAT VINZELLES 1",
-   "away": "F.C. BLANZAT 2",
+   "home": "A. OUVOIMOJA 1",
+   "away": "CEBAZAT SP. 2",
    "hs": null,
    "as": null
   }
@@ -31,8 +33,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-01T13:04:12Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-02T07:52:20Z",
+ "last_change": "2026-12-02T07:52:20Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -42,6 +44,19 @@
     {
      "home": "R. S. LUZILLAT CHARNAT VINZELLES 1",
      "away": "F.C. BLANZAT 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-02T07:52:20Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE DE TRÉMONTEIX, 3 RUE JEAN MONNET ZAC DE TREMONTEIX, CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "A. OUVOIMOJA 1",
+     "away": "CEBAZAT SP. 2",
      "hs": null,
      "as": null
     }

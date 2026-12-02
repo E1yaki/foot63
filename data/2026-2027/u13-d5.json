@@ -1486,6 +1486,26 @@
       {
        "id": "cup460677_2_5_5_1",
        "start": "2026-12-05T14:00",
+       "lieu": "STADE DE DARBOST, LA CROIX ST BONNET, PASLIERES",
+       "organisateur": "",
+       "equipes": [
+        "C.S. DE VOLVIC 2",
+        "GROUPEMENT DORE ALLIER FOOTBALL 1"
+       ],
+       "matchs": [
+        {
+         "home": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+         "away": "C.S. DE VOLVIC 2",
+         "hs": null,
+         "as": null
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-02T07:52:20Z"
+      },
+      {
+       "id": "cup460677_2_5_5_2",
+       "start": "2026-12-05T14:00",
        "lieu": "STADE DE TRÉMONTEIX, 3 RUE JEAN MONNET ZAC DE TREMONTEIX, CLERMONT FERRAND",
        "organisateur": "",
        "equipes": [
@@ -1501,10 +1521,10 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-02T07:52:20Z"
       },
       {
-       "id": "cup460677_2_5_5_2",
+       "id": "cup460677_2_5_5_3",
        "start": "2026-12-05T14:00",
        "lieu": "STADE MUNICIPAL, ROUTE DE VIALLE, LUZILLAT",
        "organisateur": "",
@@ -1521,27 +1541,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
-      },
-      {
-       "id": "cup460677_2_5_5_3",
-       "start": "2026-12-05T14:00",
-       "lieu": "Stade Ginette Tixier, ROUTE DE PUY GUILLAUME, LIMONS",
-       "organisateur": "",
-       "equipes": [
-        "C.S. DE VOLVIC 2",
-        "GROUPEMENT DORE ALLIER FOOTBALL 1"
-       ],
-       "matchs": [
-        {
-         "home": "GROUPEMENT DORE ALLIER FOOTBALL 1",
-         "away": "C.S. DE VOLVIC 2",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-02T07:52:20Z"
       }
      ]
     },
@@ -1862,5 +1862,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T19:45:29Z"
+ "updated_at": "2026-12-02T07:52:20Z"
 }
