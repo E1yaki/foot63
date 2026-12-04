@@ -73,6 +73,60 @@
      ],
      "plateaux": [
       {
+       "id": "ep9634_46275_1_1",
+       "start": "2026-11-14T10:00",
+       "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, 63480 VERTOLAYE",
+       "organisateur": "AMBERT LIVRADOIS SUD FOOTBALL CLUB",
+       "equipes": [
+        "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+        "C.S. PONT DE DORE 1",
+        "F.C. LEZOUX 1",
+        "REV.AM.S. BEAUREGARD L'EVEQUE 1",
+        "S.A. THIERNOIS 1",
+        "U.S. MARINGUOISE 1"
+       ],
+       "matchs": [
+        {
+         "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+         "away": "S.A. THIERNOIS 1",
+         "hs": 4,
+         "as": 0
+        },
+        {
+         "home": "C.S. PONT DE DORE 1",
+         "away": "F.C. LEZOUX 1",
+         "hs": 2,
+         "as": 1
+        },
+        {
+         "home": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
+         "away": "U.S. MARINGUOISE 1",
+         "hs": 1,
+         "as": 2
+        },
+        {
+         "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+         "away": "C.S. PONT DE DORE 1",
+         "hs": 2,
+         "as": 3
+        },
+        {
+         "home": "S.A. THIERNOIS 1",
+         "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
+         "hs": 0,
+         "as": 6
+        },
+        {
+         "home": "F.C. LEZOUX 1",
+         "away": "U.S. MARINGUOISE 1",
+         "hs": 0,
+         "as": 4
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-04T08:14:27Z"
+      },
+      {
        "id": "ep9634_46275_2_1",
        "start": "2026-11-21T10:00",
        "lieu": "STADE MUNICIPAL 2, 8 ROUTE DE VICHY, TERRAIN ANNEXE, 63350 MARINGUES",
@@ -124,7 +178,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-23T08:02:26Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46275_3_1",
@@ -143,96 +197,42 @@
         {
          "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
          "away": "U.S. MARINGUOISE 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         },
         {
          "home": "S.A. THIERNOIS 1",
          "away": "C.S. PONT DE DORE 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         },
         {
          "home": "F.C. LEZOUX 1",
          "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 2
         },
         {
          "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
          "away": "S.A. THIERNOIS 1",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 0
         },
         {
          "home": "C.S. PONT DE DORE 1",
          "away": "F.C. LEZOUX 1",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 0
         },
         {
          "home": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
          "away": "U.S. MARINGUOISE 1",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-11-30T11:18:01Z"
-      },
-      {
-       "id": "ep9634_46275_1_1",
-       "start": "2026-12-05T09:00",
-       "lieu": "PARC DES SPORTS ANTONIN CHASTEL 2, 115 AVENUE LEO LAGRANGE, TERRAIN B, 63300 THIERS",
-       "organisateur": "S.A. THIERNOIS",
-       "equipes": [
-        "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-        "C.S. PONT DE DORE 1",
-        "F.C. LEZOUX 1",
-        "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-        "S.A. THIERNOIS 1",
-        "U.S. MARINGUOISE 1"
-       ],
-       "matchs": [
-        {
-         "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-         "away": "C.S. PONT DE DORE 1",
-         "hs": 2,
-         "as": 3
-        },
-        {
-         "home": "S.A. THIERNOIS 1",
-         "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
          "hs": 0,
          "as": 6
-        },
-        {
-         "home": "F.C. LEZOUX 1",
-         "away": "U.S. MARINGUOISE 1",
-         "hs": 0,
-         "as": 4
-        },
-        {
-         "home": "C.S. PONT DE DORE 1",
-         "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "S.A. THIERNOIS 1",
-         "away": "U.S. MARINGUOISE 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-         "away": "F.C. LEZOUX 1",
-         "hs": null,
-         "as": null
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-01T07:27:06Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46275_4_1",
@@ -286,7 +286,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-20T08:51:29Z"
+       "last_change": "2026-12-04T08:14:27Z"
       }
      ]
     },
@@ -302,6 +302,60 @@
       "UNION SPORTIVE BASSIN MINIER 1"
      ],
      "plateaux": [
+      {
+       "id": "ep9634_46276_1_1",
+       "start": "2026-11-14T10:00",
+       "lieu": "Stade Municipal Jean TixieR, ROUTE DE PLAUZAT, 63450 TALLENDE",
+       "organisateur": "ENT.F.C. ST AMANT ET TALLENDE",
+       "equipes": [
+        "C.S. PONT DU CHATEAU 2",
+        "ENT.F.C. ST AMANT ET TALLENDE 1",
+        "FOOTBALL CLUB PUY DE MUR 1",
+        "S.C. BILLOMOIS 1",
+        "U.S. ISSOIRE A. DU MAS 3",
+        "UNION SPORTIVE BASSIN MINIER 1"
+       ],
+       "matchs": [
+        {
+         "home": "S.C. BILLOMOIS 1",
+         "away": "C.S. PONT DU CHATEAU 2",
+         "hs": 4,
+         "as": 0
+        },
+        {
+         "home": "FOOTBALL CLUB PUY DE MUR 1",
+         "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+         "hs": 1,
+         "as": 2
+        },
+        {
+         "home": "U.S. ISSOIRE A. DU MAS 3",
+         "away": "UNION SPORTIVE BASSIN MINIER 1",
+         "hs": 3,
+         "as": 1
+        },
+        {
+         "home": "S.C. BILLOMOIS 1",
+         "away": "FOOTBALL CLUB PUY DE MUR 1",
+         "hs": 0,
+         "as": 1
+        },
+        {
+         "home": "C.S. PONT DU CHATEAU 2",
+         "away": "U.S. ISSOIRE A. DU MAS 3",
+         "hs": 0,
+         "as": 7
+        },
+        {
+         "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
+         "away": "UNION SPORTIVE BASSIN MINIER 1",
+         "hs": 2,
+         "as": 0
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-04T08:14:27Z"
+      },
       {
        "id": "ep9634_46276_2_1",
        "start": "2026-11-21T10:00",
@@ -354,7 +408,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-22T12:21:30Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46276_3_1",
@@ -408,61 +462,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T11:18:01Z"
-      },
-      {
-       "id": "ep9634_46276_1_1",
-       "start": "2026-12-05T10:00",
-       "lieu": "STADE DU PERRET - AUZAT, BOURG, 63570 AUZAT LA COMBELLE",
-       "organisateur": "UNION SPORTIVE BASSIN MINIER",
-       "equipes": [
-        "C.S. PONT DU CHATEAU 2",
-        "ENT.F.C. ST AMANT ET TALLENDE 1",
-        "FOOTBALL CLUB PUY DE MUR 1",
-        "S.C. BILLOMOIS 1",
-        "U.S. ISSOIRE A. DU MAS 3",
-        "UNION SPORTIVE BASSIN MINIER 1"
-       ],
-       "matchs": [
-        {
-         "home": "S.C. BILLOMOIS 1",
-         "away": "FOOTBALL CLUB PUY DE MUR 1",
-         "hs": 0,
-         "as": 1
-        },
-        {
-         "home": "C.S. PONT DU CHATEAU 2",
-         "away": "U.S. ISSOIRE A. DU MAS 3",
-         "hs": 0,
-         "as": 7
-        },
-        {
-         "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
-         "away": "UNION SPORTIVE BASSIN MINIER 1",
-         "hs": 2,
-         "as": 0
-        },
-        {
-         "home": "FOOTBALL CLUB PUY DE MUR 1",
-         "away": "U.S. ISSOIRE A. DU MAS 3",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "C.S. PONT DU CHATEAU 2",
-         "away": "UNION SPORTIVE BASSIN MINIER 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "S.C. BILLOMOIS 1",
-         "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-12-01T07:27:06Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46276_4_1",
@@ -516,7 +516,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-20T08:51:29Z"
+       "last_change": "2026-12-04T08:14:27Z"
       }
      ]
     },
@@ -532,6 +532,60 @@
       "U.S. VIC LE COMTE 1"
      ],
      "plateaux": [
+      {
+       "id": "ep9634_46277_1_1",
+       "start": "2026-11-14T10:00",
+       "lieu": "STADE ANDRÉ BOSTE 1, 128 ROUTE D'AMBERT, 63270 VIC LE COMTE",
+       "organisateur": "U.S. VIC LE COMTE",
+       "equipes": [
+        "C.S. PONT DU CHATEAU 1",
+        "E.S. ST GERMINOISE 1",
+        "F.C. PLAUZAT-CHAMPEIX 1",
+        "LEMPDES SP. 1",
+        "U.S. LES MARTRES DE VEYRE 2",
+        "U.S. VIC LE COMTE 1"
+       ],
+       "matchs": [
+        {
+         "home": "U.S. VIC LE COMTE 1",
+         "away": "U.S. LES MARTRES DE VEYRE 2",
+         "hs": 5,
+         "as": 1
+        },
+        {
+         "home": "C.S. PONT DU CHATEAU 1",
+         "away": "E.S. ST GERMINOISE 1",
+         "hs": 1,
+         "as": 1
+        },
+        {
+         "home": "F.C. PLAUZAT-CHAMPEIX 1",
+         "away": "LEMPDES SP. 1",
+         "hs": 2,
+         "as": 3
+        },
+        {
+         "home": "U.S. VIC LE COMTE 1",
+         "away": "C.S. PONT DU CHATEAU 1",
+         "hs": 1,
+         "as": 4
+        },
+        {
+         "home": "U.S. LES MARTRES DE VEYRE 2",
+         "away": "F.C. PLAUZAT-CHAMPEIX 1",
+         "hs": 0,
+         "as": 0
+        },
+        {
+         "home": "E.S. ST GERMINOISE 1",
+         "away": "LEMPDES SP. 1",
+         "hs": 1,
+         "as": 2
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-04T08:14:27Z"
+      },
       {
        "id": "ep9634_46277_2_1",
        "start": "2026-11-21T10:00",
@@ -584,7 +638,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-21T16:28:02Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46277_3_1",
@@ -603,96 +657,42 @@
         {
          "home": "U.S. VIC LE COMTE 1",
          "away": "LEMPDES SP. 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 0
         },
         {
          "home": "U.S. LES MARTRES DE VEYRE 2",
          "away": "C.S. PONT DU CHATEAU 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 4
         },
         {
          "home": "E.S. ST GERMINOISE 1",
          "away": "F.C. PLAUZAT-CHAMPEIX 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 0
         },
         {
          "home": "U.S. VIC LE COMTE 1",
          "away": "U.S. LES MARTRES DE VEYRE 2",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "C.S. PONT DU CHATEAU 1",
-         "away": "E.S. ST GERMINOISE 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "F.C. PLAUZAT-CHAMPEIX 1",
-         "away": "LEMPDES SP. 1",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-11-20T08:51:29Z"
-      },
-      {
-       "id": "ep9634_46277_1_1",
-       "start": "2026-12-05T10:00",
-       "lieu": "Plaine De Jeux Du Marais 2,  RUE DU MARAIS, 63370 LEMPDES",
-       "organisateur": "LEMPDES SP.",
-       "equipes": [
-        "C.S. PONT DU CHATEAU 1",
-        "E.S. ST GERMINOISE 1",
-        "F.C. PLAUZAT-CHAMPEIX 1",
-        "LEMPDES SP. 1",
-        "U.S. LES MARTRES DE VEYRE 2",
-        "U.S. VIC LE COMTE 1"
-       ],
-       "matchs": [
-        {
-         "home": "U.S. VIC LE COMTE 1",
-         "away": "C.S. PONT DU CHATEAU 1",
-         "hs": 1,
-         "as": 4
-        },
-        {
-         "home": "U.S. LES MARTRES DE VEYRE 2",
-         "away": "F.C. PLAUZAT-CHAMPEIX 1",
-         "hs": 0,
-         "as": 0
-        },
-        {
-         "home": "E.S. ST GERMINOISE 1",
-         "away": "LEMPDES SP. 1",
-         "hs": 1,
+         "hs": 2,
          "as": 2
         },
         {
          "home": "C.S. PONT DU CHATEAU 1",
-         "away": "F.C. PLAUZAT-CHAMPEIX 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "U.S. LES MARTRES DE VEYRE 2",
-         "away": "LEMPDES SP. 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "U.S. VIC LE COMTE 1",
          "away": "E.S. ST GERMINOISE 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 0
+        },
+        {
+         "home": "F.C. PLAUZAT-CHAMPEIX 1",
+         "away": "LEMPDES SP. 1",
+         "hs": 5,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-01T07:27:06Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46277_4_1",
@@ -746,7 +746,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-20T08:51:29Z"
+       "last_change": "2026-12-04T08:14:27Z"
       }
      ]
     },
@@ -762,6 +762,60 @@
       "U.S. MOZAC 1"
      ],
      "plateaux": [
+      {
+       "id": "ep9634_46278_1_1",
+       "start": "2026-11-14T10:00",
+       "lieu": "STADE GÉRARD BOCHE 1, ROUTE DE MONTPENSIER, 63260 AIGUEPERSE",
+       "organisateur": "F.C. NORD LIMAGNE",
+       "equipes": [
+        "C.S. DE VOLVIC 1",
+        "F.C. NORD COMBRAILLE 1",
+        "F.C. NORD LIMAGNE 1",
+        "F.C. RIOMOIS 4",
+        "GJ SCB FOOT 1",
+        "U.S. MOZAC 1"
+       ],
+       "matchs": [
+        {
+         "home": "F.C. NORD COMBRAILLE 1",
+         "away": "GJ SCB FOOT 1",
+         "hs": 2,
+         "as": 1
+        },
+        {
+         "home": "F.C. RIOMOIS 4",
+         "away": "C.S. DE VOLVIC 1",
+         "hs": 0,
+         "as": 1
+        },
+        {
+         "home": "F.C. NORD LIMAGNE 1",
+         "away": "U.S. MOZAC 1",
+         "hs": 3,
+         "as": 4
+        },
+        {
+         "home": "F.C. NORD COMBRAILLE 1",
+         "away": "F.C. RIOMOIS 4",
+         "hs": 0,
+         "as": 5
+        },
+        {
+         "home": "GJ SCB FOOT 1",
+         "away": "F.C. NORD LIMAGNE 1",
+         "hs": 2,
+         "as": 0
+        },
+        {
+         "home": "C.S. DE VOLVIC 1",
+         "away": "U.S. MOZAC 1",
+         "hs": 0,
+         "as": 1
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-04T08:14:27Z"
+      },
       {
        "id": "ep9634_46278_2_1",
        "start": "2026-11-21T10:00",
@@ -814,7 +868,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T11:18:01Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46278_3_1",
@@ -868,61 +922,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T11:18:01Z"
-      },
-      {
-       "id": "ep9634_46278_1_1",
-       "start": "2026-12-05T10:00",
-       "lieu": "COMPLEXE SPORTIF EDMOND VACANT, 15 RUE LOUIS DELMAS, 63200 MOZAC",
-       "organisateur": "U.S. MOZAC",
-       "equipes": [
-        "C.S. DE VOLVIC 1",
-        "F.C. NORD COMBRAILLE 1",
-        "F.C. NORD LIMAGNE 1",
-        "F.C. RIOMOIS 4",
-        "GJ SCB FOOT 1",
-        "U.S. MOZAC 1"
-       ],
-       "matchs": [
-        {
-         "home": "F.C. NORD COMBRAILLE 1",
-         "away": "F.C. RIOMOIS 4",
-         "hs": 0,
-         "as": 5
-        },
-        {
-         "home": "GJ SCB FOOT 1",
-         "away": "F.C. NORD LIMAGNE 1",
-         "hs": 2,
-         "as": 0
-        },
-        {
-         "home": "C.S. DE VOLVIC 1",
-         "away": "U.S. MOZAC 1",
-         "hs": 0,
-         "as": 1
-        },
-        {
-         "home": "F.C. RIOMOIS 4",
-         "away": "F.C. NORD LIMAGNE 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "GJ SCB FOOT 1",
-         "away": "U.S. MOZAC 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "F.C. NORD COMBRAILLE 1",
-         "away": "C.S. DE VOLVIC 1",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-12-01T07:27:06Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46278_4_1",
@@ -976,7 +976,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-20T08:51:29Z"
+       "last_change": "2026-12-04T08:14:27Z"
       }
      ]
     },
@@ -992,6 +992,60 @@
       "U.S. LES MARTRES DE VEYRE 1"
      ],
      "plateaux": [
+      {
+       "id": "ep9634_46279_1_1",
+       "start": "2026-11-14T09:00",
+       "lieu": "STADE DE L' ESPÉRANCE ST JACQUES, AVENUE LEON BLUM, 63000 CLERMONT FERRAND",
+       "organisateur": "A. S. CLERMONT SAINT JACQUES FOOT",
+       "equipes": [
+        "A. S. CLERMONT SAINT JACQUES FOOT 1",
+        "DOMES SANCY FOOT 2",
+        "ESP. CEYRATOISE 1",
+        "F.C. AUBIEROIS 1",
+        "F.C. CHAMALIERES 1",
+        "U.S. LES MARTRES DE VEYRE 1"
+       ],
+       "matchs": [
+        {
+         "home": "DOMES SANCY FOOT 2",
+         "away": "ESP. CEYRATOISE 1",
+         "hs": 1,
+         "as": 8
+        },
+        {
+         "home": "F.C. CHAMALIERES 1",
+         "away": "F.C. AUBIEROIS 1",
+         "hs": 2,
+         "as": 0
+        },
+        {
+         "home": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+         "away": "U.S. LES MARTRES DE VEYRE 1",
+         "hs": 1,
+         "as": 3
+        },
+        {
+         "home": "DOMES SANCY FOOT 2",
+         "away": "F.C. CHAMALIERES 1",
+         "hs": 1,
+         "as": 3
+        },
+        {
+         "home": "ESP. CEYRATOISE 1",
+         "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+         "hs": 3,
+         "as": 4
+        },
+        {
+         "home": "F.C. AUBIEROIS 1",
+         "away": "U.S. LES MARTRES DE VEYRE 1",
+         "hs": 0,
+         "as": 0
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-04T08:14:27Z"
+      },
       {
        "id": "ep9634_46279_2_1",
        "start": "2026-11-21T10:00",
@@ -1044,7 +1098,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T11:18:01Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46279_3_1",
@@ -1063,96 +1117,42 @@
         {
          "home": "DOMES SANCY FOOT 2",
          "away": "U.S. LES MARTRES DE VEYRE 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 7
         },
         {
          "home": "ESP. CEYRATOISE 1",
          "away": "F.C. CHAMALIERES 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         },
         {
          "home": "F.C. AUBIEROIS 1",
          "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 8
         },
         {
          "home": "DOMES SANCY FOOT 2",
          "away": "ESP. CEYRATOISE 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 5
         },
         {
          "home": "F.C. CHAMALIERES 1",
          "away": "F.C. AUBIEROIS 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         },
         {
          "home": "A. S. CLERMONT SAINT JACQUES FOOT 1",
          "away": "U.S. LES MARTRES DE VEYRE 1",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-11-20T08:51:29Z"
-      },
-      {
-       "id": "ep9634_46279_1_1",
-       "start": "2026-12-05T10:00",
-       "lieu": "STADE MUNICIPAL,  RUE DE LA GANNE, 63210 OLBY",
-       "organisateur": "DOMES SANCY FOOT",
-       "equipes": [
-        "A. S. CLERMONT SAINT JACQUES FOOT 1",
-        "DOMES SANCY FOOT 2",
-        "ESP. CEYRATOISE 1",
-        "F.C. AUBIEROIS 1",
-        "F.C. CHAMALIERES 1",
-        "U.S. LES MARTRES DE VEYRE 1"
-       ],
-       "matchs": [
-        {
-         "home": "DOMES SANCY FOOT 2",
-         "away": "F.C. CHAMALIERES 1",
-         "hs": 1,
-         "as": 3
-        },
-        {
-         "home": "ESP. CEYRATOISE 1",
-         "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
          "hs": 3,
-         "as": 4
-        },
-        {
-         "home": "F.C. AUBIEROIS 1",
-         "away": "U.S. LES MARTRES DE VEYRE 1",
-         "hs": 0,
-         "as": 0
-        },
-        {
-         "home": "F.C. CHAMALIERES 1",
-         "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "ESP. CEYRATOISE 1",
-         "away": "U.S. LES MARTRES DE VEYRE 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "DOMES SANCY FOOT 2",
-         "away": "F.C. AUBIEROIS 1",
-         "hs": null,
-         "as": null
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-01T07:27:06Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46279_4_1",
@@ -1206,7 +1206,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-20T08:51:29Z"
+       "last_change": "2026-12-04T08:14:27Z"
       }
      ]
     },
@@ -1222,6 +1222,60 @@
       "U.S. ISSOIRE A. DU MAS 1"
      ],
      "plateaux": [
+      {
+       "id": "ep9634_46280_1_1",
+       "start": "2026-11-14T10:00",
+       "lieu": "STADE GABRIEL MONTPIED 2, RUE ROBERT LEMOY, TERRAIN 2 ANNEXE, 63000 CLERMONT FERRAND",
+       "organisateur": "CLERMONT FOOT 63",
+       "equipes": [
+        "A. S. CLERMONT SAINT JACQUES FOOT 3",
+        "A.S. ORCINES 1",
+        "C.O. VEYRE MONTON 1",
+        "CLERMONT FOOT 63 2",
+        "GROUPEMENT DE L'AUZON 1",
+        "U.S. ISSOIRE A. DU MAS 1"
+       ],
+       "matchs": [
+        {
+         "home": "U.S. ISSOIRE A. DU MAS 1",
+         "away": "C.O. VEYRE MONTON 1",
+         "hs": 3,
+         "as": 0
+        },
+        {
+         "home": "GROUPEMENT DE L'AUZON 1",
+         "away": "CLERMONT FOOT 63 2",
+         "hs": 0,
+         "as": 6
+        },
+        {
+         "home": "A.S. ORCINES 1",
+         "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
+         "hs": 3,
+         "as": 3
+        },
+        {
+         "home": "U.S. ISSOIRE A. DU MAS 1",
+         "away": "GROUPEMENT DE L'AUZON 1",
+         "hs": 5,
+         "as": 0
+        },
+        {
+         "home": "C.O. VEYRE MONTON 1",
+         "away": "A.S. ORCINES 1",
+         "hs": 3,
+         "as": 3
+        },
+        {
+         "home": "CLERMONT FOOT 63 2",
+         "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
+         "hs": 5,
+         "as": 0
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-04T08:14:27Z"
+      },
       {
        "id": "ep9634_46280_2_1",
        "start": "2026-11-21T10:00",
@@ -1274,7 +1328,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T11:18:01Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46280_3_1",
@@ -1328,61 +1382,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T16:44:05Z"
-      },
-      {
-       "id": "ep9634_46280_1_1",
-       "start": "2026-12-05T10:00",
-       "lieu": "STADE MUNICIPAL, ROUTE DE LIMOGES, 63870 ORCINES",
-       "organisateur": "A.S. ORCINES",
-       "equipes": [
-        "A. S. CLERMONT SAINT JACQUES FOOT 3",
-        "A.S. ORCINES 1",
-        "C.O. VEYRE MONTON 1",
-        "CLERMONT FOOT 63 2",
-        "GROUPEMENT DE L'AUZON 1",
-        "U.S. ISSOIRE A. DU MAS 1"
-       ],
-       "matchs": [
-        {
-         "home": "U.S. ISSOIRE A. DU MAS 1",
-         "away": "GROUPEMENT DE L'AUZON 1",
-         "hs": 5,
-         "as": 0
-        },
-        {
-         "home": "C.O. VEYRE MONTON 1",
-         "away": "A.S. ORCINES 1",
-         "hs": 3,
-         "as": 3
-        },
-        {
-         "home": "CLERMONT FOOT 63 2",
-         "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
-         "hs": 5,
-         "as": 0
-        },
-        {
-         "home": "GROUPEMENT DE L'AUZON 1",
-         "away": "A.S. ORCINES 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "C.O. VEYRE MONTON 1",
-         "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "U.S. ISSOIRE A. DU MAS 1",
-         "away": "CLERMONT FOOT 63 2",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-12-01T07:27:06Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46280_4_1",
@@ -1436,7 +1436,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-20T08:51:29Z"
+       "last_change": "2026-12-04T08:14:27Z"
       }
      ]
     },
@@ -1452,6 +1452,48 @@
       "F.C. RIOMOIS 1"
      ],
      "plateaux": [
+      {
+       "id": "ep9634_46281_1_1",
+       "start": "2026-11-14T10:00",
+       "lieu": "COMPLEXE SPORTIF CLAUDE WOLFF, LE COLOMBIER, VOIE ROMAINE, 63400 CHAMALIERES",
+       "organisateur": "F.C. CHAMALIERES",
+       "equipes": [
+        "A.S.  MONTFERRANDAISE 2",
+        "CLERMONT ACADEMY 1",
+        "CLERMONT FOOT 63 1",
+        "F.C. CHAMALIERES 2",
+        "F.C. CHATEL GUYON 1",
+        "F.C. RIOMOIS 1"
+       ],
+       "matchs": [
+        {
+         "home": "F.C. RIOMOIS 1",
+         "away": "A.S.  MONTFERRANDAISE 2",
+         "hs": 2,
+         "as": 3
+        },
+        {
+         "home": "F.C. CHAMALIERES 2",
+         "away": "CLERMONT FOOT 63 1",
+         "hs": 0,
+         "as": 6
+        },
+        {
+         "home": "A.S.  MONTFERRANDAISE 2",
+         "away": "F.C. CHAMALIERES 2",
+         "hs": 6,
+         "as": 0
+        },
+        {
+         "home": "F.C. CHATEL GUYON 1",
+         "away": "CLERMONT FOOT 63 1",
+         "hs": 0,
+         "as": 8
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-04T08:14:27Z"
+      },
       {
        "id": "ep9634_46281_2_1",
        "start": "2026-11-21T10:00",
@@ -1504,7 +1546,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T11:18:01Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46281_3_1",
@@ -1558,61 +1600,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-20T08:51:29Z"
-      },
-      {
-       "id": "ep9634_46281_1_1",
-       "start": "2026-12-05T10:00",
-       "lieu": "STADE DE LA VOUÉE 2, BOULEVARD DESAIX, TERRAIN ANNEXE, 63140 CHATEL GUYON",
-       "organisateur": "F.C. CHATEL GUYON",
-       "equipes": [
-        "A.S.  MONTFERRANDAISE 2",
-        "CLERMONT ACADEMY 1",
-        "CLERMONT FOOT 63 1",
-        "F.C. CHAMALIERES 2",
-        "F.C. CHATEL GUYON 1",
-        "F.C. RIOMOIS 1"
-       ],
-       "matchs": [
-        {
-         "home": "F.C. RIOMOIS 1",
-         "away": "CLERMONT ACADEMY 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "A.S.  MONTFERRANDAISE 2",
-         "away": "F.C. CHAMALIERES 2",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "F.C. CHATEL GUYON 1",
-         "away": "CLERMONT FOOT 63 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "CLERMONT ACADEMY 1",
-         "away": "F.C. CHAMALIERES 2",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "A.S.  MONTFERRANDAISE 2",
-         "away": "CLERMONT FOOT 63 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "F.C. RIOMOIS 1",
-         "away": "F.C. CHATEL GUYON 1",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-12-01T07:27:06Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46281_4_1",
@@ -1666,7 +1654,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-20T08:51:29Z"
+       "last_change": "2026-12-04T08:14:27Z"
       }
      ]
     },
@@ -1682,6 +1670,60 @@
       "U.S. ENNEZAT 1"
      ],
      "plateaux": [
+      {
+       "id": "ep9634_46282_1_1",
+       "start": "2026-11-14T10:00",
+       "lieu": "",
+       "organisateur": "GROUPEMENT FORMATEUR LIMAGNE",
+       "equipes": [
+        "A.S.  MONTFERRANDAISE 1",
+        "CEBAZAT SP. 1",
+        "ECUREUILS FRANC ROSIER 1",
+        "F.C. RIOMOIS 2",
+        "GROUPEMENT FORMATEUR LIMAGNE 1",
+        "U.S. ENNEZAT 1"
+       ],
+       "matchs": [
+        {
+         "home": "F.C. RIOMOIS 2",
+         "away": "GROUPEMENT FORMATEUR LIMAGNE 1",
+         "hs": 2,
+         "as": 1
+        },
+        {
+         "home": "U.S. ENNEZAT 1",
+         "away": "A.S.  MONTFERRANDAISE 1",
+         "hs": 0,
+         "as": 12
+        },
+        {
+         "home": "CEBAZAT SP. 1",
+         "away": "ECUREUILS FRANC ROSIER 1",
+         "hs": 1,
+         "as": 1
+        },
+        {
+         "home": "F.C. RIOMOIS 2",
+         "away": "U.S. ENNEZAT 1",
+         "hs": 2,
+         "as": 0
+        },
+        {
+         "home": "GROUPEMENT FORMATEUR LIMAGNE 1",
+         "away": "CEBAZAT SP. 1",
+         "hs": 4,
+         "as": 5
+        },
+        {
+         "home": "A.S.  MONTFERRANDAISE 1",
+         "away": "ECUREUILS FRANC ROSIER 1",
+         "hs": 3,
+         "as": 1
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-04T08:14:27Z"
+      },
       {
        "id": "ep9634_46282_2_1",
        "start": "2026-11-21T10:00",
@@ -1734,7 +1776,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T11:18:01Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46282_3_1",
@@ -1788,61 +1830,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T11:18:01Z"
-      },
-      {
-       "id": "ep9634_46282_1_1",
-       "start": "2026-12-05T10:00",
-       "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, 63200 RIOM",
-       "organisateur": "F.C. RIOMOIS",
-       "equipes": [
-        "A.S.  MONTFERRANDAISE 1",
-        "CEBAZAT SP. 1",
-        "ECUREUILS FRANC ROSIER 1",
-        "F.C. RIOMOIS 2",
-        "GROUPEMENT FORMATEUR LIMAGNE 1",
-        "U.S. ENNEZAT 1"
-       ],
-       "matchs": [
-        {
-         "home": "F.C. RIOMOIS 2",
-         "away": "U.S. ENNEZAT 1",
-         "hs": 2,
-         "as": 0
-        },
-        {
-         "home": "GROUPEMENT FORMATEUR LIMAGNE 1",
-         "away": "CEBAZAT SP. 1",
-         "hs": 4,
-         "as": 5
-        },
-        {
-         "home": "A.S.  MONTFERRANDAISE 1",
-         "away": "ECUREUILS FRANC ROSIER 1",
-         "hs": 3,
-         "as": 1
-        },
-        {
-         "home": "U.S. ENNEZAT 1",
-         "away": "CEBAZAT SP. 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "GROUPEMENT FORMATEUR LIMAGNE 1",
-         "away": "ECUREUILS FRANC ROSIER 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "F.C. RIOMOIS 2",
-         "away": "A.S.  MONTFERRANDAISE 1",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-12-01T07:27:06Z"
+       "last_change": "2026-12-04T08:14:27Z"
       },
       {
        "id": "ep9634_46282_4_1",
@@ -1896,12 +1884,12 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-20T08:51:29Z"
+       "last_change": "2026-12-04T08:14:27Z"
       }
      ]
     }
    ]
   }
  ],
- "updated_at": "2026-12-01T07:27:06Z"
+ "updated_at": "2026-12-04T08:14:27Z"
 }

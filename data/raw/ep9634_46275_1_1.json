@@ -6,10 +6,10 @@
  "phase_label": "Phase 2",
  "poule": "1",
  "poule_label": "Poule 1",
- "start": "2026-12-05T09:00",
+ "start": "2026-11-14T10:00",
  "heure_connue": true,
- "lieu": "PARC DES SPORTS ANTONIN CHASTEL 2, 115 AVENUE LEO LAGRANGE, TERRAIN B, 63300 THIERS",
- "organisateur": "S.A. THIERNOIS",
+ "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, 63480 VERTOLAYE",
+ "organisateur": "AMBERT LIVRADOIS SUD FOOTBALL CLUB",
  "equipes": [
   "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
   "C.S. PONT DE DORE 1",
@@ -22,11 +22,29 @@
   "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg",
   "C.S. PONT DE DORE 1": "https://cdn-transverse.azureedge.net/phlogos/BC526934.jpg",
   "F.C. LEZOUX 1": "https://cdn-transverse.azureedge.net/phlogos/BC517723.jpg",
-  "REV.AM.S. BEAUREGARD L'EVEQUE 1": "https://cdn-transverse.azureedge.net/phlogos/BC517316.jpg",
   "S.A. THIERNOIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC508776.jpg",
+  "REV.AM.S. BEAUREGARD L'EVEQUE 1": "https://cdn-transverse.azureedge.net/phlogos/BC517316.jpg",
   "U.S. MARINGUOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506518.jpg"
  },
  "matchs": [
+  {
+   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+   "away": "S.A. THIERNOIS 1",
+   "hs": 4,
+   "as": 0
+  },
+  {
+   "home": "C.S. PONT DE DORE 1",
+   "away": "F.C. LEZOUX 1",
+   "hs": 2,
+   "as": 1
+  },
+  {
+   "home": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
+   "away": "U.S. MARINGUOISE 1",
+   "hs": 1,
+   "as": 2
+  },
   {
    "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
    "away": "C.S. PONT DE DORE 1",
@@ -44,24 +62,6 @@
    "away": "U.S. MARINGUOISE 1",
    "hs": 0,
    "as": 4
-  },
-  {
-   "home": "C.S. PONT DE DORE 1",
-   "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "S.A. THIERNOIS 1",
-   "away": "U.S. MARINGUOISE 1",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-   "away": "F.C. LEZOUX 1",
-   "hs": null,
-   "as": null
   }
  ],
  "score_illisible": false,
@@ -69,55 +69,55 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-12-02T08:00:57Z",
- "last_change": "2026-12-01T07:27:06Z",
+ "first_seen": "2026-12-02T09:33:16Z",
+ "last_seen": "2026-12-04T08:27:11Z",
+ "last_change": "2026-12-04T08:14:27Z",
  "history": [
   {
-   "ts": "2026-11-20T08:51:29Z",
-   "start": "2026-11-14T10:00",
-   "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, 63480 VERTOLAYE",
+   "ts": "2026-12-02T09:33:16Z",
+   "start": "2026-12-05T09:00",
+   "lieu": "PARC DES SPORTS ANTONIN CHASTEL 2, 115 AVENUE LEO LAGRANGE, TERRAIN B, 63300 THIERS",
    "matchs": [
     {
      "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-     "away": "S.A. THIERNOIS 1",
-     "hs": 4,
-     "as": 0
-    },
-    {
-     "home": "C.S. PONT DE DORE 1",
-     "away": "F.C. LEZOUX 1",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "home": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-     "away": "U.S. MARINGUOISE 1",
-     "hs": 2,
-     "as": 1
-    },
-    {
-     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
      "away": "C.S. PONT DE DORE 1",
-     "hs": 2,
-     "as": 3
+     "hs": null,
+     "as": null
     },
     {
      "home": "S.A. THIERNOIS 1",
      "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-     "hs": 0,
-     "as": 6
+     "hs": null,
+     "as": null
     },
     {
      "home": "F.C. LEZOUX 1",
      "away": "U.S. MARINGUOISE 1",
-     "hs": 0,
-     "as": 4
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. PONT DE DORE 1",
+     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "S.A. THIERNOIS 1",
+     "away": "U.S. MARINGUOISE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
+     "away": "F.C. LEZOUX 1",
+     "hs": null,
+     "as": null
     }
    ]
   },
   {
-   "ts": "2026-11-30T11:18:01Z",
+   "ts": "2026-12-04T08:14:27Z",
    "start": "2026-11-14T10:00",
    "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, 63480 VERTOLAYE",
    "matchs": [
@@ -156,49 +156,6 @@
      "away": "U.S. MARINGUOISE 1",
      "hs": 0,
      "as": 4
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-01T07:27:06Z",
-   "start": "2026-12-05T09:00",
-   "lieu": "PARC DES SPORTS ANTONIN CHASTEL 2, 115 AVENUE LEO LAGRANGE, TERRAIN B, 63300 THIERS",
-   "matchs": [
-    {
-     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-     "away": "C.S. PONT DE DORE 1",
-     "hs": 2,
-     "as": 3
-    },
-    {
-     "home": "S.A. THIERNOIS 1",
-     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-     "hs": 0,
-     "as": 6
-    },
-    {
-     "home": "F.C. LEZOUX 1",
-     "away": "U.S. MARINGUOISE 1",
-     "hs": 0,
-     "as": 4
-    },
-    {
-     "home": "C.S. PONT DE DORE 1",
-     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "S.A. THIERNOIS 1",
-     "away": "U.S. MARINGUOISE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-     "away": "F.C. LEZOUX 1",
-     "hs": null,
-     "as": null
     }
    ]
   }

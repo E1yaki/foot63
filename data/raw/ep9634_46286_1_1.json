@@ -6,10 +6,10 @@
  "phase_label": "Phase 2",
  "poule": "12",
  "poule_label": "Poule 12",
- "start": "2026-12-05T10:00",
+ "start": "2026-11-14T10:00",
  "heure_connue": true,
- "lieu": "STADE COLONEL BOUTET, 59 RUE DU RESSORT, TERRAIN ECUREUILS FRANC ROSIER, 63100 CLERMONT FERRAND",
- "organisateur": "ECUREUILS FRANC ROSIER",
+ "lieu": "STADE CAMILLE LECLANCHÉ N°2, 9 RUE LOUISE MICHEL, TERRAIN ANNEXE FOOT / RUGBY, 63000 CLERMONT FERRAND",
+ "organisateur": "U. J. CLERMONTOISE",
  "equipes": [
   "ECUREUILS FRANC ROSIER 2",
   "ECUREUILS FRANC ROSIER 3",
@@ -20,13 +20,31 @@
  ],
  "logos": {
   "U. J. CLERMONTOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC590198.jpg",
+  "ESP. CEYRATOISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC529030.jpg",
   "ECUREUILS FRANC ROSIER 2": "https://cdn-transverse.azureedge.net/phlogos/BC526932.jpg",
   "F.C. AUBIEROIS 2": "https://cdn-transverse.azureedge.net/phlogos/BC533145.jpg",
-  "ESP. CEYRATOISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC529030.jpg",
-  "F.C. AUBIEROIS 3": "https://cdn-transverse.azureedge.net/phlogos/BC533145.jpg",
-  "ECUREUILS FRANC ROSIER 3": "https://cdn-transverse.azureedge.net/phlogos/BC526932.jpg"
+  "ECUREUILS FRANC ROSIER 3": "https://cdn-transverse.azureedge.net/phlogos/BC526932.jpg",
+  "F.C. AUBIEROIS 3": "https://cdn-transverse.azureedge.net/phlogos/BC533145.jpg"
  },
  "matchs": [
+  {
+   "home": "F.C. AUBIEROIS 2",
+   "away": "F.C. AUBIEROIS 3",
+   "hs": 5,
+   "as": 1
+  },
+  {
+   "home": "ECUREUILS FRANC ROSIER 2",
+   "away": "ECUREUILS FRANC ROSIER 3",
+   "hs": 3,
+   "as": 0
+  },
+  {
+   "home": "ESP. CEYRATOISE 2",
+   "away": "U. J. CLERMONTOISE 1",
+   "hs": 2,
+   "as": 5
+  },
   {
    "home": "F.C. AUBIEROIS 2",
    "away": "ECUREUILS FRANC ROSIER 2",
@@ -44,24 +62,6 @@
    "away": "U. J. CLERMONTOISE 1",
    "hs": 0,
    "as": 10
-  },
-  {
-   "home": "ECUREUILS FRANC ROSIER 2",
-   "away": "ESP. CEYRATOISE 2",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "F.C. AUBIEROIS 3",
-   "away": "U. J. CLERMONTOISE 1",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "F.C. AUBIEROIS 2",
-   "away": "ECUREUILS FRANC ROSIER 3",
-   "hs": null,
-   "as": null
   }
  ],
  "score_illisible": false,
@@ -69,12 +69,55 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-12-02T08:00:57Z",
- "last_change": "2026-12-01T07:27:06Z",
+ "first_seen": "2026-12-02T09:33:16Z",
+ "last_seen": "2026-12-04T08:27:11Z",
+ "last_change": "2026-12-04T08:14:27Z",
  "history": [
   {
-   "ts": "2026-11-20T08:51:29Z",
+   "ts": "2026-12-02T09:33:16Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "STADE COLONEL BOUTET, 59 RUE DU RESSORT, TERRAIN ECUREUILS FRANC ROSIER, 63100 CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "F.C. AUBIEROIS 2",
+     "away": "ECUREUILS FRANC ROSIER 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. AUBIEROIS 3",
+     "away": "ESP. CEYRATOISE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "ECUREUILS FRANC ROSIER 3",
+     "away": "U. J. CLERMONTOISE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "ECUREUILS FRANC ROSIER 2",
+     "away": "ESP. CEYRATOISE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. AUBIEROIS 3",
+     "away": "U. J. CLERMONTOISE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. AUBIEROIS 2",
+     "away": "ECUREUILS FRANC ROSIER 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-04T08:14:27Z",
    "start": "2026-11-14T10:00",
    "lieu": "STADE CAMILLE LECLANCHÉ N°2, 9 RUE LOUISE MICHEL, TERRAIN ANNEXE FOOT / RUGBY, 63000 CLERMONT FERRAND",
    "matchs": [
@@ -113,49 +156,6 @@
      "away": "U. J. CLERMONTOISE 1",
      "hs": 0,
      "as": 10
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-01T07:27:06Z",
-   "start": "2026-12-05T10:00",
-   "lieu": "STADE COLONEL BOUTET, 59 RUE DU RESSORT, TERRAIN ECUREUILS FRANC ROSIER, 63100 CLERMONT FERRAND",
-   "matchs": [
-    {
-     "home": "F.C. AUBIEROIS 2",
-     "away": "ECUREUILS FRANC ROSIER 2",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "home": "F.C. AUBIEROIS 3",
-     "away": "ESP. CEYRATOISE 2",
-     "hs": 2,
-     "as": 4
-    },
-    {
-     "home": "ECUREUILS FRANC ROSIER 3",
-     "away": "U. J. CLERMONTOISE 1",
-     "hs": 0,
-     "as": 10
-    },
-    {
-     "home": "ECUREUILS FRANC ROSIER 2",
-     "away": "ESP. CEYRATOISE 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. AUBIEROIS 3",
-     "away": "U. J. CLERMONTOISE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. AUBIEROIS 2",
-     "away": "ECUREUILS FRANC ROSIER 3",
-     "hs": null,
-     "as": null
     }
    ]
   }

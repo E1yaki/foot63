@@ -6,10 +6,10 @@
  "phase_label": "Phase 2",
  "poule": "5",
  "poule_label": "Poule 5",
- "start": "2026-12-05T10:00",
+ "start": "2026-11-14T09:00",
  "heure_connue": true,
- "lieu": "STADE MUNICIPAL,  RUE DE LA GANNE, 63210 OLBY",
- "organisateur": "DOMES SANCY FOOT",
+ "lieu": "STADE DE L' ESPÉRANCE ST JACQUES, AVENUE LEON BLUM, 63000 CLERMONT FERRAND",
+ "organisateur": "A. S. CLERMONT SAINT JACQUES FOOT",
  "equipes": [
   "A. S. CLERMONT SAINT JACQUES FOOT 1",
   "DOMES SANCY FOOT 2",
@@ -19,14 +19,32 @@
   "U.S. LES MARTRES DE VEYRE 1"
  ],
  "logos": {
+  "A. S. CLERMONT SAINT JACQUES FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC525985.jpg",
   "ESP. CEYRATOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC529030.jpg",
   "F.C. AUBIEROIS 1": "https://cdn-transverse.azureedge.net/phlogos/BC533145.jpg",
   "F.C. CHAMALIERES 1": "https://cdn-transverse.azureedge.net/phlogos/BC520923.jpg",
   "U.S. LES MARTRES DE VEYRE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506520.jpg",
-  "A. S. CLERMONT SAINT JACQUES FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC525985.jpg",
   "DOMES SANCY FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC563697.jpg"
  },
  "matchs": [
+  {
+   "home": "DOMES SANCY FOOT 2",
+   "away": "ESP. CEYRATOISE 1",
+   "hs": 1,
+   "as": 8
+  },
+  {
+   "home": "F.C. CHAMALIERES 1",
+   "away": "F.C. AUBIEROIS 1",
+   "hs": 2,
+   "as": 0
+  },
+  {
+   "home": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+   "away": "U.S. LES MARTRES DE VEYRE 1",
+   "hs": 1,
+   "as": 3
+  },
   {
    "home": "DOMES SANCY FOOT 2",
    "away": "F.C. CHAMALIERES 1",
@@ -44,24 +62,6 @@
    "away": "U.S. LES MARTRES DE VEYRE 1",
    "hs": 0,
    "as": 0
-  },
-  {
-   "home": "F.C. CHAMALIERES 1",
-   "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "ESP. CEYRATOISE 1",
-   "away": "U.S. LES MARTRES DE VEYRE 1",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "DOMES SANCY FOOT 2",
-   "away": "F.C. AUBIEROIS 1",
-   "hs": null,
-   "as": null
   }
  ],
  "score_illisible": false,
@@ -69,118 +69,32 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-12-02T08:00:57Z",
- "last_change": "2026-12-01T07:27:06Z",
+ "first_seen": "2026-12-02T09:33:16Z",
+ "last_seen": "2026-12-04T08:27:11Z",
+ "last_change": "2026-12-04T08:14:27Z",
  "history": [
   {
-   "ts": "2026-11-20T08:51:29Z",
-   "start": "2026-11-14T09:00",
-   "lieu": "STADE DE L' ESPÉRANCE ST JACQUES, AVENUE LEON BLUM, 63000 CLERMONT FERRAND",
-   "matchs": [
-    {
-     "home": "DOMES SANCY FOOT 2",
-     "away": "ESP. CEYRATOISE 1",
-     "hs": 1,
-     "as": 8
-    },
-    {
-     "home": "F.C. CHAMALIERES 1",
-     "away": "F.C. AUBIEROIS 1",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-     "away": "U.S. LES MARTRES DE VEYRE 1",
-     "hs": 1,
-     "as": 3
-    },
-    {
-     "home": "DOMES SANCY FOOT 2",
-     "away": "F.C. CHAMALIERES 1",
-     "hs": 1,
-     "as": 3
-    },
-    {
-     "home": "ESP. CEYRATOISE 1",
-     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-     "hs": 3,
-     "as": 4
-    },
-    {
-     "home": "F.C. AUBIEROIS 1",
-     "away": "U.S. LES MARTRES DE VEYRE 1",
-     "hs": 0,
-     "as": 1
-    }
-   ]
-  },
-  {
-   "ts": "2026-11-21T15:01:49Z",
-   "start": "2026-11-14T09:00",
-   "lieu": "STADE DE L' ESPÉRANCE ST JACQUES, AVENUE LEON BLUM, 63000 CLERMONT FERRAND",
-   "matchs": [
-    {
-     "home": "DOMES SANCY FOOT 2",
-     "away": "ESP. CEYRATOISE 1",
-     "hs": 1,
-     "as": 8
-    },
-    {
-     "home": "F.C. CHAMALIERES 1",
-     "away": "F.C. AUBIEROIS 1",
-     "hs": 2,
-     "as": 0
-    },
-    {
-     "home": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-     "away": "U.S. LES MARTRES DE VEYRE 1",
-     "hs": 1,
-     "as": 3
-    },
-    {
-     "home": "DOMES SANCY FOOT 2",
-     "away": "F.C. CHAMALIERES 1",
-     "hs": 1,
-     "as": 3
-    },
-    {
-     "home": "ESP. CEYRATOISE 1",
-     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-     "hs": 3,
-     "as": 4
-    },
-    {
-     "home": "F.C. AUBIEROIS 1",
-     "away": "U.S. LES MARTRES DE VEYRE 1",
-     "hs": 0,
-     "as": 0
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-01T07:27:06Z",
+   "ts": "2026-12-02T09:33:16Z",
    "start": "2026-12-05T10:00",
    "lieu": "STADE MUNICIPAL,  RUE DE LA GANNE, 63210 OLBY",
    "matchs": [
     {
      "home": "DOMES SANCY FOOT 2",
      "away": "F.C. CHAMALIERES 1",
-     "hs": 1,
-     "as": 3
+     "hs": null,
+     "as": null
     },
     {
      "home": "ESP. CEYRATOISE 1",
      "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-     "hs": 3,
-     "as": 4
+     "hs": null,
+     "as": null
     },
     {
      "home": "F.C. AUBIEROIS 1",
      "away": "U.S. LES MARTRES DE VEYRE 1",
-     "hs": 0,
-     "as": 0
+     "hs": null,
+     "as": null
     },
     {
      "home": "F.C. CHAMALIERES 1",
@@ -199,6 +113,49 @@
      "away": "F.C. AUBIEROIS 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-04T08:14:27Z",
+   "start": "2026-11-14T09:00",
+   "lieu": "STADE DE L' ESPÉRANCE ST JACQUES, AVENUE LEON BLUM, 63000 CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "DOMES SANCY FOOT 2",
+     "away": "ESP. CEYRATOISE 1",
+     "hs": 1,
+     "as": 8
+    },
+    {
+     "home": "F.C. CHAMALIERES 1",
+     "away": "F.C. AUBIEROIS 1",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "away": "U.S. LES MARTRES DE VEYRE 1",
+     "hs": 1,
+     "as": 3
+    },
+    {
+     "home": "DOMES SANCY FOOT 2",
+     "away": "F.C. CHAMALIERES 1",
+     "hs": 1,
+     "as": 3
+    },
+    {
+     "home": "ESP. CEYRATOISE 1",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+     "hs": 3,
+     "as": 4
+    },
+    {
+     "home": "F.C. AUBIEROIS 1",
+     "away": "U.S. LES MARTRES DE VEYRE 1",
+     "hs": 0,
+     "as": 0
     }
    ]
   }

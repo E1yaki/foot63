@@ -6,22 +6,24 @@
  "phase_label": "Phase 2",
  "poule": "2",
  "poule_label": "POULE B",
- "start": "2026-12-05T14:00",
+ "start": "2026-12-05T15:00",
  "heure_connue": true,
- "lieu": "STADE DENIS SUGERES, LE GRAND MEZE, BESSE ET ST ANASTAISE",
+ "lieu": "STADE LÉON BAGET, CHEMIN DES VORTILLES, PONT DU CHATEAU",
  "organisateur": "",
  "equipes": [
-  "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
-  "PERIGNAT F.C. 1"
+  "C.S. PONT DU CHATEAU 3",
+  "F.C. CHAMALIERES 2"
  ],
  "logos": {
   "AM. LAIQ. S. DE BESSE EGLISENEUVE 1": "https://cdn-transverse.azureedge.net/phlogos/BC529900.jpg",
-  "PERIGNAT F.C. 1": "https://cdn-transverse.azureedge.net/phlogos/BC546837.jpg"
+  "PERIGNAT F.C. 1": "https://cdn-transverse.azureedge.net/phlogos/BC546837.jpg",
+  "C.S. PONT DU CHATEAU 3": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg",
+  "F.C. CHAMALIERES 2": "https://cdn-transverse.azureedge.net/phlogos/BC520923.jpg"
  },
  "matchs": [
   {
-   "home": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
-   "away": "PERIGNAT F.C. 1",
+   "home": "C.S. PONT DU CHATEAU 3",
+   "away": "F.C. CHAMALIERES 2",
    "hs": null,
    "as": null
   }
@@ -31,8 +33,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-02T08:00:57Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-04T08:27:11Z",
+ "last_change": "2026-12-04T08:03:26Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -42,6 +44,19 @@
     {
      "home": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
      "away": "PERIGNAT F.C. 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-04T08:03:26Z",
+   "start": "2026-12-05T15:00",
+   "lieu": "STADE LÉON BAGET, CHEMIN DES VORTILLES, PONT DU CHATEAU",
+   "matchs": [
+    {
+     "home": "C.S. PONT DU CHATEAU 3",
+     "away": "F.C. CHAMALIERES 2",
      "hs": null,
      "as": null
     }

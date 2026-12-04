@@ -19,11 +19,11 @@
   "U.S. VIC LE COMTE 1"
  ],
  "logos": {
-  "C.S. PONT DU CHATEAU 1": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg",
-  "E.S. ST GERMINOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC516806.jpg",
   "F.C. PLAUZAT-CHAMPEIX 1": "https://cdn-transverse.azureedge.net/phlogos/BC529886.jpg",
   "LEMPDES SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC518527.jpg",
+  "C.S. PONT DU CHATEAU 1": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg",
   "U.S. VIC LE COMTE 1": "https://cdn-transverse.azureedge.net/phlogos/BC506559.jpg",
+  "E.S. ST GERMINOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC516806.jpg",
   "U.S. LES MARTRES DE VEYRE 2": "https://cdn-transverse.azureedge.net/phlogos/BC506520.jpg"
  },
  "matchs": [
@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-11-30T19:06:02Z",
- "last_change": "2026-11-21T16:28:02Z",
+ "first_seen": "2026-12-04T08:14:27Z",
+ "last_seen": "2026-12-04T08:27:11Z",
+ "last_change": "2026-12-04T08:14:27Z",
  "history": [
   {
-   "ts": "2026-11-20T08:51:29Z",
-   "start": "2026-11-21T10:00",
-   "lieu": "STADE MUNICIPAL, CHEMIN DE COUDES, 63730 PLAUZAT",
-   "matchs": [
-    {
-     "home": "U.S. VIC LE COMTE 1",
-     "away": "E.S. ST GERMINOISE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. LES MARTRES DE VEYRE 2",
-     "away": "LEMPDES SP. 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "C.S. PONT DU CHATEAU 1",
-     "away": "F.C. PLAUZAT-CHAMPEIX 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. LES MARTRES DE VEYRE 2",
-     "away": "E.S. ST GERMINOISE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. VIC LE COMTE 1",
-     "away": "F.C. PLAUZAT-CHAMPEIX 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "C.S. PONT DU CHATEAU 1",
-     "away": "LEMPDES SP. 1",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-11-21T16:28:02Z",
+   "ts": "2026-12-04T08:14:27Z",
    "start": "2026-11-21T10:00",
    "lieu": "STADE MUNICIPAL, CHEMIN DE COUDES, 63730 PLAUZAT",
    "matchs": [

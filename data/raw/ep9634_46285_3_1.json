@@ -19,12 +19,12 @@
   "U.S. BEAUMONTOISE 2"
  ],
  "logos": {
-  "A.S. ROMAGNAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC516330.jpg",
   "F. C. CLERMONT METROPOLE 1": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
+  "A.S. ROMAGNAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC516330.jpg",
   "U.S. BEAUMONTOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC508949.jpg",
-  "A.S. ROMAGNAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC516330.jpg",
+  "U.S. BEAUMONTOISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC508949.jpg",
   "F. C. CLERMONT METROPOLE 2": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
-  "U.S. BEAUMONTOISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC508949.jpg"
+  "A.S. ROMAGNAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC516330.jpg"
  },
  "matchs": [
   {
@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-11-30T19:06:02Z",
- "last_change": "2026-11-30T11:18:01Z",
+ "first_seen": "2026-12-04T08:14:27Z",
+ "last_seen": "2026-12-04T08:27:11Z",
+ "last_change": "2026-12-04T08:14:27Z",
  "history": [
   {
-   "ts": "2026-11-20T08:51:29Z",
-   "start": "2026-11-28T10:00",
-   "lieu": "STADE MICHEL BRUN 2, Avenue des Pérouses, 63540 ROMAGNAT",
-   "matchs": [
-    {
-     "home": "A.S. ROMAGNAT 1",
-     "away": "F. C. CLERMONT METROPOLE 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "A.S. ROMAGNAT 2",
-     "away": "U.S. BEAUMONTOISE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. BEAUMONTOISE 2",
-     "away": "F. C. CLERMONT METROPOLE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "A.S. ROMAGNAT 1",
-     "away": "A.S. ROMAGNAT 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. BEAUMONTOISE 1",
-     "away": "U.S. BEAUMONTOISE 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F. C. CLERMONT METROPOLE 1",
-     "away": "F. C. CLERMONT METROPOLE 2",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-11-30T11:18:01Z",
+   "ts": "2026-12-04T08:14:27Z",
    "start": "2026-11-28T10:00",
    "lieu": "STADE MICHEL BRUN 2, Avenue des Pérouses, 63540 ROMAGNAT",
    "matchs": [

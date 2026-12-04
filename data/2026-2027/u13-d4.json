@@ -559,7 +559,7 @@
        "last_change": "2026-11-28T14:46:02Z"
       },
       {
-       "id": "cup460676_2_2_5_2",
+       "id": "cup460676_2_2_5_1",
        "start": "2026-12-05T14:00",
        "lieu": "STADE DENIS SUGERES, LE GRAND MEZE, BESSE ET ST ANASTAISE",
        "organisateur": "",
@@ -576,7 +576,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-04T08:03:26Z"
       },
       {
        "id": "cup460676_2_2_5_3",
@@ -599,9 +599,9 @@
        "last_change": "2026-11-19T16:22:06Z"
       },
       {
-       "id": "cup460676_2_2_5_1",
-       "start": "2026-12-05T16:00",
-       "lieu": "",
+       "id": "cup460676_2_2_5_2",
+       "start": "2026-12-05T15:00",
+       "lieu": "STADE LÉON BAGET, CHEMIN DES VORTILLES, PONT DU CHATEAU",
        "organisateur": "",
        "equipes": [
         "C.S. PONT DU CHATEAU 3",
@@ -616,7 +616,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-04T08:03:26Z"
       },
       {
        "id": "cup460676_2_2_3_3",
@@ -1247,5 +1247,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-28T17:11:01Z"
+ "updated_at": "2026-12-04T08:03:26Z"
 }

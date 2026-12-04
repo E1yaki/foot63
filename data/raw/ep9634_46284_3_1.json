@@ -19,12 +19,12 @@
   "DUROLLE FOOT 2"
  ],
  "logos": {
-  "A.S. JOB 1": "https://cdn-transverse.azureedge.net/phlogos/BC534731.jpg",
   "DUROLLE FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC580467.jpg",
-  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg",
+  "A.S. JOB 1": "https://cdn-transverse.azureedge.net/phlogos/BC534731.jpg",
+  "DUROLLE FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC580467.jpg",
   "A.S. JOB 2": "https://cdn-transverse.azureedge.net/phlogos/BC534731.jpg",
-  "C.S. PONT DE DORE 2": "https://cdn-transverse.azureedge.net/phlogos/BC526934.jpg",
-  "DUROLLE FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC580467.jpg"
+  "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2": "https://cdn-transverse.azureedge.net/phlogos/BC564515.jpg",
+  "C.S. PONT DE DORE 2": "https://cdn-transverse.azureedge.net/phlogos/BC526934.jpg"
  },
  "matchs": [
   {
@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-11-30T19:06:02Z",
- "last_change": "2026-11-30T16:44:05Z",
+ "first_seen": "2026-12-04T08:14:27Z",
+ "last_seen": "2026-12-04T08:27:11Z",
+ "last_change": "2026-12-04T08:14:27Z",
  "history": [
   {
-   "ts": "2026-11-20T08:51:29Z",
-   "start": "2026-11-28T10:00",
-   "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, 63480 VERTOLAYE",
-   "matchs": [
-    {
-     "home": "DUROLLE FOOT 1",
-     "away": "C.S. PONT DE DORE 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "DUROLLE FOOT 2",
-     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "A.S. JOB 1",
-     "away": "A.S. JOB 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "DUROLLE FOOT 1",
-     "away": "DUROLLE FOOT 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
-     "away": "A.S. JOB 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "A.S. JOB 2",
-     "away": "C.S. PONT DE DORE 2",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-11-30T16:44:05Z",
+   "ts": "2026-12-04T08:14:27Z",
    "start": "2026-11-28T10:00",
    "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, 63480 VERTOLAYE",
    "matchs": [

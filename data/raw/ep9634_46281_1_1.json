@@ -6,10 +6,10 @@
  "phase_label": "Phase 2",
  "poule": "7",
  "poule_label": "Poule 7",
- "start": "2026-12-05T10:00",
+ "start": "2026-11-14T10:00",
  "heure_connue": true,
- "lieu": "STADE DE LA VOUÉE 2, BOULEVARD DESAIX, TERRAIN ANNEXE, 63140 CHATEL GUYON",
- "organisateur": "F.C. CHATEL GUYON",
+ "lieu": "COMPLEXE SPORTIF CLAUDE WOLFF, LE COLOMBIER, VOIE ROMAINE, 63400 CHAMALIERES",
+ "organisateur": "F.C. CHAMALIERES",
  "equipes": [
   "A.S.  MONTFERRANDAISE 2",
   "CLERMONT ACADEMY 1",
@@ -29,39 +29,27 @@
  "matchs": [
   {
    "home": "F.C. RIOMOIS 1",
-   "away": "CLERMONT ACADEMY 1",
-   "hs": null,
-   "as": null
+   "away": "A.S.  MONTFERRANDAISE 2",
+   "hs": 2,
+   "as": 3
+  },
+  {
+   "home": "F.C. CHAMALIERES 2",
+   "away": "CLERMONT FOOT 63 1",
+   "hs": 0,
+   "as": 6
   },
   {
    "home": "A.S.  MONTFERRANDAISE 2",
    "away": "F.C. CHAMALIERES 2",
-   "hs": null,
-   "as": null
+   "hs": 6,
+   "as": 0
   },
   {
    "home": "F.C. CHATEL GUYON 1",
    "away": "CLERMONT FOOT 63 1",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "CLERMONT ACADEMY 1",
-   "away": "F.C. CHAMALIERES 2",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "A.S.  MONTFERRANDAISE 2",
-   "away": "CLERMONT FOOT 63 1",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "F.C. RIOMOIS 1",
-   "away": "F.C. CHATEL GUYON 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 8
   }
  ],
  "score_illisible": false,
@@ -69,55 +57,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-12-02T08:00:57Z",
- "last_change": "2026-12-01T07:27:06Z",
+ "first_seen": "2026-12-02T09:33:16Z",
+ "last_seen": "2026-12-04T08:27:11Z",
+ "last_change": "2026-12-04T08:14:27Z",
  "history": [
   {
-   "ts": "2026-11-20T08:51:29Z",
-   "start": "2026-11-14T10:00",
-   "lieu": "COMPLEXE SPORTIF CLAUDE WOLFF, LE COLOMBIER, VOIE ROMAINE, 63400 CHAMALIERES",
-   "matchs": [
-    {
-     "home": "F.C. RIOMOIS 1",
-     "away": "A.S.  MONTFERRANDAISE 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "CLERMONT ACADEMY 1",
-     "away": "F.C. CHATEL GUYON 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. CHAMALIERES 2",
-     "away": "CLERMONT FOOT 63 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. RIOMOIS 1",
-     "away": "CLERMONT ACADEMY 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "A.S.  MONTFERRANDAISE 2",
-     "away": "F.C. CHAMALIERES 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. CHATEL GUYON 1",
-     "away": "CLERMONT FOOT 63 1",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-01T07:27:06Z",
+   "ts": "2026-12-02T09:33:16Z",
    "start": "2026-12-05T10:00",
    "lieu": "STADE DE LA VOUÉE 2, BOULEVARD DESAIX, TERRAIN ANNEXE, 63140 CHATEL GUYON",
    "matchs": [
@@ -156,6 +101,37 @@
      "away": "F.C. CHATEL GUYON 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-04T08:14:27Z",
+   "start": "2026-11-14T10:00",
+   "lieu": "COMPLEXE SPORTIF CLAUDE WOLFF, LE COLOMBIER, VOIE ROMAINE, 63400 CHAMALIERES",
+   "matchs": [
+    {
+     "home": "F.C. RIOMOIS 1",
+     "away": "A.S.  MONTFERRANDAISE 2",
+     "hs": 2,
+     "as": 3
+    },
+    {
+     "home": "F.C. CHAMALIERES 2",
+     "away": "CLERMONT FOOT 63 1",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "home": "A.S.  MONTFERRANDAISE 2",
+     "away": "F.C. CHAMALIERES 2",
+     "hs": 6,
+     "as": 0
+    },
+    {
+     "home": "F.C. CHATEL GUYON 1",
+     "away": "CLERMONT FOOT 63 1",
+     "hs": 0,
+     "as": 8
     }
    ]
   }

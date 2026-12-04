@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-11-30T19:06:02Z",
- "last_change": "2026-11-22T12:21:30Z",
+ "first_seen": "2026-12-04T08:14:27Z",
+ "last_seen": "2026-12-04T08:27:11Z",
+ "last_change": "2026-12-04T08:14:27Z",
  "history": [
   {
-   "ts": "2026-11-20T08:51:29Z",
-   "start": "2026-11-21T10:00",
-   "lieu": "STADE DU CHAMP DE MARS 1, AVENUE VICTOR COHALION, 63160 BILLOM",
-   "matchs": [
-    {
-     "home": "S.C. BILLOMOIS 1",
-     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "C.S. PONT DU CHATEAU 2",
-     "away": "UNION SPORTIVE BASSIN MINIER 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "FOOTBALL CLUB PUY DE MUR 1",
-     "away": "U.S. ISSOIRE A. DU MAS 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "C.S. PONT DU CHATEAU 2",
-     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "S.C. BILLOMOIS 1",
-     "away": "U.S. ISSOIRE A. DU MAS 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "FOOTBALL CLUB PUY DE MUR 1",
-     "away": "UNION SPORTIVE BASSIN MINIER 1",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-11-22T12:21:30Z",
+   "ts": "2026-12-04T08:14:27Z",
    "start": "2026-11-21T10:00",
    "lieu": "STADE DU CHAMP DE MARS 1, AVENUE VICTOR COHALION, 63160 BILLOM",
    "matchs": [

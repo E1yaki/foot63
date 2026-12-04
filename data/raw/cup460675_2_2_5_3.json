@@ -8,7 +8,7 @@
  "poule_label": "POULE B",
  "start": "2026-12-05T14:00",
  "heure_connue": true,
- "lieu": "STADE MUNICIPAL 1, 88 AV DU DOCTEUR EUGENE CHASSAING, AMBERT",
+ "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, VERTOLAYE",
  "organisateur": "",
  "equipes": [
   "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
@@ -31,13 +31,26 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-02T08:00:57Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-04T08:27:11Z",
+ "last_change": "2026-12-03T12:41:33Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
    "start": "2026-12-05T14:00",
    "lieu": "STADE MUNICIPAL 1, 88 AV DU DOCTEUR EUGENE CHASSAING, AMBERT",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "away": "E.S. ST GERMINOISE 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-03T12:41:33Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, VERTOLAYE",
    "matchs": [
     {
      "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",

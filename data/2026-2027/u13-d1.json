@@ -1057,9 +1057,9 @@
        "last_change": "2026-11-19T16:22:06Z"
       },
       {
-       "id": "cup460673_2_1_5_2",
+       "id": "cup460673_2_1_5_3",
        "start": "2026-12-05T14:00",
-       "lieu": "STADE DE LA GRAVIÈRE, CHEMIN DE LA GRAVIERE, MARSAC EN LIVRADOIS",
+       "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, VERTOLAYE",
        "organisateur": "",
        "equipes": [
         "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
@@ -1074,10 +1074,10 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-03T12:41:33Z"
       },
       {
-       "id": "cup460673_2_1_5_3",
+       "id": "cup460673_2_1_5_2",
        "start": "2026-12-05T16:00",
        "lieu": "STADE LOUIS JOUHET, TERRAIN HONNEUR ALLEE DES MARRONNIERS, ST SATURNIN",
        "organisateur": "",
@@ -1094,7 +1094,27 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-03T12:41:33Z"
+      },
+      {
+       "id": "cup460673_2_1_3_2",
+       "start": "2026-12-09T16:00",
+       "lieu": "STADE ANDRÉ BOSTE 1, 128 ROUTE D'AMBERT, VIC LE COMTE",
+       "organisateur": "",
+       "equipes": [
+        "U.S. ISSOIRE A. DU MAS 1",
+        "U.S. VIC LE COMTE 1"
+       ],
+       "matchs": [
+        {
+         "home": "U.S. VIC LE COMTE 1",
+         "away": "U.S. ISSOIRE A. DU MAS 1",
+         "hs": null,
+         "as": null
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-02T11:20:55Z"
       },
       {
        "id": "cup460673_2_1_2_1",
@@ -1135,26 +1155,6 @@
        ],
        "heure_connue": true,
        "last_change": "2026-11-19T16:22:06Z"
-      },
-      {
-       "id": "cup460673_2_1_3_2",
-       "start": "2026-12-19T14:00",
-       "lieu": "STADE ANDRÉ BOSTE 1, 128 ROUTE D'AMBERT, VIC LE COMTE",
-       "organisateur": "",
-       "equipes": [
-        "U.S. ISSOIRE A. DU MAS 1",
-        "U.S. VIC LE COMTE 1"
-       ],
-       "matchs": [
-        {
-         "home": "U.S. VIC LE COMTE 1",
-         "away": "U.S. ISSOIRE A. DU MAS 1",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-11-23T15:42:16Z"
       }
      ]
     },
@@ -1701,6 +1701,26 @@
        "last_change": "2026-11-28T14:46:02Z"
       },
       {
+       "id": "cup460673_2_3_5_2",
+       "start": "2026-12-05T13:30",
+       "lieu": "STADE LÉON BAGET, CHEMIN DES VORTILLES, PONT DU CHATEAU",
+       "organisateur": "",
+       "equipes": [
+        "C.S. PONT DU CHATEAU 1",
+        "F.C. RIOMOIS 1"
+       ],
+       "matchs": [
+        {
+         "home": "C.S. PONT DU CHATEAU 1",
+         "away": "F.C. RIOMOIS 1",
+         "hs": null,
+         "as": null
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-04T08:03:26Z"
+      },
+      {
        "id": "cup460673_2_3_5_1",
        "start": "2026-12-05T14:00",
        "lieu": "STADE DE L' ESPÉRANCE ST JACQUES, AVENUE LEON BLUM, CLERMONT FERRAND",
@@ -1713,26 +1733,6 @@
         {
          "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
          "away": "ECUREUILS FRANC ROSIER 1",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
-      },
-      {
-       "id": "cup460673_2_3_5_2",
-       "start": "2026-12-05T14:00",
-       "lieu": "STADE LÉON BAGET, CHEMIN DES VORTILLES, PONT DU CHATEAU",
-       "organisateur": "",
-       "equipes": [
-        "C.S. PONT DU CHATEAU 1",
-        "F.C. RIOMOIS 1"
-       ],
-       "matchs": [
-        {
-         "home": "C.S. PONT DU CHATEAU 1",
-         "away": "F.C. RIOMOIS 1",
          "hs": null,
          "as": null
         }
@@ -1765,5 +1765,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-30T15:16:30Z"
+ "updated_at": "2026-12-04T08:03:26Z"
 }

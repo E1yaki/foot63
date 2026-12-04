@@ -1576,6 +1576,7 @@ def with_club_logos(equipes: list[str], logos: dict[str, str]) -> dict[str, str]
     return out
 
 
+RESET_EPREUVE_PHASE2 = False   # --epreuve-reset
 PHASE1_ONCE = False   # --epreuve-phase1 : relit la phase 1 U10-U11 une seule fois (reconstruction)
 
 
@@ -1997,11 +1998,17 @@ def epreuves_get(session: requests.Session, url: str) -> dict:
             raise RuntimeError(f"{direct_err} / navigateur : {str(e)[:100]}")
 
 
-def epreuves_months(today: datetime, back: int = 1, ahead: int = 2) -> list[str]:
+def epreuves_months(today: datetime, start: tuple[int, int] = (2026, 11), ahead: int = 1) -> list[str]:
+    """Mois à lire : du mois de départ (début de la phase 2 : novembre 2026) jusqu'au mois suivant le mois en cours.
+    Les plateaux passés doivent être relus, pas seulement ceux du mois en cours."""
     out = []
-    for k in range(-back, ahead + 1):
-        mm = today.month + k
-        out.append(f"{today.year + (mm - 1) // 12}{(mm - 1) % 12 + 1:02d}")
+    y, m = start
+    fin = today.year * 12 + (today.month - 1) + ahead
+    while y * 12 + (m - 1) <= fin:
+        out.append(f"{y}{m:02d}")
+        m += 1
+        if m > 12:
+            y, m = y + 1, 1
     return out
 
 
@@ -2036,9 +2043,12 @@ def u10_targets() -> dict[str, str]:
 
 
 def sync_epreuves_category(session: requests.Session, cat: dict, ts: str, phase1: bool = False) -> list[dict]:
-    """Lit l'épreuve U10-U11 sur epreuves.fff.fr. La phase 1 est figée : on ne la relit pas (sauf avec phase1=True,
-    une seule fois, pour la reconstruire). La phase 2 est répartie en U11 Élite / U11 Géo d'après la phase 1.
-    Les plateaux déjà archivés ne sont jamais effacés par une lecture partielle (les mois lus ne couvrent pas tout)."""
+    """Lit l'épreuve U10-U11 sur epreuves.fff.fr.
+    - Un plateau est identifié par sa poule, sa journée, sa date, son terrain et ses équipes (pas par le numéro de site,
+      qui peut varier d'un club à l'autre).
+    - Le détail d'un plateau n'est enregistré que s'il correspond bien au plateau demandé (même poule, journée, site,
+      mêmes équipes). Sinon, rien n'est écrit : on ne garde jamais des scores d'un autre match.
+    - La phase 1 est figée (sauf phase1=True). Un plateau archivé n'est jamais effacé par une lecture incomplète."""
     from concurrent.futures import ThreadPoolExecutor
     ep = cat["epreuve"]
     if RAW.exists():   # ancien site : plateaux d'animation de cette catégorie
@@ -2047,32 +2057,31 @@ def sync_epreuves_category(session: requests.Session, cat: dict, ts: str, phase1
                 r = json.loads(f.read_text(encoding="utf-8"))
                 if r.get("cat") == cat["id"]:
                     f.unlink()
+    if RESET_EPREUVE_PHASE2 and RAW.exists():   # --epreuve-reset : efface la phase 2 archivée (la phase 1 reste)
+        for f in RAW.glob(f"ep{ep}_*.json"):
+            if json.loads(f.read_text(encoding="utf-8")).get("phase") != 1:
+                f.unlink()
+        print("  phase 2 U10-U11 remise à zéro", flush=True)
     print(f"  {cat['label']} : lecture de l'épreuve {ep} sur epreuves.fff.fr"
           f"{' (phase 1 incluse)' if phase1 else ' (phase 1 figée, non relue)'}…", flush=True)
     clubs = [c["clNo"] for c in epreuves_get(session, f"{EPREUVES_BASE}/clubs").get("member", []) if c.get("clNo")]
-    mois_list = epreuves_months(paris_now(), back=4 if phase1 else 0, ahead=1)   # régulier : mois en cours et suivant
+    mois_list = epreuves_months(paris_now(), start=(2026, 9) if phase1 else (2026, 11), ahead=1)
     jobs = [(mois, cl) for mois in mois_list for cl in clubs]
-    sites: dict[tuple, dict] = {}
-    echecs = 0
 
     def lire(job):
         mois, cl = job
-        time.sleep(0.3)   # pause entre requêtes
+        time.sleep(0.3)
         try:
             return job, epreuves_get(session, f"{EPREUVES_BASE}/club/{cl}/epreuve/{ep}/sites?mois={mois}")
         except Exception as e:
             print(f"  ! {mois} club {cl} : {str(e)[:120]}", file=sys.stderr)
             return job, None
 
-    # lecture en parallèle, peu de requêtes à la fois. En cas d'échecs, on continue avec ce qui a été lu :
-    # on n'efface jamais un plateau archivé à cause d'une lecture incomplète.
     lus: dict[tuple, dict] = {}
-    with ThreadPoolExecutor(max_workers=1) as pool:   # un seul à la fois : le navigateur de secours est séquentiel
+    with ThreadPoolExecutor(max_workers=1) as pool:
         for job, res in pool.map(lire, jobs):
-            if res is None:
-                continue
-            lus[job] = res
-    # nouvel essai, plus lent, pour les lectures échouées (le site répond parfois 503 quelques minutes)
+            if res is not None:
+                lus[job] = res
     manquants = [j for j in jobs if j not in lus]
     if manquants:
         print(f"    {len(manquants)} lecture(s) à refaire après une pause…", flush=True)
@@ -2083,51 +2092,78 @@ def sync_epreuves_category(session: requests.Session, cat: dict, ts: str, phase1
                 lus[job] = res
     echecs = len(jobs) - len(lus)
     complet = echecs == 0
-    for res in lus.values():
-        for s_ in res.get("epreuve", {}).get("sites", []):
-            sites.setdefault((s_["poNo"], s_["joNo"], s_["siNo"]), s_)
-    print(f"    {len(jobs) - echecs}/{len(jobs)} lectures réussies, {len(sites)} plateau(x) trouvé(s)", flush=True)
+    print(f"    {len(jobs) - echecs}/{len(jobs)} lectures réussies", flush=True)
     if not complet:
         print("  ! lecture incomplète : les plateaux absents ne sont pas supprimés", file=sys.stderr)
-    if echecs > len(jobs) // 2:
-        print("  ! epreuves.fff.fr répond mal : lecture partielle, les plateaux déjà archivés sont conservés", file=sys.stderr)
+
+    # identité d'un plateau : poule, journée, date, terrain, équipes ; on garde les numéros de site vus par chaque club
+    plateaux: dict[tuple, dict] = {}
+    for (mois, cl), res in lus.items():
+        for s_ in res.get("epreuve", {}).get("sites", []):
+            if s_.get("isCancelled") or not s_.get("equipes"):
+                continue
+            noms = tuple(sorted(epreuve_team_name(e) for e in s_["equipes"]))
+            ident = (s_["poNo"], s_["joNo"], s_["date"][:16], (s_.get("terrain") or {}).get("nom"), noms)
+            entree = plateaux.setdefault(ident, {"site": s_, "vues": set(), "noms": set(noms)})
+            club0 = next((e["club"]["clNo"] for e in s_["equipes"] if e.get("club")), cl)
+            entree["vues"].add((s_["siNo"], club0))
 
     dates_po: dict[int, dict[int, str]] = {}
-    for (po, jo, _si), s_ in sites.items():
+    for ident in plateaux:
+        po, jo, date = ident[0], ident[1], ident[2]
         dates_po.setdefault(po, {})
-        dates_po[po][jo] = min(dates_po[po].get(jo, s_["date"]), s_["date"])
+        dates_po[po][jo] = min(dates_po[po].get(jo, date), date)
     jrang = {po: {jo: i + 1 for i, (jo, _) in enumerate(sorted(v.items(), key=lambda kv: kv[1]))} for po, v in dates_po.items()}
+
+    def phase_de(site: dict) -> int:
+        m = re.search(r"\d+", str(site.get("phLib") or site.get("phNo") or ""))
+        return int(m.group()) if m else 1
+
     todo = []
-    for (po, jo, si), s_ in sites.items():
-        if s_.get("isCancelled") or not s_.get("equipes"):
-            continue
-        phase = int(re.search(r"\d+", s_.get("phLib") or "1").group()) if re.search(r"\d+", s_.get("phLib") or "") else 1
+    vues: dict[str, int] = {}
+    for ident, e in plateaux.items():
+        phase = phase_de(e["site"])
+        vues[f"{e['site'].get('phLib')}|{phase}"] = vues.get(f"{e['site'].get('phLib')}|{phase}", 0) + 1
         if phase == 1 and not phase1:
             continue                                   # phase 1 figée
-        todo.append((po, jo, si, s_, phase))
-    changes: list[dict] = []
-    produits: set[str] = set()
+        todo.append((ident, e, phase))
+    print(f"    plateaux trouvés : {len(plateaux)} | à détailler : {len(todo)} | phases vues (libellé|numéro) : {vues}", flush=True)
 
     def detail(item):
-        po, jo, si, s_, phase = item
-        club0 = next((e["club"]["clNo"] for e in s_["equipes"] if e.get("club")), None)
-        return item, epreuves_get(session, f"{EPREUVES_BASE}/club/{club0}/epreuve/{ep}/poule/{po}/journee/{jo}/site/{si}").get("site", {})
+        ident, e, phase = item
+        po, jo = ident[0], ident[1]
+        for si, club0 in sorted(e["vues"]):
+            try:
+                det = epreuves_get(session, f"{EPREUVES_BASE}/club/{club0}/epreuve/{ep}/poule/{po}/journee/{jo}/site/{si}").get("site", {})
+            except Exception:
+                continue
+            # contrôle : même poule, même journée, même numéro de site et même date que le plateau demandé
+            if (det.get("poNo") == po and det.get("joNo") == jo and det.get("siNo") == si
+                    and str(det.get("date", ""))[:16] == ident[2]):
+                return item, si, det
+        return item, None, None
 
     with ThreadPoolExecutor(max_workers=1) as pool:
         results = list(pool.map(lambda it: _safe(detail, it), todo))
+
+    changes: list[dict] = []
+    produits: set[str] = set()
     for res in results:
         if res is None:
             continue
-        (po, jo, si, s_, phase), det = res
-        eqs = s_["equipes"]
+        (ident, e, phase), si, det = res
+        if det is None:
+            print(f"  ! plateau {ident[0]}/{ident[1]} {ident[2]} : détail introuvable ou non concordant, rien écrit", file=sys.stderr)
+            continue
+        s_ = e["site"]
+        po, jo = ident[0], ident[1]
         matchs = [{"home": epreuve_team_name(m["equipe1"]), "away": epreuve_team_name(m["equipe2"]),
                    "hs": m.get("score1"), "as": m.get("score2")} for m in det.get("matchs", [])]
-        noms = sorted({epreuve_team_name(e) for e in eqs})
+        noms = sorted(e["noms"])
         pid = (lambda m: m.group() if m else str(po))(re.search(r"\d+", s_.get("poLib") or ""))
         if phase == 1:
             target = "u10-u11"
         else:
-            # phase 2 : les poules 1 à 8 forment la division Élite, les autres la division Géographique
             target = "u11-elite" if pid.isdigit() and int(pid) <= 8 else "u11-geo"
         t = s_.get("terrain") or {}
         lieu = ", ".join(x for x in [t.get("nom")] + list(t.get("adresse") or []) if x)
@@ -2136,16 +2172,17 @@ def sync_epreuves_category(session: requests.Session, cat: dict, ts: str, phase1
         rec = {
             "id": rid, "cat": target, "cat_label": None, "phase": phase, "phase_label": s_.get("phLib") or f"Phase {phase}",
             "poule": pid, "poule_label": (s_.get("poLib") or f"poule {po}").replace("poule", "Poule").strip(),
-            "start": s_["date"][:16], "heure_connue": True, "lieu": lieu, "organisateur": (s_.get("organisateur") or {}).get("clNom", ""),
+            "start": ident[2], "heure_connue": True, "lieu": lieu, "organisateur": (s_.get("organisateur") or {}).get("clNom", ""),
             "equipes": noms,
-            "logos": {epreuve_team_name(e): e["club"]["logo"] for e in eqs if e.get("club", {}).get("logo")},
+            "logos": {epreuve_team_name(x): x["club"]["logo"] for x in s_["equipes"] if x.get("club", {}).get("logo")},
             "matchs": matchs, "score_illisible": False, "score_incoherent": False, "glyph_fps": [], "mini": {}, "source": "epreuves",
         }
         merged, ch = merge(load_raw(rid), rec, ts)
         save_raw(merged)
         changes += ch
         report_plateau(merged, ch, None)
-    # nettoyage : plateaux de phase 2 rangés à tort en U10-U11 (ancienne version), et plateaux disparus de l'API
+
+    # nettoyage : plateaux de phase 2 rangés à tort en U10-U11, et plateaux disparus de l'API (lecture complète seulement)
     if RAW.exists():
         mois_pref = {f"{m[:4]}-{m[4:]}" for m in mois_list}
         for f in RAW.glob(f"ep{ep}_*.json"):
@@ -2708,13 +2745,15 @@ def main() -> None:
     g = sub.add_parser("glyphs"); g.add_argument("site_ids", nargs="*"); g.add_argument("--review", action="store_true", help="redemande les chiffres des plateaux incohérents (correction d'une erreur d'étiquetage)"); g.set_defaults(fn=cmd_glyphs)
     r = sub.add_parser("recon"); r.add_argument("--fal-id", default="9638"); r.set_defaults(fn=cmd_recon)
     sub.choices["sync"].add_argument("--epreuve-phase1", action="store_true", help="relire la phase 1 U10-U11 (une fois, pour reconstruire)")
+    sub.choices["sync"].add_argument("--epreuve-reset", action="store_true", help="effacer la phase 2 U10-U11 archivée avant de la relire")
     pr = sub.add_parser("probe"); pr.add_argument("--cp-no", type=int, required=True); pr.set_defaults(fn=cmd_probe)
     rep_ = sub.add_parser("recon-epreuve"); rep_.add_argument("--club", default="10554"); rep_.add_argument("--epreuve", default="9634"); rep_.set_defaults(fn=cmd_recon_epreuve)
     rc = sub.add_parser("recon-cup"); rc.add_argument("--cp-no", default="459205"); rc.set_defaults(fn=cmd_recon_cup)
     args = ap.parse_args()
     quarantine_corrupt_raw()
-    global PHASE1_ONCE
+    global PHASE1_ONCE, RESET_EPREUVE_PHASE2
     PHASE1_ONCE = bool(getattr(args, "epreuve_phase1", False))
+    RESET_EPREUVE_PHASE2 = bool(getattr(args, "epreuve_reset", False))
     if args.cmd in ("sync", "add", "discover", "glyphs"):
         print(f"[scrape.py {VERSION}] boucle asyncio déjà active au démarrage : {_loop_diag()} "
               f"(sans conséquence désormais : Chromium tourne dans un sous-processus séparé)", file=sys.stderr)

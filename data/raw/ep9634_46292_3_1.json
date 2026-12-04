@@ -67,55 +67,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-11-30T19:06:02Z",
- "last_change": "2026-11-30T11:18:01Z",
+ "first_seen": "2026-12-04T08:14:27Z",
+ "last_seen": "2026-12-04T08:27:11Z",
+ "last_change": "2026-12-04T08:14:27Z",
  "history": [
   {
-   "ts": "2026-11-20T08:51:29Z",
-   "start": "2026-11-28T10:00",
-   "lieu": "STADE JEAN JAURÈS 1, AVENUE DE L'AUZON, 63670 LE CENDRE",
-   "matchs": [
-    {
-     "home": "FOOTBALL CLUB PUY DE MUR 2",
-     "away": "LEMPDES SP. 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "FOOTBALL CLUB PUY DE MUR 3",
-     "away": "GROUPEMENT DE L'AUZON 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "GROUPEMENT DE L'AUZON 3",
-     "away": "LEMPDES SP. 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "FOOTBALL CLUB PUY DE MUR 2",
-     "away": "FOOTBALL CLUB PUY DE MUR 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "GROUPEMENT DE L'AUZON 2",
-     "away": "GROUPEMENT DE L'AUZON 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "LEMPDES SP. 2",
-     "away": "LEMPDES SP. 2",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-11-30T11:18:01Z",
+   "ts": "2026-12-04T08:14:27Z",
    "start": "2026-11-28T10:00",
    "lieu": "STADE JEAN JAURÈS 1, AVENUE DE L'AUZON, 63670 LE CENDRE",
    "matchs": [

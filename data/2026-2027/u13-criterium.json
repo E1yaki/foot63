@@ -343,26 +343,6 @@
        "last_change": "2026-11-28T15:04:21Z"
       },
       {
-       "id": "cup460829_2_1_5_1",
-       "start": "2026-12-05T14:00",
-       "lieu": "PARC DES SPORTS ANTONIN CHASTEL 2, TERRAIN B 115 AVENUE LEO LAGRANGE, THIERS",
-       "organisateur": "",
-       "equipes": [
-        "MOULINS YZEURE FOOT 03 AUVERGNE 1",
-        "S.A. THIERNOIS 1"
-       ],
-       "matchs": [
-        {
-         "home": "S.A. THIERNOIS 1",
-         "away": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
-      },
-      {
        "id": "cup460829_2_1_5_2",
        "start": "2026-12-05T14:00",
        "lieu": "STADE CAMILLE LECLANCHÉ N°2, TERRAIN ANNEXE FOOT / RUGBY 9 RUE LOUISE MICHEL, CLERMONT FERRAND",
@@ -381,26 +361,6 @@
        ],
        "heure_connue": true,
        "last_change": "2026-11-30T11:31:45Z"
-      },
-      {
-       "id": "cup460829_2_1_5_3",
-       "start": "2026-12-05T14:00",
-       "lieu": "STADE DES ÎLETS, RUE DES FAUCHEROUX, MONTLUCON",
-       "organisateur": "",
-       "equipes": [
-        "A.S. MONTFERRANDAISE 3",
-        "MONTLUCON FOOTBALL 1"
-       ],
-       "matchs": [
-        {
-         "home": "MONTLUCON FOOTBALL 1",
-         "away": "A.S. MONTFERRANDAISE 3",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-11-27T07:17:27Z"
       },
       {
        "id": "cup460829_2_1_5_4",
@@ -503,6 +463,46 @@
        "last_change": "2026-11-19T16:22:06Z"
       },
       {
+       "id": "cup460829_2_1_5_3",
+       "start": "2026-12-19T11:00",
+       "lieu": "STADE DES ÎLETS, RUE DES FAUCHEROUX, MONTLUCON",
+       "organisateur": "",
+       "equipes": [
+        "A.S. MONTFERRANDAISE 3",
+        "MONTLUCON FOOTBALL 1"
+       ],
+       "matchs": [
+        {
+         "home": "MONTLUCON FOOTBALL 1",
+         "away": "A.S. MONTFERRANDAISE 3",
+         "hs": null,
+         "as": null
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-03T12:41:33Z"
+      },
+      {
+       "id": "cup460829_2_1_5_1",
+       "start": "2026-12-19T14:00",
+       "lieu": "PARC DES SPORTS ANTONIN CHASTEL 2, TERRAIN B 115 AVENUE LEO LAGRANGE, THIERS",
+       "organisateur": "",
+       "equipes": [
+        "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+        "S.A. THIERNOIS 1"
+       ],
+       "matchs": [
+        {
+         "home": "S.A. THIERNOIS 1",
+         "away": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+         "hs": null,
+         "as": null
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-03T12:41:33Z"
+      },
+      {
        "id": "cup460829_2_1_7",
        "start": "2027-01-23T14:00",
        "lieu": "STADE GABRIEL MONTPIED 2, TERRAIN 2 ANNEXE RUE ROBERT LEMOY, CLERMONT FERRAND",
@@ -551,7 +551,7 @@
    ]
   }
  ],
- "updated_at": "2026-11-30T11:31:45Z",
+ "updated_at": "2026-12-03T12:41:33Z",
  "depts": {
   "CLERMONT FOOT 63 2": "63",
   "A.S. MONTFERRANDAISE 3": "63",

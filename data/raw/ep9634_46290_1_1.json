@@ -6,10 +6,10 @@
  "phase_label": "Phase 2",
  "poule": "16",
  "poule_label": "Poule 16",
- "start": "2026-12-05T10:00",
+ "start": "2026-11-14T10:00",
  "heure_connue": true,
- "lieu": "STADE COMMUNAL, ROUTE DE BILLOM, 63190 MOISSAT",
- "organisateur": "REV.AM.S. BEAUREGARD L'EVEQUE",
+ "lieu": "STADE MUNICIPAL 2, 8 ROUTE DE VICHY, TERRAIN ANNEXE, 63350 MARINGUES",
+ "organisateur": "U.S. MARINGUOISE",
  "equipes": [
   "F.C. LEZOUX 2",
   "REV.AM.S. BEAUREGARD L'EVEQUE 2",
@@ -29,6 +29,24 @@
  "matchs": [
   {
    "home": "S.A. THIERNOIS 2",
+   "away": "F.C. LEZOUX 2",
+   "hs": 2,
+   "as": 3
+  },
+  {
+   "home": "U.S. MARINGUOISE 2",
+   "away": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
+   "hs": 4,
+   "as": 1
+  },
+  {
+   "home": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
+   "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
+   "hs": 1,
+   "as": 3
+  },
+  {
+   "home": "S.A. THIERNOIS 2",
    "away": "U.S. MARINGUOISE 2",
    "hs": 1,
    "as": 3
@@ -44,24 +62,6 @@
    "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
    "hs": 6,
    "as": 0
-  },
-  {
-   "home": "U.S. MARINGUOISE 2",
-   "away": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "F.C. LEZOUX 2",
-   "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "S.A. THIERNOIS 2",
-   "away": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
-   "hs": null,
-   "as": null
   }
  ],
  "score_illisible": false,
@@ -69,12 +69,55 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-11-20T08:51:29Z",
- "last_seen": "2026-12-02T08:00:57Z",
- "last_change": "2026-12-01T07:27:06Z",
+ "first_seen": "2026-12-02T09:33:16Z",
+ "last_seen": "2026-12-04T08:27:11Z",
+ "last_change": "2026-12-04T08:14:27Z",
  "history": [
   {
-   "ts": "2026-11-20T08:51:29Z",
+   "ts": "2026-12-02T09:33:16Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "STADE COMMUNAL, ROUTE DE BILLOM, 63190 MOISSAT",
+   "matchs": [
+    {
+     "home": "S.A. THIERNOIS 2",
+     "away": "U.S. MARINGUOISE 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. LEZOUX 2",
+     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
+     "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "U.S. MARINGUOISE 2",
+     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "F.C. LEZOUX 2",
+     "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "S.A. THIERNOIS 2",
+     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-04T08:14:27Z",
    "start": "2026-11-14T10:00",
    "lieu": "STADE MUNICIPAL 2, 8 ROUTE DE VICHY, TERRAIN ANNEXE, 63350 MARINGUES",
    "matchs": [
@@ -113,49 +156,6 @@
      "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
      "hs": 6,
      "as": 0
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-01T07:27:06Z",
-   "start": "2026-12-05T10:00",
-   "lieu": "STADE COMMUNAL, ROUTE DE BILLOM, 63190 MOISSAT",
-   "matchs": [
-    {
-     "home": "S.A. THIERNOIS 2",
-     "away": "U.S. MARINGUOISE 2",
-     "hs": 1,
-     "as": 3
-    },
-    {
-     "home": "F.C. LEZOUX 2",
-     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
-     "hs": 5,
-     "as": 1
-    },
-    {
-     "home": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
-     "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
-     "hs": 6,
-     "as": 0
-    },
-    {
-     "home": "U.S. MARINGUOISE 2",
-     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. LEZOUX 2",
-     "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "S.A. THIERNOIS 2",
-     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
-     "hs": null,
-     "as": null
     }
    ]
   }
