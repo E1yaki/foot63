@@ -245,12 +245,12 @@
         {
          "home": "A.S. MONTFERRANDAISE 4",
          "away": "CLERMONT FOOT 63 5",
-         "hs": null,
-         "as": null
+         "hs": 8,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-02T11:20:55Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460675_2_1_5_3",
@@ -265,12 +265,12 @@
         {
          "home": "SANCY CHAVANON FOOT 1",
          "away": "F. C. CLERMONT METROPOLE 3",
-         "hs": null,
-         "as": null
+         "hs": 9,
+         "as": 5
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-02T11:20:55Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460675_2_1_5_2",
@@ -285,12 +285,12 @@
         {
          "home": "U. J. CLERMONTOISE 1",
          "away": "U.S. LES MARTRES DE VEYRE 1",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 6
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-02T11:20:55Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460675_2_1_3_2",
@@ -507,12 +507,12 @@
         {
          "home": "U.S. VIC LE COMTE 2",
          "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460675_2_2_5_2",
@@ -527,12 +527,12 @@
         {
          "home": "UNION SPORTIVE BASSIN MINIER 1",
          "away": "ESP. CEYRATOISE 2",
-         "hs": null,
-         "as": null
+         "hs": 8,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-24T08:53:28Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460675_2_2_5_3",
@@ -797,12 +797,12 @@
         {
          "home": "CLERMONT FOOT 63 4",
          "away": "C.S. DE VOLVIC 3",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 8
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T11:31:45Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460675_2_3_5_2",
@@ -817,12 +817,12 @@
         {
          "home": "F.C. AUBIEROIS 1",
          "away": "U.S. MARINGUOISE 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 5
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460675_2_3_5_3",
@@ -837,12 +837,12 @@
         {
          "home": "FOOTBALL CLUB PUY DE MUR 1",
          "away": "F.C. BLANZAT 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 4
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       }
      ]
     },
@@ -1087,12 +1087,12 @@
         {
          "home": "FOOTBALL CLUB GERZAT 1",
          "away": "F.C. NORD COMBRAILLE 1",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460675_2_4_5_2",
@@ -1107,12 +1107,12 @@
         {
          "home": "F.C. NORD LIMAGNE 1",
          "away": "ECUREUILS FRANC ROSIER 2",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460675_2_4_5_3",
@@ -1127,17 +1127,17 @@
         {
          "home": "C.S. PONT DU CHATEAU 2",
          "away": "U.S. ST GERVAISIENNE 1",
-         "hs": null,
-         "as": null
+         "hs": 6,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       }
      ]
     }
    ]
   }
  ],
- "updated_at": "2026-12-03T12:41:33Z"
+ "updated_at": "2026-12-05T15:18:20Z"
 }

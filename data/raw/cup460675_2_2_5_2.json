@@ -22,8 +22,8 @@
   {
    "home": "UNION SPORTIVE BASSIN MINIER 1",
    "away": "ESP. CEYRATOISE 2",
-   "hs": null,
-   "as": null
+   "hs": 8,
+   "as": 0
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-04T08:27:11Z",
- "last_change": "2026-11-24T08:53:28Z",
+ "last_seen": "2026-12-05T15:18:20Z",
+ "last_change": "2026-12-05T15:18:20Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -57,6 +57,19 @@
      "away": "ESP. CEYRATOISE 2",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-05T15:18:20Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE DE BASSE COMBELLE 1, STADE EMILIO ANTONIO ROUTE D'ISSOIRE La Combelle, AUZAT LA COMBELLE",
+   "matchs": [
+    {
+     "home": "UNION SPORTIVE BASSIN MINIER 1",
+     "away": "ESP. CEYRATOISE 2",
+     "hs": 8,
+     "as": 0
     }
    ]
   }

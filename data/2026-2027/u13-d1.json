@@ -1049,12 +1049,12 @@
         {
          "home": "U.S. ISSOIRE A. DU MAS 1",
          "away": "F.C. COURNON D AUVERGNE 1",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460673_2_1_5_3",
@@ -1399,12 +1399,12 @@
         {
          "home": "A.S. ROYAT A.C. 1",
          "away": "F. C. CLERMONT METROPOLE 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 4
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T15:16:30Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460673_2_2_5_2",
@@ -1419,12 +1419,12 @@
         {
          "home": "GROUPEMENT DE L'AUZON 1",
          "away": "F.C. RIOMOIS 2",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 4
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-30T15:16:30Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460673_2_2_5_3",
@@ -1713,12 +1713,12 @@
         {
          "home": "C.S. PONT DU CHATEAU 1",
          "away": "F.C. RIOMOIS 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 4
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-04T08:03:26Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460673_2_3_5_1",
@@ -1733,12 +1733,12 @@
         {
          "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
          "away": "ECUREUILS FRANC ROSIER 1",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 4
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460673_2_3_5_3",
@@ -1753,17 +1753,17 @@
         {
          "home": "AULNAT SP. 1",
          "away": "GJ SCB FOOT 1",
-         "hs": null,
-         "as": null
+         "hs": 8,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       }
      ]
     }
    ]
   }
  ],
- "updated_at": "2026-12-04T08:03:26Z"
+ "updated_at": "2026-12-05T15:18:20Z"
 }

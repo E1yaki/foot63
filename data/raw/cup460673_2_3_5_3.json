@@ -22,8 +22,8 @@
   {
    "home": "AULNAT SP. 1",
    "away": "GJ SCB FOOT 1",
-   "hs": null,
-   "as": null
+   "hs": 8,
+   "as": 2
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-04T08:27:11Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-05T15:18:20Z",
+ "last_change": "2026-12-05T15:18:20Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -44,6 +44,19 @@
      "away": "GJ SCB FOOT 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-05T15:18:20Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, AULNAT",
+   "matchs": [
+    {
+     "home": "AULNAT SP. 1",
+     "away": "GJ SCB FOOT 1",
+     "hs": 8,
+     "as": 2
     }
    ]
   }

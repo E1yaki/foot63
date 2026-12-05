@@ -268,12 +268,12 @@
         {
          "home": "U.S. BEAUMONTOISE 2",
          "away": "U.S. ENNEZAT 2",
-         "hs": null,
-         "as": null
+         "hs": 8,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460677_2_1_5_2",
@@ -288,12 +288,12 @@
         {
          "home": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
          "away": "F.C. PLAUZAT-CHAMPEIX 2",
-         "hs": null,
-         "as": null
+         "hs": 7,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460677_2_1_5_3",
@@ -308,12 +308,12 @@
         {
          "home": "F.C. AUBIEROIS 2",
          "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 2",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460677_2_1_2_1",
@@ -558,12 +558,12 @@
         {
          "home": "A.S. ROMAGNAT 1",
          "away": "U.S. VIC LE COMTE 3",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 7
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460677_2_2_5_2",
@@ -872,12 +872,12 @@
         {
          "home": "FOOTBALL CLUB GERZAT 2",
          "away": "F.C. NORD COMBRAILLE 2",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-23T15:42:16Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460677_2_3_5_2",
@@ -892,12 +892,12 @@
         {
          "home": "U.S. ISSOIRE A. DU MAS 3",
          "away": "A.S. MONTFERRANDAISE 1",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 4
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-23T15:42:16Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460677_2_3_5_3",
@@ -912,12 +912,12 @@
         {
          "home": "A.S. ROYAT A.C. 3",
          "away": "F.C. CHAMALIERES 3",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 5
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-23T15:42:16Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460677_2_3_2_3",
@@ -1216,26 +1216,6 @@
       {
        "id": "cup460677_2_4_5_2",
        "start": "2026-12-05T14:00",
-       "lieu": "STADE JOSEPH GARDETTE, AVENUE PIERRE ET MARIE CURIE, COURPIERE",
-       "organisateur": "",
-       "equipes": [
-        "AULNAT SP. 3",
-        "U.S. COURPIEROISE 2"
-       ],
-       "matchs": [
-        {
-         "home": "U.S. COURPIEROISE 2",
-         "away": "AULNAT SP. 3",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
-      },
-      {
-       "id": "cup460677_2_4_5_3",
-       "start": "2026-12-05T14:00",
        "lieu": "STADE MUNICIPAL, CHAMP POINTU, BLOT L EGLISE",
        "organisateur": "",
        "equipes": [
@@ -1251,7 +1231,27 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
+      },
+      {
+       "id": "cup460677_2_4_5_3",
+       "start": "2026-12-05T15:30",
+       "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, AULNAT",
+       "organisateur": "",
+       "equipes": [
+        "AULNAT SP. 3",
+        "U.S. COURPIEROISE 2"
+       ],
+       "matchs": [
+        {
+         "home": "AULNAT SP. 3",
+         "away": "U.S. COURPIEROISE 2",
+         "hs": null,
+         "as": null
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-05T15:18:20Z"
       }
      ]
     },
@@ -1496,12 +1496,12 @@
         {
          "home": "GROUPEMENT DORE ALLIER FOOTBALL 1",
          "away": "C.S. DE VOLVIC 2",
-         "hs": null,
-         "as": null
+         "hs": 6,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-02T07:52:20Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460677_2_5_5_2",
@@ -1536,12 +1536,12 @@
         {
          "home": "R. S. LUZILLAT CHARNAT VINZELLES 1",
          "away": "F.C. BLANZAT 2",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-02T07:52:20Z"
+       "last_change": "2026-12-05T15:18:20Z"
       }
      ]
     },
@@ -1810,12 +1810,12 @@
         {
          "home": "GROUPEMENT DE L'AUZON 3",
          "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
-         "hs": null,
-         "as": null
+         "hs": 8,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460677_2_6_5_2",
@@ -1862,5 +1862,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-02T07:52:20Z"
+ "updated_at": "2026-12-05T15:18:20Z"
 }

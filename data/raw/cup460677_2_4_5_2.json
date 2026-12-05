@@ -8,20 +8,22 @@
  "poule_label": "POULE D",
  "start": "2026-12-05T14:00",
  "heure_connue": true,
- "lieu": "STADE JOSEPH GARDETTE, AVENUE PIERRE ET MARIE CURIE, COURPIERE",
+ "lieu": "STADE MUNICIPAL, CHAMP POINTU, BLOT L EGLISE",
  "organisateur": "",
  "equipes": [
-  "AULNAT SP. 3",
-  "U.S. COURPIEROISE 2"
+  "ENTENTE CHARBLOT 1",
+  "U.S. MENETROL 1"
  ],
  "logos": {
   "U.S. COURPIEROISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC506497.jpg",
-  "AULNAT SP. 3": "https://cdn-transverse.azureedge.net/phlogos/BC521920.jpg"
+  "AULNAT SP. 3": "https://cdn-transverse.azureedge.net/phlogos/BC521920.jpg",
+  "ENTENTE CHARBLOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC582290.jpg",
+  "U.S. MENETROL 1": "https://cdn-transverse.azureedge.net/phlogos/BC537754.jpg"
  },
  "matchs": [
   {
-   "home": "U.S. COURPIEROISE 2",
-   "away": "AULNAT SP. 3",
+   "home": "ENTENTE CHARBLOT 1",
+   "away": "U.S. MENETROL 1",
    "hs": null,
    "as": null
   }
@@ -31,8 +33,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-04T08:27:11Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-05T15:18:20Z",
+ "last_change": "2026-12-05T15:18:20Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -42,6 +44,19 @@
     {
      "home": "U.S. COURPIEROISE 2",
      "away": "AULNAT SP. 3",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-05T15:18:20Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE MUNICIPAL, CHAMP POINTU, BLOT L EGLISE",
+   "matchs": [
+    {
+     "home": "ENTENTE CHARBLOT 1",
+     "away": "U.S. MENETROL 1",
      "hs": null,
      "as": null
     }

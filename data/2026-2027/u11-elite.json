@@ -1401,42 +1401,42 @@
         {
          "home": "U.S. ISSOIRE A. DU MAS 1",
          "away": "GROUPEMENT DE L'AUZON 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 0
         },
         {
          "home": "C.O. VEYRE MONTON 1",
          "away": "A.S. ORCINES 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 4
         },
         {
          "home": "CLERMONT FOOT 63 2",
          "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 0
         },
         {
          "home": "GROUPEMENT DE L'AUZON 1",
          "away": "A.S. ORCINES 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 2
         },
         {
          "home": "C.O. VEYRE MONTON 1",
          "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 1
         },
         {
          "home": "U.S. ISSOIRE A. DU MAS 1",
          "away": "CLERMONT FOOT 63 2",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-04T08:14:27Z"
+       "last_change": "2026-12-05T15:18:20Z"
       }
      ]
     },
@@ -1891,5 +1891,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-04T08:14:27Z"
+ "updated_at": "2026-12-05T15:18:20Z"
 }

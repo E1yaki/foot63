@@ -1358,7 +1358,8 @@
       if (e.target.closest('.tr')) return;
       if (fav) { toggleFav(fav.dataset.fav); return; }
       const op = e.target.closest('[data-open]');
-      if (op) { if ($('#search').open) requestClose($('#search')); openSheet(op.dataset.open, Number(op.dataset.i || 0)); return; }
+      // on ferme la recherche directement (pas de retour arrière : il annulerait l'ouverture de la fiche)
+      if (op) { if ($('#search').open) $('#search').close(); openSheet(op.dataset.open, Number(op.dataset.i || 0)); return; }
       const act = e.target.closest('[data-action]');
       if (act && actions[act.dataset.action]) actions[act.dataset.action](act);
       const navLink = e.target.closest && e.target.closest('a[href^="#/"]');
@@ -1416,7 +1417,7 @@
   }
 
   async function init() {
-    console.info('[Foot animation 63] version app 2026-10-28');
+    console.info('[Foot animation 63] version app 2026-10-29');
     applyTheme();
     $('#theme-btn').addEventListener('click', toggleTheme);
     prepare(await loadData());

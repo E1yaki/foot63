@@ -22,8 +22,8 @@
   {
    "home": "GROUPEMENT DE L'AUZON 3",
    "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
-   "hs": null,
-   "as": null
+   "hs": 8,
+   "as": 0
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-04T08:27:11Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-05T15:18:20Z",
+ "last_change": "2026-12-05T15:18:20Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -44,6 +44,19 @@
      "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-05T15:18:20Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE JEAN JAURÈS 2, 99 avenue de l'Auzon, LE CENDRE",
+   "matchs": [
+    {
+     "home": "GROUPEMENT DE L'AUZON 3",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 4",
+     "hs": 8,
+     "as": 0
     }
    ]
   }

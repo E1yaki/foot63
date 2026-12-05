@@ -30,38 +30,26 @@
   {
    "home": "F.C. PLAUZAT-CHAMPEIX 2",
    "away": "SANCY CHAVANON FOOT 1",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 1
   },
   {
    "home": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
    "away": "U.S. ISSOIRE A. DU MAS 2",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "U.S. LES MARTRES DE VEYRE 3",
-   "away": "C.O. VEYRE MONTON 2",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 2
   },
   {
    "home": "SANCY CHAVANON FOOT 1",
    "away": "U.S. ISSOIRE A. DU MAS 2",
-   "hs": null,
-   "as": null
-  },
-  {
-   "home": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
-   "away": "C.O. VEYRE MONTON 2",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 9
   },
   {
    "home": "F.C. PLAUZAT-CHAMPEIX 2",
    "away": "U.S. LES MARTRES DE VEYRE 3",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 7
   }
  ],
  "score_illisible": false,
@@ -70,8 +58,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-04T08:14:27Z",
- "last_seen": "2026-12-04T08:27:11Z",
- "last_change": "2026-12-04T08:14:27Z",
+ "last_seen": "2026-12-05T15:18:20Z",
+ "last_change": "2026-12-05T15:18:20Z",
  "history": [
   {
    "ts": "2026-12-04T08:14:27Z",
@@ -113,6 +101,37 @@
      "away": "U.S. LES MARTRES DE VEYRE 3",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-05T15:18:20Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "Complexe Sportif Lavedrine Stade Escuit, RUE JEAN MONNET, 63500 ISSOIRE",
+   "matchs": [
+    {
+     "home": "F.C. PLAUZAT-CHAMPEIX 2",
+     "away": "SANCY CHAVANON FOOT 1",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "home": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
+     "away": "U.S. ISSOIRE A. DU MAS 2",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "home": "SANCY CHAVANON FOOT 1",
+     "away": "U.S. ISSOIRE A. DU MAS 2",
+     "hs": 0,
+     "as": 9
+    },
+    {
+     "home": "F.C. PLAUZAT-CHAMPEIX 2",
+     "away": "U.S. LES MARTRES DE VEYRE 3",
+     "hs": 0,
+     "as": 7
     }
    ]
   }

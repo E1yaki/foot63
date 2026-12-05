@@ -1564,12 +1564,12 @@
         {
          "home": "U.S. BEAUMONTOISE 1",
          "away": "VAL DE SIOULE FOOT 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460674_2_1_5_3",
@@ -1584,12 +1584,12 @@
         {
          "home": "C.O. VEYRE MONTON 1",
          "away": "F.C. CHAMALIERES 3",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460674_2_1_5_2",
@@ -1838,12 +1838,12 @@
         {
          "home": "U.S. ISSOIRE A. DU MAS 2",
          "away": "GROUPEMENT FORMATEUR LIMAGNE 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-25T11:15:00Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460674_2_2_5_2",
@@ -1878,12 +1878,12 @@
         {
          "home": "C.S. PONT DE DORE 1",
          "away": "S.A. THIERNOIS 2",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460674_2_2_2_1",
@@ -2168,12 +2168,12 @@
         {
          "home": "A. S. CLERMONT SAINT JACQUES FOOT 1",
          "away": "CLERMONT FOOT 63 3",
-         "hs": null,
-         "as": null
+         "hs": 6,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460674_2_3_5_3",
@@ -2188,12 +2188,12 @@
         {
          "home": "F.C. LEZOUX 1",
          "away": "S.A. THIERNOIS 3",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460674_2_3_5_2",
@@ -2208,12 +2208,12 @@
         {
          "home": "A.S. ROYAT A.C. 2",
          "away": "F. C. CLERMONT METROPOLE 2",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-23T15:42:16Z"
+       "last_change": "2026-12-05T15:18:20Z"
       }
      ]
     },
@@ -2458,12 +2458,12 @@
         {
          "home": "F.C. RIOMOIS 3",
          "away": "C.S. DE VOLVIC 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-27T13:25:23Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460674_2_4_5_2",
@@ -2478,12 +2478,12 @@
         {
          "home": "F.C. CHATEL GUYON 1",
          "away": "CEBAZAT SP. 1",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 5
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-27T13:25:23Z"
+       "last_change": "2026-12-05T15:18:20Z"
       },
       {
        "id": "cup460674_2_4_5_3",
@@ -2498,17 +2498,17 @@
         {
          "home": "U.S. ENNEZAT 1",
          "away": "HAUTE COMBRAILLE FOOT 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-27T13:25:23Z"
+       "last_change": "2026-12-05T15:18:20Z"
       }
      ]
     }
    ]
   }
  ],
- "updated_at": "2026-12-01T10:13:29Z"
+ "updated_at": "2026-12-05T15:18:20Z"
 }

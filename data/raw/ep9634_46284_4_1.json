@@ -30,38 +30,38 @@
   {
    "home": "DUROLLE FOOT 1",
    "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 1
   },
   {
    "home": "DUROLLE FOOT 2",
    "away": "A.S. JOB 2",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 1
   },
   {
    "home": "A.S. JOB 1",
    "away": "C.S. PONT DE DORE 2",
-   "hs": null,
-   "as": null
+   "hs": 8,
+   "as": 0
   },
   {
    "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
    "away": "A.S. JOB 2",
-   "hs": null,
-   "as": null
+   "hs": 10,
+   "as": 0
   },
   {
    "home": "DUROLLE FOOT 2",
    "away": "C.S. PONT DE DORE 2",
-   "hs": null,
-   "as": null
+   "hs": 4,
+   "as": 1
   },
   {
    "home": "DUROLLE FOOT 1",
    "away": "A.S. JOB 1",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 1
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-04T08:14:27Z",
- "last_seen": "2026-12-04T08:27:11Z",
- "last_change": "2026-12-04T08:14:27Z",
+ "last_seen": "2026-12-05T15:18:20Z",
+ "last_change": "2026-12-05T15:18:20Z",
  "history": [
   {
    "ts": "2026-12-04T08:14:27Z",
@@ -113,6 +113,49 @@
      "away": "A.S. JOB 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-05T15:18:20Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "STADE ROGER MOURLEVAT, LE BOURG, 63990 JOB",
+   "matchs": [
+    {
+     "home": "DUROLLE FOOT 1",
+     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "DUROLLE FOOT 2",
+     "away": "A.S. JOB 2",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "A.S. JOB 1",
+     "away": "C.S. PONT DE DORE 2",
+     "hs": 8,
+     "as": 0
+    },
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "away": "A.S. JOB 2",
+     "hs": 10,
+     "as": 0
+    },
+    {
+     "home": "DUROLLE FOOT 2",
+     "away": "C.S. PONT DE DORE 2",
+     "hs": 4,
+     "as": 1
+    },
+    {
+     "home": "DUROLLE FOOT 1",
+     "away": "A.S. JOB 1",
+     "hs": 2,
+     "as": 1
     }
    ]
   }
