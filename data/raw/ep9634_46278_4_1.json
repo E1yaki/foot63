@@ -30,38 +30,38 @@
   {
    "home": "F.C. NORD COMBRAILLE 1",
    "away": "F.C. RIOMOIS 4",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 8
   },
   {
    "home": "GJ SCB FOOT 1",
    "away": "F.C. NORD LIMAGNE 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 1
   },
   {
    "home": "C.S. DE VOLVIC 1",
    "away": "U.S. MOZAC 1",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 1
   },
   {
    "home": "F.C. RIOMOIS 4",
    "away": "F.C. NORD LIMAGNE 1",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 0
   },
   {
    "home": "GJ SCB FOOT 1",
    "away": "U.S. MOZAC 1",
-   "hs": null,
-   "as": null
+   "hs": 4,
+   "as": 0
   },
   {
    "home": "F.C. NORD COMBRAILLE 1",
    "away": "C.S. DE VOLVIC 1",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 7
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-04T08:14:27Z",
- "last_seen": "2026-12-05T15:18:20Z",
- "last_change": "2026-12-04T08:14:27Z",
+ "last_seen": "2026-12-06T10:37:36Z",
+ "last_change": "2026-12-06T10:37:36Z",
  "history": [
   {
    "ts": "2026-12-04T08:14:27Z",
@@ -113,6 +113,49 @@
      "away": "C.S. DE VOLVIC 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:37:36Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "COMPLEXE SPORTIF EDMOND VACANT, 15 RUE LOUIS DELMAS, 63200 MOZAC",
+   "matchs": [
+    {
+     "home": "F.C. NORD COMBRAILLE 1",
+     "away": "F.C. RIOMOIS 4",
+     "hs": 2,
+     "as": 8
+    },
+    {
+     "home": "GJ SCB FOOT 1",
+     "away": "F.C. NORD LIMAGNE 1",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "C.S. DE VOLVIC 1",
+     "away": "U.S. MOZAC 1",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "home": "F.C. RIOMOIS 4",
+     "away": "F.C. NORD LIMAGNE 1",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "GJ SCB FOOT 1",
+     "away": "U.S. MOZAC 1",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "F.C. NORD COMBRAILLE 1",
+     "away": "C.S. DE VOLVIC 1",
+     "hs": 2,
+     "as": 7
     }
    ]
   }

@@ -1884,42 +1884,42 @@
         {
          "home": "S.A. THIERNOIS 2",
          "away": "U.S. MARINGUOISE 2",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         },
         {
          "home": "F.C. LEZOUX 2",
          "away": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 0
         },
         {
          "home": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
          "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
-         "hs": null,
-         "as": null
+         "hs": 8,
+         "as": 0
         },
         {
          "home": "U.S. MARINGUOISE 2",
          "away": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         },
         {
          "home": "F.C. LEZOUX 2",
          "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 0
         },
         {
          "home": "S.A. THIERNOIS 2",
          "away": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-04T08:14:27Z"
+       "last_change": "2026-12-06T10:37:36Z"
       }
      ]
     },
@@ -2256,7 +2256,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-05T15:18:20Z"
+       "last_change": "2026-12-06T10:37:36Z"
       },
       {
        "id": "ep9634_46292_3_1",
@@ -3277,5 +3277,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-05T15:18:20Z"
+ "updated_at": "2026-12-06T10:37:36Z"
 }

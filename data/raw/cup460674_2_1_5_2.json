@@ -22,8 +22,8 @@
   {
    "home": "ENT.F.C. ST AMANT ET TALLENDE 2",
    "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-   "hs": null,
-   "as": null
+   "hs": 12,
+   "as": 1
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-05T15:18:20Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-06T10:37:36Z",
+ "last_change": "2026-12-06T10:37:36Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -44,6 +44,19 @@
      "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:37:36Z",
+   "start": "2026-12-05T16:00",
+   "lieu": "STADE LOUIS JOUHET, TERRAIN HONNEUR ALLEE DES MARRONNIERS, ST SATURNIN",
+   "matchs": [
+    {
+     "home": "ENT.F.C. ST AMANT ET TALLENDE 2",
+     "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
+     "hs": 12,
+     "as": 1
     }
    ]
   }

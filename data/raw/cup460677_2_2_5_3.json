@@ -22,8 +22,8 @@
   {
    "home": "F.C. AYDAT 1",
    "away": "VAL DE SIOULE FOOT 2",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 9
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-05T15:18:20Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-06T10:37:36Z",
+ "last_change": "2026-12-06T10:37:36Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -44,6 +44,19 @@
      "away": "VAL DE SIOULE FOOT 2",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:37:36Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE SERGE AMEILBONNE, RUE DU STADE, AYDAT",
+   "matchs": [
+    {
+     "home": "F.C. AYDAT 1",
+     "away": "VAL DE SIOULE FOOT 2",
+     "hs": 2,
+     "as": 9
     }
    ]
   }

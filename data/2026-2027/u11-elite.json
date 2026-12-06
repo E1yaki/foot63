@@ -941,42 +941,42 @@
         {
          "home": "F.C. NORD COMBRAILLE 1",
          "away": "F.C. RIOMOIS 4",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 8
         },
         {
          "home": "GJ SCB FOOT 1",
          "away": "F.C. NORD LIMAGNE 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 1
         },
         {
          "home": "C.S. DE VOLVIC 1",
          "away": "U.S. MOZAC 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         },
         {
          "home": "F.C. RIOMOIS 4",
          "away": "F.C. NORD LIMAGNE 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 0
         },
         {
          "home": "GJ SCB FOOT 1",
          "away": "U.S. MOZAC 1",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 0
         },
         {
          "home": "F.C. NORD COMBRAILLE 1",
          "away": "C.S. DE VOLVIC 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 7
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-04T08:14:27Z"
+       "last_change": "2026-12-06T10:37:36Z"
       }
      ]
     },
@@ -1617,44 +1617,32 @@
        ],
        "matchs": [
         {
-         "home": "F.C. RIOMOIS 1",
-         "away": "CLERMONT ACADEMY 1",
-         "hs": null,
-         "as": null
-        },
-        {
          "home": "A.S.  MONTFERRANDAISE 2",
          "away": "F.C. CHAMALIERES 2",
-         "hs": null,
-         "as": null
+         "hs": 9,
+         "as": 1
         },
         {
          "home": "F.C. CHATEL GUYON 1",
          "away": "CLERMONT FOOT 63 1",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "CLERMONT ACADEMY 1",
-         "away": "F.C. CHAMALIERES 2",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 11
         },
         {
          "home": "A.S.  MONTFERRANDAISE 2",
          "away": "CLERMONT FOOT 63 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         },
         {
          "home": "F.C. RIOMOIS 1",
          "away": "F.C. CHATEL GUYON 1",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-04T08:14:27Z"
+       "last_change": "2026-12-06T10:37:36Z"
       }
      ]
     },
@@ -1849,47 +1837,47 @@
         {
          "home": "F.C. RIOMOIS 2",
          "away": "U.S. ENNEZAT 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         },
         {
          "home": "GROUPEMENT FORMATEUR LIMAGNE 1",
          "away": "CEBAZAT SP. 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 0
         },
         {
          "home": "A.S.  MONTFERRANDAISE 1",
          "away": "ECUREUILS FRANC ROSIER 1",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 3
         },
         {
          "home": "U.S. ENNEZAT 1",
          "away": "CEBAZAT SP. 1",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 1
         },
         {
          "home": "GROUPEMENT FORMATEUR LIMAGNE 1",
          "away": "ECUREUILS FRANC ROSIER 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 6
         },
         {
          "home": "F.C. RIOMOIS 2",
          "away": "A.S.  MONTFERRANDAISE 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-04T08:14:27Z"
+       "last_change": "2026-12-06T10:37:36Z"
       }
      ]
     }
    ]
   }
  ],
- "updated_at": "2026-12-05T15:18:20Z"
+ "updated_at": "2026-12-06T10:37:36Z"
 }

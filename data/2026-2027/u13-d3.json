@@ -547,12 +547,12 @@
         {
          "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
          "away": "E.S. ST GERMINOISE 1",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-03T12:41:33Z"
+       "last_change": "2026-12-06T10:37:36Z"
       }
      ]
     },
@@ -1139,5 +1139,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-05T15:18:20Z"
+ "updated_at": "2026-12-06T10:37:36Z"
 }

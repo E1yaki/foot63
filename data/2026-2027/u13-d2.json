@@ -1604,12 +1604,12 @@
         {
          "home": "ENT.F.C. ST AMANT ET TALLENDE 2",
          "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-         "hs": null,
-         "as": null
+         "hs": 12,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-06T10:37:36Z"
       }
      ]
     },
@@ -2510,5 +2510,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-05T15:18:20Z"
+ "updated_at": "2026-12-06T10:37:36Z"
 }

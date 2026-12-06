@@ -598,12 +598,12 @@
         {
          "home": "F.C. AYDAT 1",
          "away": "VAL DE SIOULE FOOT 2",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 9
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-06T10:37:36Z"
       },
       {
        "id": "cup460677_2_2_3_1",
@@ -1226,12 +1226,12 @@
         {
          "home": "ENTENTE CHARBLOT 1",
          "away": "U.S. MENETROL 1",
-         "hs": null,
-         "as": null
+         "hs": 7,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-05T15:18:20Z"
+       "last_change": "2026-12-06T10:37:36Z"
       },
       {
        "id": "cup460677_2_4_5_3",
@@ -1246,12 +1246,12 @@
         {
          "home": "AULNAT SP. 3",
          "away": "U.S. COURPIEROISE 2",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-05T15:18:20Z"
+       "last_change": "2026-12-06T10:37:36Z"
       }
      ]
     },
@@ -1516,12 +1516,12 @@
         {
          "home": "A. OUVOIMOJA 1",
          "away": "CEBAZAT SP. 2",
-         "hs": null,
-         "as": null
+         "hs": 6,
+         "as": 14
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-02T07:52:20Z"
+       "last_change": "2026-12-06T10:37:36Z"
       },
       {
        "id": "cup460677_2_5_5_3",
@@ -1830,12 +1830,12 @@
         {
          "home": "DUROLLE FOOT 1",
          "away": "S.A. THIERNOIS 4",
-         "hs": null,
-         "as": null
+         "hs": 8,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-06T10:37:36Z"
       },
       {
        "id": "cup460677_2_6_5_3",
@@ -1862,5 +1862,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-05T15:18:20Z"
+ "updated_at": "2026-12-06T10:37:36Z"
 }

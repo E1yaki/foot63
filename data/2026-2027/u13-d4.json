@@ -611,12 +611,12 @@
         {
          "home": "C.S. PONT DU CHATEAU 3",
          "away": "F.C. CHAMALIERES 2",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-04T08:03:26Z"
+       "last_change": "2026-12-06T10:37:36Z"
       },
       {
        "id": "cup460676_2_2_3_3",
@@ -1215,12 +1215,12 @@
         {
          "home": "GJ SCB FOOT 3",
          "away": "CLERMONT ACADEMY 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 16
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-06T10:37:36Z"
       },
       {
        "id": "cup460676_2_4_5_3",
@@ -1247,5 +1247,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-05T15:18:20Z"
+ "updated_at": "2026-12-06T10:37:36Z"
 }
