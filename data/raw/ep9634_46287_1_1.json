@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-12-02T09:33:16Z",
- "last_seen": "2026-12-07T08:01:18Z",
- "last_change": "2026-12-04T08:14:27Z",
+ "first_seen": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-07T09:13:49Z",
+ "last_change": "2026-12-07T08:52:53Z",
  "history": [
   {
-   "ts": "2026-12-02T09:33:16Z",
-   "start": "2026-12-05T10:00",
-   "lieu": "PLAINE DE JEUX 1, ALLEE PIERRE DE COUBERTIN, 63800 COURNON D AUVERGNE",
-   "matchs": [
-    {
-     "home": "UNION SPORTIVE BASSIN MINIER 2",
-     "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "E.S. ST GERMINOISE 2",
-     "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "ENT.F.C. ST AMANT ET TALLENDE 2",
-     "away": "F.C. COURNON D AUVERGNE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-     "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "E.S. ST GERMINOISE 2",
-     "away": "F.C. COURNON D AUVERGNE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "UNION SPORTIVE BASSIN MINIER 2",
-     "away": "ENT.F.C. ST AMANT ET TALLENDE 2",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-04T08:14:27Z",
+   "ts": "2026-12-07T08:52:53Z",
    "start": "2026-11-14T10:00",
    "lieu": "STADE JEAN COUSTÈS 1, ROUTE D'ARDES SUR COUZE, 63340 ST GERMAIN LEMBRON",
    "matchs": [

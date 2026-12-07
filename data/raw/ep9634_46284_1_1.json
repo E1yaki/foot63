@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-12-02T09:33:16Z",
- "last_seen": "2026-12-07T08:01:18Z",
- "last_change": "2026-12-04T08:14:27Z",
+ "first_seen": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-07T09:13:49Z",
+ "last_change": "2026-12-07T08:52:53Z",
  "history": [
   {
-   "ts": "2026-12-02T09:33:16Z",
-   "start": "2026-12-05T10:00",
-   "lieu": "STADE ROGER MOURLEVAT, LE BOURG, 63990 JOB",
-   "matchs": [
-    {
-     "home": "DUROLLE FOOT 1",
-     "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "DUROLLE FOOT 2",
-     "away": "A.S. JOB 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "A.S. JOB 1",
-     "away": "C.S. PONT DE DORE 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
-     "away": "A.S. JOB 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "DUROLLE FOOT 2",
-     "away": "C.S. PONT DE DORE 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "DUROLLE FOOT 1",
-     "away": "A.S. JOB 1",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-04T08:14:27Z",
+   "ts": "2026-12-07T08:52:53Z",
    "start": "2026-11-14T10:00",
    "lieu": "STADE MUNICIPAL, LE BOURG, 63250 CELLES SUR DUROLLE",
    "matchs": [

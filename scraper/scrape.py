@@ -2103,8 +2103,11 @@ def sync_epreuves_category(session: requests.Session, cat: dict, ts: str, phase1
             if s_.get("isCancelled") or not s_.get("equipes"):
                 continue
             noms = tuple(sorted(epreuve_team_name(e) for e in s_["equipes"]))
-            ident = (s_["poNo"], s_["joNo"], s_["date"][:16], (s_.get("terrain") or {}).get("nom"), noms)
+            # identité sans le terrain (une vue de club peut ne pas le donner) : un même match = un seul plateau
+            ident = (s_["poNo"], s_["joNo"], s_["date"][:16], noms)
             entree = plateaux.setdefault(ident, {"site": s_, "vues": set(), "noms": set(noms)})
+            if not (entree["site"].get("terrain") or {}).get("nom") and (s_.get("terrain") or {}).get("nom"):
+                entree["site"] = s_
             club0 = next((e["club"]["clNo"] for e in s_["equipes"] if e.get("club")), cl)
             entree["vues"].add((s_["siNo"], club0))
 

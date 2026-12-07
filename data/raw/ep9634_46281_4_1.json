@@ -57,55 +57,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-12-04T08:14:27Z",
- "last_seen": "2026-12-07T08:01:18Z",
- "last_change": "2026-12-06T10:37:36Z",
+ "first_seen": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-07T09:13:49Z",
+ "last_change": "2026-12-07T08:52:53Z",
  "history": [
   {
-   "ts": "2026-12-04T08:14:27Z",
-   "start": "2026-12-05T10:00",
-   "lieu": "STADE DE LA VOUÉE 2, BOULEVARD DESAIX, TERRAIN ANNEXE, 63140 CHATEL GUYON",
-   "matchs": [
-    {
-     "home": "F.C. RIOMOIS 1",
-     "away": "CLERMONT ACADEMY 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "A.S.  MONTFERRANDAISE 2",
-     "away": "F.C. CHAMALIERES 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. CHATEL GUYON 1",
-     "away": "CLERMONT FOOT 63 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "CLERMONT ACADEMY 1",
-     "away": "F.C. CHAMALIERES 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "A.S.  MONTFERRANDAISE 2",
-     "away": "CLERMONT FOOT 63 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. RIOMOIS 1",
-     "away": "F.C. CHATEL GUYON 1",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-06T10:37:36Z",
+   "ts": "2026-12-07T08:52:53Z",
    "start": "2026-12-05T10:00",
    "lieu": "STADE DE LA VOUÉE 2, BOULEVARD DESAIX, TERRAIN ANNEXE, 63140 CHATEL GUYON",
    "matchs": [

@@ -303,6 +303,12 @@
         let possible = 0, sure = 0;
         po.standings.forEach(u => {
           if (u === t) return;
+          if (u.rem === 0 && t.rem === 0) {
+            // poule terminée pour les deux : l'ordre est définitif (points, puis différence, puis buts marqués)
+            const devant = u.pts > t.pts || (u.pts === t.pts && (u.diff > t.diff || (u.diff === t.diff && u.bp > t.bp)));
+            if (devant) { possible++; sure++; }
+            return;
+          }
           if (u.pts + po._pts.win * u.rem >= minF) possible++;
           if (u.pts > maxF) sure++;
         });
@@ -584,11 +590,12 @@
   function zoneText(t) {
     if (!t.tier) return '';
     const isUp = k => String(k).startsWith('up');
-    const w = isUp(t.tier.kind) ? 'Montée' : t.tier.kind === 'down' ? 'Descente' : 'Destination';
+    const isDown = k => String(k).startsWith('down');
+    const w = isUp(t.tier.kind) ? 'Montée' : isDown(t.tier.kind) ? 'Descente' : 'Destination';
     if (!t.sure && t.rem === 0) return `${w} provisoire : ${t.tier.label}. Poule terminée pour elle (${nth(t.pos)} de sa poule) ; sa place dans la division dépend encore des autres poules.`;
     if (!t.sure) return `${w} provisoire : ${t.tier.label}. Il reste ${games(t.rem)} : en théorie, elle peut encore finir de ${nth(t.bestPos)} à ${nth(t.worstPos)} de sa poule (de ${t.pts} à ${t.maxF} pts).`;
     if (t.rem === 0) return `${w} assurée : ${t.tier.label}. Classement définitif.`;
-    if (t.tier.kind === 'down') return `${w} assurée : ${t.tier.label}. Même en gagnant ses ${games(t.rem)} (${t.maxF} pts au maximum), elle ne peut pas finir mieux que ${nth(t.bestPos)} de sa poule.`;
+    if (isDown(t.tier.kind)) return `${w} assurée : ${t.tier.label}. Même en gagnant ses ${games(t.rem)} (${t.maxF} pts au maximum), elle ne peut pas finir mieux que ${nth(t.bestPos)} de sa poule.`;
     if (isUp(t.tier.kind)) return `${w} assurée : ${t.tier.label}. Même en perdant ses ${games(t.rem)} (${t.pts} pts), elle finit au moins ${nth(t.worstPos)} de sa poule.`;
     return `${w} assurée : ${t.tier.label}. Quels que soient les résultats à venir, elle reste dans cette zone.`;
   }
@@ -1022,8 +1029,8 @@
     if (t ? st.sure !== true : st.rem !== 0) return '';
     let cls = 'keep', txt = 'Maintien';
     if (t) {
-      cls = String(t.kind).startsWith('up') ? t.kind : t.kind === 'down' ? 'down' : 'keep';
-      txt = t.label || (t.kind === 'down' ? 'Descente' : 'Montée');
+      cls = String(t.kind).startsWith('up') ? t.kind : String(t.kind).startsWith('down') ? t.kind : 'keep';
+      txt = t.label || (String(t.kind).startsWith('down') ? 'Descente' : 'Montée');
     }
     return `<span class="stamp ${cls}">${esc(txt)}</span>`;
   }
@@ -1035,7 +1042,7 @@
     const past = evs.filter(e => !isUpcoming(e)).sort((x, y) => y.when - x.when);
     const n = ap.po.standings.length;
     // repères : seulement les zones exprimées en rang de poule (les zones de division ne se lisent pas sur la courbe de poule)
-    const colorOf = t => (String(t.kind).startsWith('up') || t.kind === 'down') ? `var(--k-${t.kind})` : 'var(--ink-2)';
+    const colorOf = t => (String(t.kind).startsWith('up') || String(t.kind).startsWith('down')) ? `var(--k-${t.kind})` : 'var(--ink-2)';
     const ov = ap.ph.overall.find(t => t.name === name);
     const divScope = (ap.ph.tiers || []).some(t => t.scope !== 'poule' && t.scope !== 'dept');
     const useDiv = divScope && ov && ov.divHist && ov.divHist.length > 1;
@@ -1043,7 +1050,7 @@
     const nRanks = useDiv ? ap.ph.overall.length : n;
     const marks = useDiv
       ? (ap.ph.tiers || []).filter(t => t.scope !== 'poule' && t.scope !== 'dept' && Number.isFinite(t.from) && Number.isFinite(t.to))
-          .map(t => ({ pos: t.kind === 'down' ? t.from - 1 : t.to, color: colorOf(t) }))
+          .map(t => ({ pos: String(t.kind).startsWith('down') ? t.from - 1 : t.to, color: colorOf(t) }))
       : (ap.ph.tiers || []).filter(t => t.scope === 'poule' && Number.isInteger(t.to))
           .map(t => ({ pos: t.to, color: colorOf(t) }));
     const cadre = st && st.j ? `<div class="sh-stats">
@@ -1417,7 +1424,7 @@
   }
 
   async function init() {
-    console.info('[Foot animation 63] version app 2026-10-29');
+    console.info('[Foot animation 63] version app 2026-10-31');
     applyTheme();
     $('#theme-btn').addEventListener('click', toggleTheme);
     prepare(await loadData());

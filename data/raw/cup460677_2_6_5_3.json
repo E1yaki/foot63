@@ -22,8 +22,8 @@
   {
    "home": "A.S. JOB 1",
    "away": "E.S. ST GERMINOISE 1",
-   "hs": null,
-   "as": null
+   "hs": 3,
+   "as": 0
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-07T08:01:18Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-07T09:13:49Z",
+ "last_change": "2026-12-07T09:13:49Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -44,6 +44,19 @@
      "away": "E.S. ST GERMINOISE 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-07T09:13:49Z",
+   "start": "2026-12-05T14:00",
+   "lieu": "STADE ROGER MOURLEVAT, LE BOURG, JOB",
+   "matchs": [
+    {
+     "home": "A.S. JOB 1",
+     "away": "E.S. ST GERMINOISE 1",
+     "hs": 3,
+     "as": 0
     }
    ]
   }

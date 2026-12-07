@@ -1,5 +1,41 @@
 [
  {
+  "id": "2026-12-07T09:13:49Z-ep9634_46292_2_1-0",
+  "ts": "2026-12-07T09:13:49Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 2",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-07T09:13:49Z-cup460677_2_6_5_3-1",
+  "ts": "2026-12-07T09:13:49Z",
+  "type": "score",
+  "teams": [
+   "A.S. JOB 1",
+   "E.S. ST GERMINOISE 1"
+  ],
+  "cat": "u13-d5",
+  "phase": 2,
+  "poule": "6",
+  "match": {
+   "home": "A.S. JOB 1",
+   "away": "E.S. ST GERMINOISE 1",
+   "hs": 3,
+   "as": 0
+  }
+ },
+ {
   "id": "2026-12-07T08:01:18Z-ep9634_46292_2_1-0",
   "ts": "2026-12-07T08:01:18Z",
   "type": "score",
@@ -4973,42 +5009,6 @@
    "away": "U.S. BEAUMONTOISE 1",
    "hs": 2,
    "as": 0
-  }
- },
- {
-  "id": "2026-11-14T15:34:11Z-cup460829_2_1_2-0",
-  "ts": "2026-11-14T15:34:11Z",
-  "type": "score",
-  "teams": [
-   "CERC.S. ARPAJONNAIS 1",
-   "S.A. THIERNOIS 1"
-  ],
-  "cat": "u13-criterium",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "CERC.S. ARPAJONNAIS 1",
-   "away": "S.A. THIERNOIS 1",
-   "hs": 1,
-   "as": 0
-  }
- },
- {
-  "id": "2026-11-14T15:34:11Z-cup460676_2_2_2-1",
-  "ts": "2026-11-14T15:34:11Z",
-  "type": "score",
-  "teams": [
-   "GROUPEMENT DE L'AUZON 2",
-   "PERIGNAT F.C. 1"
-  ],
-  "cat": "u13-d4",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "GROUPEMENT DE L'AUZON 2",
-   "away": "PERIGNAT F.C. 1",
-   "hs": 2,
-   "as": 5
   }
  }
 ]

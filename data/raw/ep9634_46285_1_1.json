@@ -19,12 +19,12 @@
   "U.S. BEAUMONTOISE 2"
  ],
  "logos": {
-  "A.S. ROMAGNAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC516330.jpg",
-  "F. C. CLERMONT METROPOLE 1": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
   "U.S. BEAUMONTOISE 1": "https://cdn-transverse.azureedge.net/phlogos/BC508949.jpg",
-  "A.S. ROMAGNAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC516330.jpg",
+  "F. C. CLERMONT METROPOLE 1": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
+  "A.S. ROMAGNAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC516330.jpg",
   "F. C. CLERMONT METROPOLE 2": "https://cdn-transverse.azureedge.net/phlogos/BC582731.jpg",
-  "U.S. BEAUMONTOISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC508949.jpg"
+  "U.S. BEAUMONTOISE 2": "https://cdn-transverse.azureedge.net/phlogos/BC508949.jpg",
+  "A.S. ROMAGNAT 2": "https://cdn-transverse.azureedge.net/phlogos/BC516330.jpg"
  },
  "matchs": [
   {
@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-12-02T09:33:16Z",
- "last_seen": "2026-12-07T08:01:18Z",
- "last_change": "2026-12-04T08:14:27Z",
+ "first_seen": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-07T09:13:49Z",
+ "last_change": "2026-12-07T08:52:53Z",
  "history": [
   {
-   "ts": "2026-12-02T09:33:16Z",
-   "start": "2026-12-05T10:00",
-   "lieu": "",
-   "matchs": [
-    {
-     "home": "A.S. ROMAGNAT 1",
-     "away": "U.S. BEAUMONTOISE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "A.S. ROMAGNAT 2",
-     "away": "F. C. CLERMONT METROPOLE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. BEAUMONTOISE 2",
-     "away": "F. C. CLERMONT METROPOLE 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. BEAUMONTOISE 1",
-     "away": "F. C. CLERMONT METROPOLE 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "A.S. ROMAGNAT 2",
-     "away": "F. C. CLERMONT METROPOLE 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "A.S. ROMAGNAT 1",
-     "away": "U.S. BEAUMONTOISE 2",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-04T08:14:27Z",
+   "ts": "2026-12-07T08:52:53Z",
    "start": "2026-11-14T10:00",
    "lieu": "COMPLEXE SPORTIF DE L' ARTIÈRE, AVENUE DU STADE, 63110 BEAUMONT",
    "matchs": [

@@ -19,12 +19,12 @@
   "U.S. MOZAC 2"
  ],
  "logos": {
-  "ENTENTE CHARBLOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC582290.jpg",
   "U.S. MENETROL 1": "https://cdn-transverse.azureedge.net/phlogos/BC537754.jpg",
-  "F.C. NORD LIMAGNE 2": "https://cdn-transverse.azureedge.net/phlogos/BC563628.jpg",
-  "GJ SCB FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC560516.jpg",
+  "ENTENTE CHARBLOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC582290.jpg",
+  "U.S. MOZAC 2": "https://cdn-transverse.azureedge.net/phlogos/BC521724.jpg",
   "U.S. MENETROL 2": "https://cdn-transverse.azureedge.net/phlogos/BC537754.jpg",
-  "U.S. MOZAC 2": "https://cdn-transverse.azureedge.net/phlogos/BC521724.jpg"
+  "F.C. NORD LIMAGNE 2": "https://cdn-transverse.azureedge.net/phlogos/BC563628.jpg",
+  "GJ SCB FOOT 2": "https://cdn-transverse.azureedge.net/phlogos/BC560516.jpg"
  },
  "matchs": [
   {
@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-12-04T08:14:27Z",
- "last_seen": "2026-12-07T08:01:18Z",
- "last_change": "2026-12-07T08:01:18Z",
+ "first_seen": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-07T09:13:49Z",
+ "last_change": "2026-12-07T08:52:53Z",
  "history": [
   {
-   "ts": "2026-12-04T08:14:27Z",
-   "start": "2026-12-05T10:00",
-   "lieu": "STADE GÉRARD BOCHE 1, ROUTE DE MONTPENSIER, 63260 AIGUEPERSE",
-   "matchs": [
-    {
-     "home": "U.S. MENETROL 1",
-     "away": "F.C. NORD LIMAGNE 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. MENETROL 2",
-     "away": "U.S. MOZAC 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "ENTENTE CHARBLOT 1",
-     "away": "GJ SCB FOOT 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. NORD LIMAGNE 2",
-     "away": "U.S. MOZAC 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. MENETROL 2",
-     "away": "GJ SCB FOOT 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. MENETROL 1",
-     "away": "ENTENTE CHARBLOT 1",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-07T08:01:18Z",
+   "ts": "2026-12-07T08:52:53Z",
    "start": "2026-12-05T10:00",
    "lieu": "STADE GÉRARD BOCHE 1, ROUTE DE MONTPENSIER, 63260 AIGUEPERSE",
    "matchs": [

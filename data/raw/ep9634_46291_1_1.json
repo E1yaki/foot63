@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-12-02T09:33:16Z",
- "last_seen": "2026-12-07T08:01:18Z",
- "last_change": "2026-12-04T08:14:27Z",
+ "first_seen": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-07T09:13:49Z",
+ "last_change": "2026-12-07T08:52:53Z",
  "history": [
   {
-   "ts": "2026-12-02T09:33:16Z",
-   "start": "2026-12-05T10:00",
-   "lieu": "",
-   "matchs": [
-    {
-     "home": "U.S. VIC LE COMTE 2",
-     "away": "F.C. COURNON D AUVERGNE 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. VIC LE COMTE 3",
-     "away": "U.S. VAL DE COUZE CHAMBON 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. COURNON D AUVERGNE 3",
-     "away": "F. C. CLERMONT METROPOLE 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. COURNON D AUVERGNE 2",
-     "away": "U.S. VAL DE COUZE CHAMBON 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. VIC LE COMTE 3",
-     "away": "F. C. CLERMONT METROPOLE 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. VIC LE COMTE 2",
-     "away": "F.C. COURNON D AUVERGNE 3",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-04T08:14:27Z",
+   "ts": "2026-12-07T08:52:53Z",
    "start": "2026-11-14T10:00",
    "lieu": "STADE ROGER FOURNIER, ROUTE DE CHAMPEIX, 63114 COUDES",
    "matchs": [

@@ -1850,17 +1850,17 @@
         {
          "home": "A.S. JOB 1",
          "away": "E.S. ST GERMINOISE 1",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-07T09:13:49Z"
       }
      ]
     }
    ]
   }
  ],
- "updated_at": "2026-12-06T10:37:36Z"
+ "updated_at": "2026-12-07T09:13:49Z"
 }

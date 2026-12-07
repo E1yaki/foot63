@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-12-04T08:14:27Z",
- "last_seen": "2026-12-07T08:01:18Z",
- "last_change": "2026-12-06T10:37:36Z",
+ "first_seen": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-07T09:13:49Z",
+ "last_change": "2026-12-07T08:52:53Z",
  "history": [
   {
-   "ts": "2026-12-04T08:14:27Z",
-   "start": "2026-12-05T10:00",
-   "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, 63200 RIOM",
-   "matchs": [
-    {
-     "home": "F.C. RIOMOIS 2",
-     "away": "U.S. ENNEZAT 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "GROUPEMENT FORMATEUR LIMAGNE 1",
-     "away": "CEBAZAT SP. 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "A.S.  MONTFERRANDAISE 1",
-     "away": "ECUREUILS FRANC ROSIER 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. ENNEZAT 1",
-     "away": "CEBAZAT SP. 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "GROUPEMENT FORMATEUR LIMAGNE 1",
-     "away": "ECUREUILS FRANC ROSIER 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. RIOMOIS 2",
-     "away": "A.S.  MONTFERRANDAISE 1",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-06T10:37:36Z",
+   "ts": "2026-12-07T08:52:53Z",
    "start": "2026-12-05T10:00",
    "lieu": "PARC DES SPORTS DU CEREY 1, PLACE DE L'EUROPE, 63200 RIOM",
    "matchs": [

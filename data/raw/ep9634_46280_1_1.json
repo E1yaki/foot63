@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-12-02T09:33:16Z",
- "last_seen": "2026-12-07T08:01:18Z",
- "last_change": "2026-12-04T08:14:27Z",
+ "first_seen": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-07T09:13:49Z",
+ "last_change": "2026-12-07T08:52:53Z",
  "history": [
   {
-   "ts": "2026-12-02T09:33:16Z",
-   "start": "2026-12-05T10:00",
-   "lieu": "STADE MUNICIPAL, ROUTE DE LIMOGES, 63870 ORCINES",
-   "matchs": [
-    {
-     "home": "U.S. ISSOIRE A. DU MAS 1",
-     "away": "GROUPEMENT DE L'AUZON 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "C.O. VEYRE MONTON 1",
-     "away": "A.S. ORCINES 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "CLERMONT FOOT 63 2",
-     "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "GROUPEMENT DE L'AUZON 1",
-     "away": "A.S. ORCINES 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "C.O. VEYRE MONTON 1",
-     "away": "A. S. CLERMONT SAINT JACQUES FOOT 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. ISSOIRE A. DU MAS 1",
-     "away": "CLERMONT FOOT 63 2",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-04T08:14:27Z",
+   "ts": "2026-12-07T08:52:53Z",
    "start": "2026-11-14T10:00",
    "lieu": "STADE GABRIEL MONTPIED 2, RUE ROBERT LEMOY, TERRAIN 2 ANNEXE, 63000 CLERMONT FERRAND",
    "matchs": [

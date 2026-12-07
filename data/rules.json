@@ -499,6 +499,7 @@
  },
  "u11-geo": {
   "2": {
+   "scope": "poule",
    "composition": {
     "poules": 14,
     "size": 6
@@ -510,6 +511,13 @@
      "scope": "poule",
      "from": 1,
      "to": 3
+    },
+    {
+     "kind": "downg2",
+     "label": "Descend en U11 Géo-2",
+     "scope": "poule",
+     "from": 4,
+     "to": 6
     }
    ]
   }

@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-12-02T09:33:16Z",
- "last_seen": "2026-12-07T08:01:18Z",
- "last_change": "2026-12-04T08:14:27Z",
+ "first_seen": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-07T09:13:49Z",
+ "last_change": "2026-12-07T08:52:53Z",
  "history": [
   {
-   "ts": "2026-12-02T09:33:16Z",
-   "start": "2026-12-05T10:00",
-   "lieu": "STADE DU PERRET - AUZAT, BOURG, 63570 AUZAT LA COMBELLE",
-   "matchs": [
-    {
-     "home": "S.C. BILLOMOIS 1",
-     "away": "FOOTBALL CLUB PUY DE MUR 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "C.S. PONT DU CHATEAU 2",
-     "away": "U.S. ISSOIRE A. DU MAS 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
-     "away": "UNION SPORTIVE BASSIN MINIER 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "FOOTBALL CLUB PUY DE MUR 1",
-     "away": "U.S. ISSOIRE A. DU MAS 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "C.S. PONT DU CHATEAU 2",
-     "away": "UNION SPORTIVE BASSIN MINIER 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "S.C. BILLOMOIS 1",
-     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-04T08:14:27Z",
+   "ts": "2026-12-07T08:52:53Z",
    "start": "2026-11-14T10:00",
    "lieu": "Stade Municipal Jean TixieR, ROUTE DE PLAUZAT, 63450 TALLENDE",
    "matchs": [

@@ -69,55 +69,12 @@
  "glyph_fps": [],
  "mini": {},
  "source": "epreuves",
- "first_seen": "2026-12-02T09:33:16Z",
- "last_seen": "2026-12-07T08:01:18Z",
- "last_change": "2026-12-04T08:14:27Z",
+ "first_seen": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-07T09:13:49Z",
+ "last_change": "2026-12-07T08:52:53Z",
  "history": [
   {
-   "ts": "2026-12-02T09:33:16Z",
-   "start": "2026-12-05T10:00",
-   "lieu": "STADE COMMUNAL, ROUTE DE BILLOM, 63190 MOISSAT",
-   "matchs": [
-    {
-     "home": "S.A. THIERNOIS 2",
-     "away": "U.S. MARINGUOISE 2",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. LEZOUX 2",
-     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
-     "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "U.S. MARINGUOISE 2",
-     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 3",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "F.C. LEZOUX 2",
-     "away": "U.S. ST SYLVESTRE PRAGOULIN 1",
-     "hs": null,
-     "as": null
-    },
-    {
-     "home": "S.A. THIERNOIS 2",
-     "away": "REV.AM.S. BEAUREGARD L'EVEQUE 2",
-     "hs": null,
-     "as": null
-    }
-   ]
-  },
-  {
-   "ts": "2026-12-04T08:14:27Z",
+   "ts": "2026-12-07T08:52:53Z",
    "start": "2026-11-14T10:00",
    "lieu": "STADE MUNICIPAL 2, 8 ROUTE DE VICHY, TERRAIN ANNEXE, 63350 MARINGUES",
    "matchs": [
