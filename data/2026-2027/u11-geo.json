@@ -286,42 +286,42 @@
         {
          "home": "U.S. MENETROL 1",
          "away": "F.C. NORD LIMAGNE 2",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 0
         },
         {
          "home": "U.S. MENETROL 2",
          "away": "U.S. MOZAC 2",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 9
         },
         {
          "home": "ENTENTE CHARBLOT 1",
          "away": "GJ SCB FOOT 2",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 0
         },
         {
          "home": "F.C. NORD LIMAGNE 2",
          "away": "U.S. MOZAC 2",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 3
         },
         {
          "home": "U.S. MENETROL 2",
          "away": "GJ SCB FOOT 2",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 1
         },
         {
          "home": "U.S. MENETROL 1",
          "away": "ENTENTE CHARBLOT 1",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-04T08:14:27Z"
+       "last_change": "2026-12-07T08:01:18Z"
       }
      ]
     },
@@ -2256,7 +2256,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-06T10:37:36Z"
+       "last_change": "2026-12-07T08:01:18Z"
       },
       {
        "id": "ep9634_46292_3_1",
@@ -3277,5 +3277,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-06T10:37:36Z"
+ "updated_at": "2026-12-07T08:01:18Z"
 }

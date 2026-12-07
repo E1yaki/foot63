@@ -30,38 +30,38 @@
   {
    "home": "U.S. MENETROL 1",
    "away": "F.C. NORD LIMAGNE 2",
-   "hs": null,
-   "as": null
+   "hs": 5,
+   "as": 0
   },
   {
    "home": "U.S. MENETROL 2",
    "away": "U.S. MOZAC 2",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 9
   },
   {
    "home": "ENTENTE CHARBLOT 1",
    "away": "GJ SCB FOOT 2",
-   "hs": null,
-   "as": null
+   "hs": 4,
+   "as": 0
   },
   {
    "home": "F.C. NORD LIMAGNE 2",
    "away": "U.S. MOZAC 2",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 3
   },
   {
    "home": "U.S. MENETROL 2",
    "away": "GJ SCB FOOT 2",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 1
   },
   {
    "home": "U.S. MENETROL 1",
    "away": "ENTENTE CHARBLOT 1",
-   "hs": null,
-   "as": null
+   "hs": 4,
+   "as": 0
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-04T08:14:27Z",
- "last_seen": "2026-12-06T10:37:36Z",
- "last_change": "2026-12-04T08:14:27Z",
+ "last_seen": "2026-12-07T08:01:18Z",
+ "last_change": "2026-12-07T08:01:18Z",
  "history": [
   {
    "ts": "2026-12-04T08:14:27Z",
@@ -113,6 +113,49 @@
      "away": "ENTENTE CHARBLOT 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-07T08:01:18Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "STADE GÉRARD BOCHE 1, ROUTE DE MONTPENSIER, 63260 AIGUEPERSE",
+   "matchs": [
+    {
+     "home": "U.S. MENETROL 1",
+     "away": "F.C. NORD LIMAGNE 2",
+     "hs": 5,
+     "as": 0
+    },
+    {
+     "home": "U.S. MENETROL 2",
+     "away": "U.S. MOZAC 2",
+     "hs": 1,
+     "as": 9
+    },
+    {
+     "home": "ENTENTE CHARBLOT 1",
+     "away": "GJ SCB FOOT 2",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "F.C. NORD LIMAGNE 2",
+     "away": "U.S. MOZAC 2",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "home": "U.S. MENETROL 2",
+     "away": "GJ SCB FOOT 2",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "home": "U.S. MENETROL 1",
+     "away": "ENTENTE CHARBLOT 1",
+     "hs": 4,
+     "as": 0
     }
    ]
   }

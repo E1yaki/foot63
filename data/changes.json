@@ -1,5 +1,131 @@
 [
  {
+  "id": "2026-12-07T08:01:18Z-ep9634_46292_2_1-0",
+  "ts": "2026-12-07T08:01:18Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 2",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-07T08:01:18Z-ep9634_46283_4_1-1",
+  "ts": "2026-12-07T08:01:18Z",
+  "type": "score",
+  "teams": [
+   "U.S. MENETROL 1",
+   "F.C. NORD LIMAGNE 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "9",
+  "match": {
+   "home": "U.S. MENETROL 1",
+   "away": "F.C. NORD LIMAGNE 2",
+   "hs": 5,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-07T08:01:18Z-ep9634_46283_4_1-2",
+  "ts": "2026-12-07T08:01:18Z",
+  "type": "score",
+  "teams": [
+   "U.S. MENETROL 2",
+   "U.S. MOZAC 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "9",
+  "match": {
+   "home": "U.S. MENETROL 2",
+   "away": "U.S. MOZAC 2",
+   "hs": 1,
+   "as": 9
+  }
+ },
+ {
+  "id": "2026-12-07T08:01:18Z-ep9634_46283_4_1-3",
+  "ts": "2026-12-07T08:01:18Z",
+  "type": "score",
+  "teams": [
+   "ENTENTE CHARBLOT 1",
+   "GJ SCB FOOT 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "9",
+  "match": {
+   "home": "ENTENTE CHARBLOT 1",
+   "away": "GJ SCB FOOT 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-07T08:01:18Z-ep9634_46283_4_1-4",
+  "ts": "2026-12-07T08:01:18Z",
+  "type": "score",
+  "teams": [
+   "F.C. NORD LIMAGNE 2",
+   "U.S. MOZAC 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "9",
+  "match": {
+   "home": "F.C. NORD LIMAGNE 2",
+   "away": "U.S. MOZAC 2",
+   "hs": 0,
+   "as": 3
+  }
+ },
+ {
+  "id": "2026-12-07T08:01:18Z-ep9634_46283_4_1-5",
+  "ts": "2026-12-07T08:01:18Z",
+  "type": "score",
+  "teams": [
+   "U.S. MENETROL 2",
+   "GJ SCB FOOT 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "9",
+  "match": {
+   "home": "U.S. MENETROL 2",
+   "away": "GJ SCB FOOT 2",
+   "hs": 0,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-12-07T08:01:18Z-ep9634_46283_4_1-6",
+  "ts": "2026-12-07T08:01:18Z",
+  "type": "score",
+  "teams": [
+   "U.S. MENETROL 1",
+   "ENTENTE CHARBLOT 1"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "9",
+  "match": {
+   "home": "U.S. MENETROL 1",
+   "away": "ENTENTE CHARBLOT 1",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
   "id": "2026-12-04T08:27:11Z-ep9634_46292_2_1-0",
   "ts": "2026-12-04T08:27:11Z",
   "type": "score",
@@ -4883,132 +5009,6 @@
    "away": "PERIGNAT F.C. 1",
    "hs": 2,
    "as": 5
-  }
- },
- {
-  "id": "2026-11-14T15:34:11Z-cup460677_2_1_2-2",
-  "ts": "2026-11-14T15:34:11Z",
-  "type": "score",
-  "teams": [
-   "F.C. AUBIEROIS 2",
-   "U.S. ENNEZAT 2"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "F.C. AUBIEROIS 2",
-   "away": "U.S. ENNEZAT 2",
-   "hs": 3,
-   "as": 5
-  }
- },
- {
-  "id": "2026-11-14T15:34:11Z-cup460677_2_2_2-3",
-  "ts": "2026-11-14T15:34:11Z",
-  "type": "score",
-  "teams": [
-   "C.O. VEYRE MONTON 2",
-   "F.C. AYDAT 1"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "C.O. VEYRE MONTON 2",
-   "away": "F.C. AYDAT 1",
-   "hs": 3,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-14T15:14:05Z-cup460829_2_1_2-0",
-  "ts": "2026-11-14T15:14:05Z",
-  "type": "score",
-  "teams": [
-   "CLERMONT FOOT 63 2",
-   "AC. S.  MOULINS FOOTBALL 1"
-  ],
-  "cat": "u13-criterium",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "CLERMONT FOOT 63 2",
-   "away": "AC. S.  MOULINS FOOTBALL 1",
-   "hs": 2,
-   "as": 3
-  }
- },
- {
-  "id": "2026-11-14T15:14:05Z-cup460829_2_1_2-1",
-  "ts": "2026-11-14T15:14:05Z",
-  "type": "score",
-  "teams": [
-   "ENT. NORD LOZERE F. 1",
-   "A.S. MONTFERRANDAISE 3"
-  ],
-  "cat": "u13-criterium",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "ENT. NORD LOZERE F. 1",
-   "away": "A.S. MONTFERRANDAISE 3",
-   "hs": 3,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-14T15:14:05Z-cup460673_2_3_2-2",
-  "ts": "2026-11-14T15:14:05Z",
-  "type": "score",
-  "teams": [
-   "C.S. PONT DU CHATEAU 1",
-   "GJ SCB FOOT 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "C.S. PONT DU CHATEAU 1",
-   "away": "GJ SCB FOOT 1",
-   "hs": 3,
-   "as": 0
-  }
- },
- {
-  "id": "2026-11-14T15:14:05Z-cup460675_2_3_2-3",
-  "ts": "2026-11-14T15:14:05Z",
-  "type": "score",
-  "teams": [
-   "F.C. AUBIEROIS 1",
-   "F.C. BLANZAT 1"
-  ],
-  "cat": "u13-d3",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "F.C. AUBIEROIS 1",
-   "away": "F.C. BLANZAT 1",
-   "hs": 4,
-   "as": 8
-  }
- },
- {
-  "id": "2026-11-14T15:14:05Z-cup460675_2_1_2-4",
-  "ts": "2026-11-14T15:14:05Z",
-  "type": "score",
-  "teams": [
-   "A.S. MONTFERRANDAISE 4",
-   "SANCY CHAVANON FOOT 1"
-  ],
-  "cat": "u13-d3",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "A.S. MONTFERRANDAISE 4",
-   "away": "SANCY CHAVANON FOOT 1",
-   "hs": 11,
-   "as": 2
   }
  }
 ]
