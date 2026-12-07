@@ -30,38 +30,38 @@
   {
    "home": "U.S. VIC LE COMTE 1",
    "away": "C.S. PONT DU CHATEAU 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 5
   },
   {
    "home": "U.S. LES MARTRES DE VEYRE 2",
    "away": "F.C. PLAUZAT-CHAMPEIX 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 7
   },
   {
    "home": "E.S. ST GERMINOISE 1",
    "away": "LEMPDES SP. 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 2
   },
   {
    "home": "C.S. PONT DU CHATEAU 1",
    "away": "F.C. PLAUZAT-CHAMPEIX 1",
-   "hs": null,
-   "as": null
+   "hs": 6,
+   "as": 0
   },
   {
    "home": "U.S. LES MARTRES DE VEYRE 2",
    "away": "LEMPDES SP. 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 10
   },
   {
    "home": "U.S. VIC LE COMTE 1",
    "away": "E.S. ST GERMINOISE 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 5
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-07T08:52:53Z",
- "last_seen": "2026-12-07T09:13:49Z",
- "last_change": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-07T15:06:24Z",
+ "last_change": "2026-12-07T15:06:24Z",
  "history": [
   {
    "ts": "2026-12-07T08:52:53Z",
@@ -113,6 +113,49 @@
      "away": "E.S. ST GERMINOISE 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-07T15:06:24Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "Plaine De Jeux Du Marais 2,  RUE DU MARAIS, 63370 LEMPDES",
+   "matchs": [
+    {
+     "home": "U.S. VIC LE COMTE 1",
+     "away": "C.S. PONT DU CHATEAU 1",
+     "hs": 0,
+     "as": 5
+    },
+    {
+     "home": "U.S. LES MARTRES DE VEYRE 2",
+     "away": "F.C. PLAUZAT-CHAMPEIX 1",
+     "hs": 0,
+     "as": 7
+    },
+    {
+     "home": "E.S. ST GERMINOISE 1",
+     "away": "LEMPDES SP. 1",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 1",
+     "away": "F.C. PLAUZAT-CHAMPEIX 1",
+     "hs": 6,
+     "as": 0
+    },
+    {
+     "home": "U.S. LES MARTRES DE VEYRE 2",
+     "away": "LEMPDES SP. 1",
+     "hs": 1,
+     "as": 10
+    },
+    {
+     "home": "U.S. VIC LE COMTE 1",
+     "away": "E.S. ST GERMINOISE 1",
+     "hs": 1,
+     "as": 5
     }
    ]
   }

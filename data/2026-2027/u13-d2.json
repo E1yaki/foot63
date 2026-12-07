@@ -1846,26 +1846,6 @@
        "last_change": "2026-12-05T15:18:20Z"
       },
       {
-       "id": "cup460674_2_2_5_2",
-       "start": "2026-12-05T14:00",
-       "lieu": "STADE ETIENNE BONHOMME, AVENUE PIERRE DE COUBERTIN, COURPIERE",
-       "organisateur": "",
-       "equipes": [
-        "GJ SCB FOOT 2",
-        "U.S. COURPIEROISE 1"
-       ],
-       "matchs": [
-        {
-         "home": "U.S. COURPIEROISE 1",
-         "away": "GJ SCB FOOT 2",
-         "hs": null,
-         "as": null
-        }
-       ],
-       "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
-      },
-      {
        "id": "cup460674_2_2_5_3",
        "start": "2026-12-05T14:00",
        "lieu": "STADE GUSTAVE LIGNE, CHEMIN DES TORRENTS, PESCHADOIRES",
@@ -1904,6 +1884,26 @@
        ],
        "heure_connue": true,
        "last_change": "2026-11-19T16:22:06Z"
+      },
+      {
+       "id": "cup460674_2_2_5_2",
+       "start": "2026-12-16T14:00",
+       "lieu": "STADE ETIENNE BONHOMME, AVENUE PIERRE DE COUBERTIN, COURPIERE",
+       "organisateur": "",
+       "equipes": [
+        "GJ SCB FOOT 2",
+        "U.S. COURPIEROISE 1"
+       ],
+       "matchs": [
+        {
+         "home": "U.S. COURPIEROISE 1",
+         "away": "GJ SCB FOOT 2",
+         "hs": null,
+         "as": null
+        }
+       ],
+       "heure_connue": true,
+       "last_change": "2026-12-07T15:06:24Z"
       },
       {
        "id": "cup460674_2_2_3_3",
@@ -2510,5 +2510,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-06T10:37:36Z"
+ "updated_at": "2026-12-07T15:06:24Z"
 }

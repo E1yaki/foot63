@@ -6,7 +6,7 @@
  "phase_label": "Phase 2",
  "poule": "2",
  "poule_label": "POULE B",
- "start": "2026-12-05T14:00",
+ "start": "2026-12-16T14:00",
  "heure_connue": true,
  "lieu": "STADE ETIENNE BONHOMME, AVENUE PIERRE DE COUBERTIN, COURPIERE",
  "organisateur": "",
@@ -31,12 +31,25 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-07T09:13:49Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-07T15:06:24Z",
+ "last_change": "2026-12-07T15:06:24Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
    "start": "2026-12-05T14:00",
+   "lieu": "STADE ETIENNE BONHOMME, AVENUE PIERRE DE COUBERTIN, COURPIERE",
+   "matchs": [
+    {
+     "home": "U.S. COURPIEROISE 1",
+     "away": "GJ SCB FOOT 2",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-07T15:06:24Z",
+   "start": "2026-12-16T14:00",
    "lieu": "STADE ETIENNE BONHOMME, AVENUE PIERRE DE COUBERTIN, COURPIERE",
    "matchs": [
     {

@@ -2256,7 +2256,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T09:13:49Z"
+       "last_change": "2026-12-07T15:06:24Z"
       },
       {
        "id": "ep9634_46292_3_1",
@@ -2327,42 +2327,42 @@
         {
          "home": "FOOTBALL CLUB PUY DE MUR 2",
          "away": "GROUPEMENT DE L'AUZON 2",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 4
         },
         {
          "home": "FOOTBALL CLUB PUY DE MUR 3",
          "away": "LEMPDES SP. 2",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 0
         },
         {
          "home": "GROUPEMENT DE L'AUZON 3",
          "away": "LEMPDES SP. 2",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 0
         },
         {
          "home": "GROUPEMENT DE L'AUZON 2",
          "away": "LEMPDES SP. 2",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 0
         },
         {
          "home": "FOOTBALL CLUB PUY DE MUR 3",
          "away": "LEMPDES SP. 2",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 0
         },
         {
          "home": "FOOTBALL CLUB PUY DE MUR 2",
          "away": "GROUPEMENT DE L'AUZON 3",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T08:52:53Z"
+       "last_change": "2026-12-07T15:06:24Z"
       }
      ]
     },
@@ -3277,5 +3277,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-07T09:13:49Z"
+ "updated_at": "2026-12-07T15:06:24Z"
 }
