@@ -8,7 +8,7 @@
  "poule_label": "POULE UNIQUE",
  "start": "2026-12-12T14:00",
  "heure_connue": true,
- "lieu": "Stade Dunlop 3, SANS  CHEMIN DE MAUPERTUIS, MONTLUCON",
+ "lieu": "STADE DES ÎLETS, RUE DES FAUCHEROUX, MONTLUCON",
  "organisateur": "",
  "equipes": [
   "MONTLUCON FOOTBALL 1",
@@ -31,13 +31,26 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-08T09:13:09Z",
- "last_change": "2026-11-19T16:22:06Z",
+ "last_seen": "2026-12-08T12:43:29Z",
+ "last_change": "2026-12-08T12:43:29Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
    "start": "2026-12-12T14:00",
    "lieu": "Stade Dunlop 3, SANS  CHEMIN DE MAUPERTUIS, MONTLUCON",
+   "matchs": [
+    {
+     "home": "MONTLUCON FOOTBALL 1",
+     "away": "S.A. THIERNOIS 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-08T12:43:29Z",
+   "start": "2026-12-12T14:00",
+   "lieu": "STADE DES ÎLETS, RUE DES FAUCHEROUX, MONTLUCON",
    "matchs": [
     {
      "home": "MONTLUCON FOOTBALL 1",

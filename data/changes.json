@@ -1,5 +1,360 @@
 [
  {
+  "id": "2026-12-08T12:43:29Z-ep9634_46281_3_1-0",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "F.C. RIOMOIS 1",
+   "CLERMONT FOOT 63 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "7",
+  "match": {
+   "home": "F.C. RIOMOIS 1",
+   "away": "CLERMONT FOOT 63 1",
+   "hs": 0,
+   "as": 2
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46281_3_1-1",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "A.S.  MONTFERRANDAISE 2",
+   "CLERMONT ACADEMY 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "7",
+  "match": {
+   "home": "A.S.  MONTFERRANDAISE 2",
+   "away": "CLERMONT ACADEMY 1",
+   "hs": 3,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46281_3_1-2",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "F.C. CHATEL GUYON 1",
+   "F.C. CHAMALIERES 2"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "7",
+  "match": {
+   "home": "F.C. CHATEL GUYON 1",
+   "away": "F.C. CHAMALIERES 2",
+   "hs": 0,
+   "as": 3
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46281_3_1-3",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "F.C. RIOMOIS 1",
+   "A.S.  MONTFERRANDAISE 2"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "7",
+  "match": {
+   "home": "F.C. RIOMOIS 1",
+   "away": "A.S.  MONTFERRANDAISE 2",
+   "hs": 2,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46281_3_1-4",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "CLERMONT ACADEMY 1",
+   "F.C. CHATEL GUYON 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "7",
+  "match": {
+   "home": "CLERMONT ACADEMY 1",
+   "away": "F.C. CHATEL GUYON 1",
+   "hs": 1,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46281_3_1-5",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "F.C. CHAMALIERES 2",
+   "CLERMONT FOOT 63 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "7",
+  "match": {
+   "home": "F.C. CHAMALIERES 2",
+   "away": "CLERMONT FOOT 63 1",
+   "hs": 0,
+   "as": 12
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46292_2_1-6",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 2",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46279_4_1-7",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "DOMES SANCY FOOT 2",
+   "F.C. CHAMALIERES 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "5",
+  "match": {
+   "home": "DOMES SANCY FOOT 2",
+   "away": "F.C. CHAMALIERES 1",
+   "hs": 0,
+   "as": 3
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46279_4_1-8",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "ESP. CEYRATOISE 1",
+   "A. S. CLERMONT SAINT JACQUES FOOT 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "5",
+  "match": {
+   "home": "ESP. CEYRATOISE 1",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+   "hs": 1,
+   "as": 4
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46279_4_1-9",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "F.C. AUBIEROIS 1",
+   "U.S. LES MARTRES DE VEYRE 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "5",
+  "match": {
+   "home": "F.C. AUBIEROIS 1",
+   "away": "U.S. LES MARTRES DE VEYRE 1",
+   "hs": 0,
+   "as": 3
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46279_4_1-10",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "F.C. CHAMALIERES 1",
+   "A. S. CLERMONT SAINT JACQUES FOOT 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "5",
+  "match": {
+   "home": "F.C. CHAMALIERES 1",
+   "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
+   "hs": 1,
+   "as": 4
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46279_4_1-11",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "ESP. CEYRATOISE 1",
+   "U.S. LES MARTRES DE VEYRE 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "5",
+  "match": {
+   "home": "ESP. CEYRATOISE 1",
+   "away": "U.S. LES MARTRES DE VEYRE 1",
+   "hs": 1,
+   "as": 2
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46279_4_1-12",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "DOMES SANCY FOOT 2",
+   "F.C. AUBIEROIS 1"
+  ],
+  "cat": "u11-elite",
+  "phase": 2,
+  "poule": "5",
+  "match": {
+   "home": "DOMES SANCY FOOT 2",
+   "away": "F.C. AUBIEROIS 1",
+   "hs": 0,
+   "as": 4
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46289_4_1-13",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "U.S. ST GERVAISIENNE 1",
+   "VAL DE SIOULE FOOT 1"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "15",
+  "match": {
+   "home": "U.S. ST GERVAISIENNE 1",
+   "away": "VAL DE SIOULE FOOT 1",
+   "hs": 1,
+   "as": 5
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46289_4_1-14",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "HAUTE COMBRAILLE FOOT 1",
+   "DOMES SANCY FOOT 1"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "15",
+  "match": {
+   "home": "HAUTE COMBRAILLE FOOT 1",
+   "away": "DOMES SANCY FOOT 1",
+   "hs": 6,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46289_4_1-15",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "U.S. ST GEORGES LES ANCIZES 1",
+   "VAL DE SIOULE FOOT 1"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "15",
+  "match": {
+   "home": "U.S. ST GEORGES LES ANCIZES 1",
+   "away": "VAL DE SIOULE FOOT 1",
+   "hs": 0,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46289_4_1-16",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "U.S. ST GERVAISIENNE 1",
+   "DOMES SANCY FOOT 1"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "15",
+  "match": {
+   "home": "U.S. ST GERVAISIENNE 1",
+   "away": "DOMES SANCY FOOT 1",
+   "hs": 6,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46289_4_1-17",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "U.S. ST GEORGES LES ANCIZES 1",
+   "HAUTE COMBRAILLE FOOT 1"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "15",
+  "match": {
+   "home": "U.S. ST GEORGES LES ANCIZES 1",
+   "away": "HAUTE COMBRAILLE FOOT 1",
+   "hs": 1,
+   "as": 2
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-ep9634_46292_4_1-18",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "score",
+  "teams": [
+   "FOOTBALL CLUB PUY DE MUR 3",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "FOOTBALL CLUB PUY DE MUR 3",
+   "away": "LEMPDES SP. 2",
+   "hs": 1,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-08T12:43:29Z-cup460829_2_1_6_4-19",
+  "ts": "2026-12-08T12:43:29Z",
+  "type": "report",
+  "teams": [
+   "MONTLUCON FOOTBALL 1",
+   "S.A. THIERNOIS 1"
+  ],
+  "cat": "u13-criterium",
+  "phase": 2,
+  "poule": "1",
+  "text": "Plateau modifié : 2026-12-12 à 14:00"
+ },
+ {
   "id": "2026-12-08T09:13:09Z-ep9634_46292_2_1-0",
   "ts": "2026-12-08T09:13:09Z",
   "type": "score",
@@ -4660,366 +5015,6 @@
    "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
    "hs": 3,
    "as": 0
-  }
- },
- {
-  "id": "2026-11-23T08:02:26Z-ep9634_46275_2_1-3",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "S.A. THIERNOIS 1",
-   "F.C. LEZOUX 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "S.A. THIERNOIS 1",
-   "away": "F.C. LEZOUX 1",
-   "hs": 3,
-   "as": 0
-  }
- },
- {
-  "id": "2026-11-23T08:02:26Z-ep9634_46275_2_1-4",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-   "REV.AM.S. BEAUREGARD L'EVEQUE 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-   "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-   "hs": 1,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-23T08:02:26Z-ep9634_46275_2_1-5",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "C.S. PONT DE DORE 1",
-   "U.S. MARINGUOISE 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "C.S. PONT DE DORE 1",
-   "away": "U.S. MARINGUOISE 1",
-   "hs": 2,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-23T08:02:26Z-ep9634_46283_2_1-6",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "U.S. MENETROL 1",
-   "ENTENTE CHARBLOT 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "9",
-  "match": {
-   "home": "U.S. MENETROL 1",
-   "away": "ENTENTE CHARBLOT 1",
-   "hs": 1,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-23T08:02:26Z-ep9634_46283_2_1-7",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "U.S. MENETROL 2",
-   "GJ SCB FOOT 2"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "9",
-  "match": {
-   "home": "U.S. MENETROL 2",
-   "away": "GJ SCB FOOT 2",
-   "hs": 0,
-   "as": 5
-  }
- },
- {
-  "id": "2026-11-23T08:02:26Z-ep9634_46283_2_1-8",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "F.C. NORD LIMAGNE 2",
-   "U.S. MOZAC 2"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "9",
-  "match": {
-   "home": "F.C. NORD LIMAGNE 2",
-   "away": "U.S. MOZAC 2",
-   "hs": 0,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-23T08:02:26Z-ep9634_46283_2_1-9",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "U.S. MENETROL 2",
-   "ENTENTE CHARBLOT 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "9",
-  "match": {
-   "home": "U.S. MENETROL 2",
-   "away": "ENTENTE CHARBLOT 1",
-   "hs": 0,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-23T08:02:26Z-ep9634_46283_2_1-10",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "U.S. MENETROL 1",
-   "U.S. MOZAC 2"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "9",
-  "match": {
-   "home": "U.S. MENETROL 1",
-   "away": "U.S. MOZAC 2",
-   "hs": 4,
-   "as": 0
-  }
- },
- {
-  "id": "2026-11-23T08:02:26Z-ep9634_46283_2_1-11",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "F.C. NORD LIMAGNE 2",
-   "GJ SCB FOOT 2"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "9",
-  "match": {
-   "home": "F.C. NORD LIMAGNE 2",
-   "away": "GJ SCB FOOT 2",
-   "hs": 0,
-   "as": 0
-  }
- },
- {
-  "id": "2026-11-23T08:02:26Z-cup460674_2_3_3_3-12",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "F. C. CLERMONT METROPOLE 2",
-   "CLERMONT FOOT 63 3"
-  ],
-  "cat": "u13-d2",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "F. C. CLERMONT METROPOLE 2",
-   "away": "CLERMONT FOOT 63 3",
-   "hs": 3,
-   "as": 8
-  }
- },
- {
-  "id": "2026-11-22T12:21:30Z-ep9634_46276_2_1-0",
-  "ts": "2026-11-22T12:21:30Z",
-  "type": "score",
-  "teams": [
-   "S.C. BILLOMOIS 1",
-   "ENT.F.C. ST AMANT ET TALLENDE 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "S.C. BILLOMOIS 1",
-   "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
-   "hs": 1,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-22T12:21:30Z-ep9634_46276_2_1-1",
-  "ts": "2026-11-22T12:21:30Z",
-  "type": "score",
-  "teams": [
-   "C.S. PONT DU CHATEAU 2",
-   "UNION SPORTIVE BASSIN MINIER 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "C.S. PONT DU CHATEAU 2",
-   "away": "UNION SPORTIVE BASSIN MINIER 1",
-   "hs": 0,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-22T12:21:30Z-ep9634_46276_2_1-2",
-  "ts": "2026-11-22T12:21:30Z",
-  "type": "score",
-  "teams": [
-   "FOOTBALL CLUB PUY DE MUR 1",
-   "U.S. ISSOIRE A. DU MAS 3"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "FOOTBALL CLUB PUY DE MUR 1",
-   "away": "U.S. ISSOIRE A. DU MAS 3",
-   "hs": 3,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-22T12:21:30Z-ep9634_46276_2_1-3",
-  "ts": "2026-11-22T12:21:30Z",
-  "type": "score",
-  "teams": [
-   "C.S. PONT DU CHATEAU 2",
-   "ENT.F.C. ST AMANT ET TALLENDE 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "C.S. PONT DU CHATEAU 2",
-   "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
-   "hs": 0,
-   "as": 3
-  }
- },
- {
-  "id": "2026-11-22T12:21:30Z-ep9634_46276_2_1-4",
-  "ts": "2026-11-22T12:21:30Z",
-  "type": "score",
-  "teams": [
-   "S.C. BILLOMOIS 1",
-   "U.S. ISSOIRE A. DU MAS 3"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "S.C. BILLOMOIS 1",
-   "away": "U.S. ISSOIRE A. DU MAS 3",
-   "hs": 5,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-22T12:21:30Z-ep9634_46276_2_1-5",
-  "ts": "2026-11-22T12:21:30Z",
-  "type": "score",
-  "teams": [
-   "FOOTBALL CLUB PUY DE MUR 1",
-   "UNION SPORTIVE BASSIN MINIER 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "FOOTBALL CLUB PUY DE MUR 1",
-   "away": "UNION SPORTIVE BASSIN MINIER 1",
-   "hs": 3,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-22T12:21:30Z-cup460677_2_2_3_3-6",
-  "ts": "2026-11-22T12:21:30Z",
-  "type": "score",
-  "teams": [
-   "F.C. AYDAT 1",
-   "A.S. ROMAGNAT 1"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "F.C. AYDAT 1",
-   "away": "A.S. ROMAGNAT 1",
-   "hs": 2,
-   "as": 3
-  }
- },
- {
-  "id": "2026-11-21T16:28:02Z-ep9634_46277_2_1-0",
-  "ts": "2026-11-21T16:28:02Z",
-  "type": "score",
-  "teams": [
-   "U.S. VIC LE COMTE 1",
-   "E.S. ST GERMINOISE 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "U.S. VIC LE COMTE 1",
-   "away": "E.S. ST GERMINOISE 1",
-   "hs": 0,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-21T16:28:02Z-ep9634_46277_2_1-1",
-  "ts": "2026-11-21T16:28:02Z",
-  "type": "score",
-  "teams": [
-   "U.S. LES MARTRES DE VEYRE 2",
-   "LEMPDES SP. 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "U.S. LES MARTRES DE VEYRE 2",
-   "away": "LEMPDES SP. 1",
-   "hs": 1,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-21T16:28:02Z-ep9634_46277_2_1-2",
-  "ts": "2026-11-21T16:28:02Z",
-  "type": "score",
-  "teams": [
-   "C.S. PONT DU CHATEAU 1",
-   "F.C. PLAUZAT-CHAMPEIX 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "C.S. PONT DU CHATEAU 1",
-   "away": "F.C. PLAUZAT-CHAMPEIX 1",
-   "hs": 4,
-   "as": 1
   }
  }
 ]

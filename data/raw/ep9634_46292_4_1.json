@@ -68,8 +68,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-07T08:52:53Z",
- "last_seen": "2026-12-08T09:13:09Z",
- "last_change": "2026-12-08T09:13:09Z",
+ "last_seen": "2026-12-08T12:43:29Z",
+ "last_change": "2026-12-08T12:43:29Z",
  "history": [
   {
    "ts": "2026-12-07T08:52:53Z",
@@ -202,6 +202,49 @@
   },
   {
    "ts": "2026-12-08T09:13:09Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 2",
+     "away": "GROUPEMENT DE L'AUZON 2",
+     "hs": 3,
+     "as": 4
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 3",
+     "away": "LEMPDES SP. 2",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "home": "GROUPEMENT DE L'AUZON 3",
+     "away": "LEMPDES SP. 2",
+     "hs": 0,
+     "as": 0
+    },
+    {
+     "home": "GROUPEMENT DE L'AUZON 2",
+     "away": "LEMPDES SP. 2",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 3",
+     "away": "LEMPDES SP. 2",
+     "hs": 0,
+     "as": 0
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 2",
+     "away": "GROUPEMENT DE L'AUZON 3",
+     "hs": 4,
+     "as": 3
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-08T12:43:29Z",
    "start": "2026-12-05T10:00",
    "lieu": "",
    "matchs": [

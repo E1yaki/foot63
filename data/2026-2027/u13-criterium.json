@@ -445,7 +445,7 @@
       {
        "id": "cup460829_2_1_6_4",
        "start": "2026-12-12T14:00",
-       "lieu": "Stade Dunlop 3, SANS  CHEMIN DE MAUPERTUIS, MONTLUCON",
+       "lieu": "STADE DES ÎLETS, RUE DES FAUCHEROUX, MONTLUCON",
        "organisateur": "",
        "equipes": [
         "MONTLUCON FOOTBALL 1",
@@ -460,7 +460,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-08T12:43:29Z"
       },
       {
        "id": "cup460829_2_1_5_3",
@@ -551,7 +551,7 @@
    ]
   }
  ],
- "updated_at": "2026-12-05T15:18:20Z",
+ "updated_at": "2026-12-08T12:43:29Z",
  "depts": {
   "CLERMONT FOOT 63 2": "63",
   "A.S. MONTFERRANDAISE 3": "63",

@@ -1171,42 +1171,42 @@
         {
          "home": "DOMES SANCY FOOT 2",
          "away": "F.C. CHAMALIERES 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 3
         },
         {
          "home": "ESP. CEYRATOISE 1",
          "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 4
         },
         {
          "home": "F.C. AUBIEROIS 1",
          "away": "U.S. LES MARTRES DE VEYRE 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 3
         },
         {
          "home": "F.C. CHAMALIERES 1",
          "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 4
         },
         {
          "home": "ESP. CEYRATOISE 1",
          "away": "U.S. LES MARTRES DE VEYRE 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         },
         {
          "home": "DOMES SANCY FOOT 2",
          "away": "F.C. AUBIEROIS 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 4
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T08:52:53Z"
+       "last_change": "2026-12-08T12:43:29Z"
       }
      ]
     },
@@ -1565,42 +1565,42 @@
         {
          "home": "F.C. RIOMOIS 1",
          "away": "CLERMONT FOOT 63 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 2
         },
         {
          "home": "A.S.  MONTFERRANDAISE 2",
          "away": "CLERMONT ACADEMY 1",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 0
         },
         {
          "home": "F.C. CHATEL GUYON 1",
          "away": "F.C. CHAMALIERES 2",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 3
         },
         {
          "home": "F.C. RIOMOIS 1",
          "away": "A.S.  MONTFERRANDAISE 2",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         },
         {
          "home": "CLERMONT ACADEMY 1",
          "away": "F.C. CHATEL GUYON 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 1
         },
         {
          "home": "F.C. CHAMALIERES 2",
          "away": "CLERMONT FOOT 63 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 12
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T08:52:53Z"
+       "last_change": "2026-12-08T12:43:29Z"
       },
       {
        "id": "ep9634_46281_4_1",
@@ -1879,5 +1879,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-08T07:25:18Z"
+ "updated_at": "2026-12-08T12:43:29Z"
 }
