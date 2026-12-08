@@ -30,38 +30,38 @@
   {
    "home": "S.C. BILLOMOIS 1",
    "away": "FOOTBALL CLUB PUY DE MUR 1",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 1
   },
   {
    "home": "C.S. PONT DU CHATEAU 2",
    "away": "U.S. ISSOIRE A. DU MAS 3",
-   "hs": null,
-   "as": null
+   "hs": 4,
+   "as": 1
   },
   {
    "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
    "away": "UNION SPORTIVE BASSIN MINIER 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 3
   },
   {
    "home": "FOOTBALL CLUB PUY DE MUR 1",
    "away": "U.S. ISSOIRE A. DU MAS 3",
-   "hs": null,
-   "as": null
+   "hs": 12,
+   "as": 0
   },
   {
    "home": "C.S. PONT DU CHATEAU 2",
    "away": "UNION SPORTIVE BASSIN MINIER 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 0
   },
   {
    "home": "S.C. BILLOMOIS 1",
    "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 1
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-07T08:52:53Z",
- "last_seen": "2026-12-07T15:06:24Z",
- "last_change": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-08T07:25:18Z",
+ "last_change": "2026-12-08T07:25:18Z",
  "history": [
   {
    "ts": "2026-12-07T08:52:53Z",
@@ -113,6 +113,49 @@
      "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-08T07:25:18Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "STADE DU PERRET - AUZAT, BOURG, 63570 AUZAT LA COMBELLE",
+   "matchs": [
+    {
+     "home": "S.C. BILLOMOIS 1",
+     "away": "FOOTBALL CLUB PUY DE MUR 1",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 2",
+     "away": "U.S. ISSOIRE A. DU MAS 3",
+     "hs": 4,
+     "as": 1
+    },
+    {
+     "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "away": "UNION SPORTIVE BASSIN MINIER 1",
+     "hs": 1,
+     "as": 3
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 1",
+     "away": "U.S. ISSOIRE A. DU MAS 3",
+     "hs": 12,
+     "as": 0
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 2",
+     "away": "UNION SPORTIVE BASSIN MINIER 1",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "home": "S.C. BILLOMOIS 1",
+     "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
+     "hs": 0,
+     "as": 1
     }
    ]
   }

@@ -1206,42 +1206,42 @@
         {
          "home": "UNION SPORTIVE BASSIN MINIER 2",
          "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 3
         },
         {
          "home": "E.S. ST GERMINOISE 2",
          "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 4
         },
         {
          "home": "ENT.F.C. ST AMANT ET TALLENDE 2",
          "away": "F.C. COURNON D AUVERGNE 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 0
         },
         {
          "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
          "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         },
         {
          "home": "E.S. ST GERMINOISE 2",
          "away": "F.C. COURNON D AUVERGNE 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 8
         },
         {
          "home": "UNION SPORTIVE BASSIN MINIER 2",
          "away": "ENT.F.C. ST AMANT ET TALLENDE 2",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 4
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T08:52:53Z"
+       "last_change": "2026-12-08T07:25:18Z"
       }
      ]
     },
@@ -2256,7 +2256,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T15:06:24Z"
+       "last_change": "2026-12-08T07:25:18Z"
       },
       {
        "id": "ep9634_46292_3_1",
@@ -2362,7 +2362,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T15:06:24Z"
+       "last_change": "2026-12-08T07:25:18Z"
       }
      ]
     },
@@ -3277,5 +3277,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-07T15:06:24Z"
+ "updated_at": "2026-12-08T07:25:18Z"
 }

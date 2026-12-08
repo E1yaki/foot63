@@ -251,42 +251,42 @@
         {
          "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
          "away": "C.S. PONT DE DORE 1",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 0
         },
         {
          "home": "S.A. THIERNOIS 1",
          "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 0
         },
         {
          "home": "F.C. LEZOUX 1",
          "away": "U.S. MARINGUOISE 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         },
         {
          "home": "C.S. PONT DE DORE 1",
          "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 2
         },
         {
          "home": "S.A. THIERNOIS 1",
          "away": "U.S. MARINGUOISE 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         },
         {
          "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
          "away": "F.C. LEZOUX 1",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T08:52:53Z"
+       "last_change": "2026-12-08T07:25:18Z"
       }
      ]
     },
@@ -481,42 +481,42 @@
         {
          "home": "S.C. BILLOMOIS 1",
          "away": "FOOTBALL CLUB PUY DE MUR 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         },
         {
          "home": "C.S. PONT DU CHATEAU 2",
          "away": "U.S. ISSOIRE A. DU MAS 3",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 1
         },
         {
          "home": "ENT.F.C. ST AMANT ET TALLENDE 1",
          "away": "UNION SPORTIVE BASSIN MINIER 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 3
         },
         {
          "home": "FOOTBALL CLUB PUY DE MUR 1",
          "away": "U.S. ISSOIRE A. DU MAS 3",
-         "hs": null,
-         "as": null
+         "hs": 12,
+         "as": 0
         },
         {
          "home": "C.S. PONT DU CHATEAU 2",
          "away": "UNION SPORTIVE BASSIN MINIER 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 0
         },
         {
          "home": "S.C. BILLOMOIS 1",
          "away": "ENT.F.C. ST AMANT ET TALLENDE 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T08:52:53Z"
+       "last_change": "2026-12-08T07:25:18Z"
       }
      ]
     },
@@ -1879,5 +1879,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-07T15:06:24Z"
+ "updated_at": "2026-12-08T07:25:18Z"
 }
