@@ -1,5 +1,59 @@
 [
  {
+  "id": "2026-12-08T09:13:09Z-ep9634_46292_2_1-0",
+  "ts": "2026-12-08T09:13:09Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 2",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-08T09:13:09Z-ep9634_46292_4_1-1",
+  "ts": "2026-12-08T09:13:09Z",
+  "type": "score",
+  "teams": [
+   "FOOTBALL CLUB PUY DE MUR 3",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "FOOTBALL CLUB PUY DE MUR 3",
+   "away": "LEMPDES SP. 2",
+   "hs": 1,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-08T09:13:09Z-cup460676_2_2_5_1-2",
+  "ts": "2026-12-08T09:13:09Z",
+  "type": "score",
+  "teams": [
+   "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
+   "PERIGNAT F.C. 1"
+  ],
+  "cat": "u13-d4",
+  "phase": 2,
+  "poule": "2",
+  "match": {
+   "home": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
+   "away": "PERIGNAT F.C. 1",
+   "hs": 3,
+   "as": 5
+  }
+ },
+ {
   "id": "2026-12-08T07:25:18Z-ep9634_46292_2_1-0",
   "ts": "2026-12-08T07:25:18Z",
   "type": "score",
@@ -4966,60 +5020,6 @@
    "away": "F.C. PLAUZAT-CHAMPEIX 1",
    "hs": 4,
    "as": 1
-  }
- },
- {
-  "id": "2026-11-21T16:28:02Z-ep9634_46277_2_1-3",
-  "ts": "2026-11-21T16:28:02Z",
-  "type": "score",
-  "teams": [
-   "U.S. LES MARTRES DE VEYRE 2",
-   "E.S. ST GERMINOISE 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "U.S. LES MARTRES DE VEYRE 2",
-   "away": "E.S. ST GERMINOISE 1",
-   "hs": 0,
-   "as": 6
-  }
- },
- {
-  "id": "2026-11-21T16:28:02Z-ep9634_46277_2_1-4",
-  "ts": "2026-11-21T16:28:02Z",
-  "type": "score",
-  "teams": [
-   "U.S. VIC LE COMTE 1",
-   "F.C. PLAUZAT-CHAMPEIX 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "U.S. VIC LE COMTE 1",
-   "away": "F.C. PLAUZAT-CHAMPEIX 1",
-   "hs": 1,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-21T16:28:02Z-ep9634_46277_2_1-5",
-  "ts": "2026-11-21T16:28:02Z",
-  "type": "score",
-  "teams": [
-   "C.S. PONT DU CHATEAU 1",
-   "LEMPDES SP. 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "C.S. PONT DU CHATEAU 1",
-   "away": "LEMPDES SP. 1",
-   "hs": 2,
-   "as": 0
   }
  }
 ]

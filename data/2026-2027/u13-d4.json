@@ -571,12 +571,12 @@
         {
          "home": "AM. LAIQ. S. DE BESSE EGLISENEUVE 1",
          "away": "PERIGNAT F.C. 1",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 5
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-04T08:03:26Z"
+       "last_change": "2026-12-08T09:13:09Z"
       },
       {
        "id": "cup460676_2_2_5_3",
@@ -1247,5 +1247,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-06T10:37:36Z"
+ "updated_at": "2026-12-08T09:13:09Z"
 }
