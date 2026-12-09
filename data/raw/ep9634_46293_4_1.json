@@ -30,38 +30,38 @@
   {
    "home": "A.S. ROYAT A.C. 1",
    "away": "CLERMONT FOOT 63 3",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 1
   },
   {
    "home": "A.S. ROYAT A.C. 2",
    "away": "FOOTBALL CLUB GERZAT 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 3
   },
   {
    "home": "A. OUVOIMOJA 1",
    "away": "FOOTBALL CLUB GERZAT 2",
-   "hs": null,
-   "as": null
+   "hs": 7,
+   "as": 0
   },
   {
    "home": "CLERMONT FOOT 63 3",
    "away": "FOOTBALL CLUB GERZAT 1",
-   "hs": null,
-   "as": null
+   "hs": 4,
+   "as": 0
   },
   {
    "home": "A.S. ROYAT A.C. 2",
    "away": "FOOTBALL CLUB GERZAT 2",
-   "hs": null,
-   "as": null
+   "hs": 4,
+   "as": 0
   },
   {
    "home": "A.S. ROYAT A.C. 1",
    "away": "A. OUVOIMOJA 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 0
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-07T08:52:53Z",
- "last_seen": "2026-12-08T12:43:29Z",
- "last_change": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-09T07:15:22Z",
+ "last_change": "2026-12-09T07:15:22Z",
  "history": [
   {
    "ts": "2026-12-07T08:52:53Z",
@@ -113,6 +113,49 @@
      "away": "A. OUVOIMOJA 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-09T07:15:22Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "STADE DE LA LUMINERIE, RUE JULES GUESDE, 63360 GERZAT",
+   "matchs": [
+    {
+     "home": "A.S. ROYAT A.C. 1",
+     "away": "CLERMONT FOOT 63 3",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "home": "A.S. ROYAT A.C. 2",
+     "away": "FOOTBALL CLUB GERZAT 1",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "home": "A. OUVOIMOJA 1",
+     "away": "FOOTBALL CLUB GERZAT 2",
+     "hs": 7,
+     "as": 0
+    },
+    {
+     "home": "CLERMONT FOOT 63 3",
+     "away": "FOOTBALL CLUB GERZAT 1",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "A.S. ROYAT A.C. 2",
+     "away": "FOOTBALL CLUB GERZAT 2",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "A.S. ROYAT A.C. 1",
+     "away": "A. OUVOIMOJA 1",
+     "hs": 0,
+     "as": 0
     }
    ]
   }

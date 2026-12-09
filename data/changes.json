@@ -1,5 +1,149 @@
 [
  {
+  "id": "2026-12-09T07:15:22Z-ep9634_46292_2_1-0",
+  "ts": "2026-12-09T07:15:22Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 2",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-09T07:15:22Z-ep9634_46293_4_1-1",
+  "ts": "2026-12-09T07:15:22Z",
+  "type": "score",
+  "teams": [
+   "A.S. ROYAT A.C. 1",
+   "CLERMONT FOOT 63 3"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "19",
+  "match": {
+   "home": "A.S. ROYAT A.C. 1",
+   "away": "CLERMONT FOOT 63 3",
+   "hs": 2,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-12-09T07:15:22Z-ep9634_46293_4_1-2",
+  "ts": "2026-12-09T07:15:22Z",
+  "type": "score",
+  "teams": [
+   "A.S. ROYAT A.C. 2",
+   "FOOTBALL CLUB GERZAT 1"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "19",
+  "match": {
+   "home": "A.S. ROYAT A.C. 2",
+   "away": "FOOTBALL CLUB GERZAT 1",
+   "hs": 0,
+   "as": 3
+  }
+ },
+ {
+  "id": "2026-12-09T07:15:22Z-ep9634_46293_4_1-3",
+  "ts": "2026-12-09T07:15:22Z",
+  "type": "score",
+  "teams": [
+   "A. OUVOIMOJA 1",
+   "FOOTBALL CLUB GERZAT 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "19",
+  "match": {
+   "home": "A. OUVOIMOJA 1",
+   "away": "FOOTBALL CLUB GERZAT 2",
+   "hs": 7,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-09T07:15:22Z-ep9634_46293_4_1-4",
+  "ts": "2026-12-09T07:15:22Z",
+  "type": "score",
+  "teams": [
+   "CLERMONT FOOT 63 3",
+   "FOOTBALL CLUB GERZAT 1"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "19",
+  "match": {
+   "home": "CLERMONT FOOT 63 3",
+   "away": "FOOTBALL CLUB GERZAT 1",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-09T07:15:22Z-ep9634_46293_4_1-5",
+  "ts": "2026-12-09T07:15:22Z",
+  "type": "score",
+  "teams": [
+   "A.S. ROYAT A.C. 2",
+   "FOOTBALL CLUB GERZAT 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "19",
+  "match": {
+   "home": "A.S. ROYAT A.C. 2",
+   "away": "FOOTBALL CLUB GERZAT 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-09T07:15:22Z-ep9634_46293_4_1-6",
+  "ts": "2026-12-09T07:15:22Z",
+  "type": "score",
+  "teams": [
+   "A.S. ROYAT A.C. 1",
+   "A. OUVOIMOJA 1"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "19",
+  "match": {
+   "home": "A.S. ROYAT A.C. 1",
+   "away": "A. OUVOIMOJA 1",
+   "hs": 0,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-09T07:15:22Z-ep9634_46292_4_1-7",
+  "ts": "2026-12-09T07:15:22Z",
+  "type": "score",
+  "teams": [
+   "FOOTBALL CLUB PUY DE MUR 3",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "FOOTBALL CLUB PUY DE MUR 3",
+   "away": "LEMPDES SP. 2",
+   "hs": 1,
+   "as": 0
+  }
+ },
+ {
   "id": "2026-12-08T12:43:29Z-ep9634_46281_3_1-0",
   "ts": "2026-12-08T12:43:29Z",
   "type": "score",
@@ -4876,145 +5020,6 @@
    "away": "F.C. COURNON D AUVERGNE 1",
    "hs": 0,
    "as": 14
-  }
- },
- {
-  "id": "2026-11-23T10:06:34Z-ep9634_46287_2_1-8",
-  "ts": "2026-11-23T10:06:34Z",
-  "type": "score",
-  "teams": [
-   "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-   "ENT.F.C. ST AMANT ET TALLENDE 3"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "13",
-  "match": {
-   "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-   "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
-   "hs": 2,
-   "as": 0
-  }
- },
- {
-  "id": "2026-11-23T10:06:34Z-ep9634_46287_2_1-9",
-  "ts": "2026-11-23T10:06:34Z",
-  "type": "score",
-  "teams": [
-   "E.S. ST GERMINOISE 2",
-   "ENT.F.C. ST AMANT ET TALLENDE 2"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "13",
-  "match": {
-   "home": "E.S. ST GERMINOISE 2",
-   "away": "ENT.F.C. ST AMANT ET TALLENDE 2",
-   "hs": 1,
-   "as": 7
-  }
- },
- {
-  "id": "2026-11-23T10:06:34Z-ep9634_46287_2_1-10",
-  "ts": "2026-11-23T10:06:34Z",
-  "type": "score",
-  "teams": [
-   "UNION SPORTIVE BASSIN MINIER 2",
-   "ENT.F.C. ST AMANT ET TALLENDE 3"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "13",
-  "match": {
-   "home": "UNION SPORTIVE BASSIN MINIER 2",
-   "away": "ENT.F.C. ST AMANT ET TALLENDE 3",
-   "hs": 0,
-   "as": 5
-  }
- },
- {
-  "id": "2026-11-23T10:06:34Z-ep9634_46287_2_1-11",
-  "ts": "2026-11-23T10:06:34Z",
-  "type": "score",
-  "teams": [
-   "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-   "F.C. COURNON D AUVERGNE 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "13",
-  "match": {
-   "home": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-   "away": "F.C. COURNON D AUVERGNE 1",
-   "hs": 0,
-   "as": 4
-  }
- },
- {
-  "id": "2026-11-23T10:06:34Z-cup460673_2_3_4_1-12",
-  "ts": "2026-11-23T10:06:34Z",
-  "type": "report",
-  "teams": [
-   "F.C. RIOMOIS 1",
-   "GJ SCB FOOT 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "text": "Plateau modifié : 2026-11-28 à 10:30"
- },
- {
-  "id": "2026-11-23T08:02:26Z-ep9634_46275_2_1-0",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-   "F.C. LEZOUX 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 1",
-   "away": "F.C. LEZOUX 1",
-   "hs": 3,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-23T08:02:26Z-ep9634_46275_2_1-1",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "S.A. THIERNOIS 1",
-   "U.S. MARINGUOISE 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "S.A. THIERNOIS 1",
-   "away": "U.S. MARINGUOISE 1",
-   "hs": 1,
-   "as": 2
-  }
- },
- {
-  "id": "2026-11-23T08:02:26Z-ep9634_46275_2_1-2",
-  "ts": "2026-11-23T08:02:26Z",
-  "type": "score",
-  "teams": [
-   "C.S. PONT DE DORE 1",
-   "REV.AM.S. BEAUREGARD L'EVEQUE 1"
-  ],
-  "cat": "u10-u11",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "C.S. PONT DE DORE 1",
-   "away": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
-   "hs": 3,
-   "as": 0
   }
  }
 ]

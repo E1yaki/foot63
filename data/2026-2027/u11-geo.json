@@ -2250,7 +2250,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-08T12:43:29Z"
+       "last_change": "2026-12-09T07:15:22Z"
       },
       {
        "id": "ep9634_46292_3_1",
@@ -2356,7 +2356,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-08T12:43:29Z"
+       "last_change": "2026-12-09T07:15:22Z"
       }
      ]
     },
@@ -2551,42 +2551,42 @@
         {
          "home": "A.S. ROYAT A.C. 1",
          "away": "CLERMONT FOOT 63 3",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         },
         {
          "home": "A.S. ROYAT A.C. 2",
          "away": "FOOTBALL CLUB GERZAT 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 3
         },
         {
          "home": "A. OUVOIMOJA 1",
          "away": "FOOTBALL CLUB GERZAT 2",
-         "hs": null,
-         "as": null
+         "hs": 7,
+         "as": 0
         },
         {
          "home": "CLERMONT FOOT 63 3",
          "away": "FOOTBALL CLUB GERZAT 1",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 0
         },
         {
          "home": "A.S. ROYAT A.C. 2",
          "away": "FOOTBALL CLUB GERZAT 2",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 0
         },
         {
          "home": "A.S. ROYAT A.C. 1",
          "away": "A. OUVOIMOJA 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T08:52:53Z"
+       "last_change": "2026-12-09T07:15:22Z"
       }
      ]
     },
@@ -3271,5 +3271,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-08T12:43:29Z"
+ "updated_at": "2026-12-09T07:15:22Z"
 }
