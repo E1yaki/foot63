@@ -2238,7 +2238,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-10T07:56:44Z"
+       "last_change": "2026-12-10T14:49:40Z"
       },
       {
        "id": "ep9634_46292_3_1",
@@ -2344,7 +2344,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-10T07:56:44Z"
+       "last_change": "2026-12-10T14:49:40Z"
       }
      ]
     },
@@ -3217,47 +3217,35 @@
         {
          "home": "A.S.  MONTFERRANDAISE 3",
          "away": "C.S. DE VOLVIC 2",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "CLERMONT FOOT 63 4",
-         "away": "F.C. BLANZAT 2",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 0
         },
         {
          "home": "F.C. BLANZAT 1",
          "away": "F.C. CHATEL GUYON 2",
-         "hs": null,
-         "as": null
-        },
-        {
-         "home": "C.S. DE VOLVIC 2",
-         "away": "F.C. BLANZAT 2",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 1
         },
         {
          "home": "CLERMONT FOOT 63 4",
          "away": "F.C. CHATEL GUYON 2",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 0
         },
         {
          "home": "A.S.  MONTFERRANDAISE 3",
          "away": "F.C. BLANZAT 1",
-         "hs": null,
-         "as": null
+         "hs": 10,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T08:52:53Z"
+       "last_change": "2026-12-10T14:49:40Z"
       }
      ]
     }
    ]
   }
  ],
- "updated_at": "2026-12-10T07:56:44Z"
+ "updated_at": "2026-12-10T14:49:40Z"
 }

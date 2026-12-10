@@ -68,8 +68,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-07T08:52:53Z",
- "last_seen": "2026-12-10T07:56:44Z",
- "last_change": "2026-12-10T07:56:44Z",
+ "last_seen": "2026-12-10T14:49:40Z",
+ "last_change": "2026-12-10T14:49:40Z",
  "history": [
   {
    "ts": "2026-12-07T08:52:53Z",
@@ -374,6 +374,49 @@
   },
   {
    "ts": "2026-12-10T07:56:44Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "Plaine De Jeux Du Marais 2,  RUE DU MARAIS, 63370 LEMPDES",
+   "matchs": [
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 2",
+     "away": "GROUPEMENT DE L'AUZON 3",
+     "hs": 3,
+     "as": 0
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 3",
+     "away": "LEMPDES SP. 2",
+     "hs": 5,
+     "as": 0
+    },
+    {
+     "home": "GROUPEMENT DE L'AUZON 2",
+     "away": "LEMPDES SP. 2",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 3",
+     "away": "GROUPEMENT DE L'AUZON 3",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "FOOTBALL CLUB PUY DE MUR 2",
+     "away": "LEMPDES SP. 2",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "home": "GROUPEMENT DE L'AUZON 2",
+     "away": "LEMPDES SP. 2",
+     "hs": 2,
+     "as": 0
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-10T14:49:40Z",
    "start": "2026-11-21T10:00",
    "lieu": "Plaine De Jeux Du Marais 2,  RUE DU MARAIS, 63370 LEMPDES",
    "matchs": [
