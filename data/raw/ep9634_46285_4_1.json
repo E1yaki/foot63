@@ -30,38 +30,38 @@
   {
    "home": "A.S. ROMAGNAT 1",
    "away": "U.S. BEAUMONTOISE 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 2
   },
   {
    "home": "A.S. ROMAGNAT 2",
    "away": "F. C. CLERMONT METROPOLE 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 15
   },
   {
    "home": "U.S. BEAUMONTOISE 2",
    "away": "F. C. CLERMONT METROPOLE 2",
-   "hs": null,
-   "as": null
+   "hs": 4,
+   "as": 0
   },
   {
    "home": "U.S. BEAUMONTOISE 1",
    "away": "F. C. CLERMONT METROPOLE 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 2
   },
   {
    "home": "A.S. ROMAGNAT 2",
    "away": "F. C. CLERMONT METROPOLE 2",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 6
   },
   {
    "home": "A.S. ROMAGNAT 1",
    "away": "U.S. BEAUMONTOISE 2",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 3
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-07T08:52:53Z",
- "last_seen": "2026-12-09T07:15:22Z",
- "last_change": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-10T07:56:44Z",
+ "last_change": "2026-12-10T07:56:44Z",
  "history": [
   {
    "ts": "2026-12-07T08:52:53Z",
@@ -113,6 +113,49 @@
      "away": "U.S. BEAUMONTOISE 2",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-10T07:56:44Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "A.S. ROMAGNAT 1",
+     "away": "U.S. BEAUMONTOISE 1",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "home": "A.S. ROMAGNAT 2",
+     "away": "F. C. CLERMONT METROPOLE 1",
+     "hs": 1,
+     "as": 15
+    },
+    {
+     "home": "U.S. BEAUMONTOISE 2",
+     "away": "F. C. CLERMONT METROPOLE 2",
+     "hs": 4,
+     "as": 0
+    },
+    {
+     "home": "U.S. BEAUMONTOISE 1",
+     "away": "F. C. CLERMONT METROPOLE 1",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "home": "A.S. ROMAGNAT 2",
+     "away": "F. C. CLERMONT METROPOLE 2",
+     "hs": 2,
+     "as": 6
+    },
+    {
+     "home": "A.S. ROMAGNAT 1",
+     "away": "U.S. BEAUMONTOISE 2",
+     "hs": 1,
+     "as": 3
     }
    ]
   }

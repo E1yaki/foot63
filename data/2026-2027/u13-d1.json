@@ -1109,12 +1109,12 @@
         {
          "home": "U.S. VIC LE COMTE 1",
          "away": "U.S. ISSOIRE A. DU MAS 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-02T11:20:55Z"
+       "last_change": "2026-12-10T07:56:44Z"
       },
       {
        "id": "cup460673_2_1_2_1",
@@ -1765,5 +1765,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-06T10:37:36Z"
+ "updated_at": "2026-12-10T07:56:44Z"
 }

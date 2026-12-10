@@ -30,38 +30,38 @@
   {
    "home": "AULNAT SP. 1",
    "away": "A. S. CLERMONT SAINT JACQUES FOOT 2",
-   "hs": null,
-   "as": null
+   "hs": 7,
+   "as": 0
   },
   {
    "home": "AULNAT SP. 2",
    "away": "CEBAZAT SP. 3",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 0
   },
   {
    "home": "CEBAZAT SP. 2",
    "away": "PERIGNAT F.C. 1",
-   "hs": null,
-   "as": null
+   "hs": 5,
+   "as": 0
   },
   {
    "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
    "away": "CEBAZAT SP. 3",
-   "hs": null,
-   "as": null
+   "hs": 4,
+   "as": 1
   },
   {
    "home": "AULNAT SP. 2",
    "away": "PERIGNAT F.C. 1",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 4
   },
   {
    "home": "AULNAT SP. 1",
    "away": "CEBAZAT SP. 2",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 2
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-07T08:52:53Z",
- "last_seen": "2026-12-09T07:15:22Z",
- "last_change": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-10T07:56:44Z",
+ "last_change": "2026-12-10T07:56:44Z",
  "history": [
   {
    "ts": "2026-12-07T08:52:53Z",
@@ -113,6 +113,49 @@
      "away": "CEBAZAT SP. 2",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-10T07:56:44Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "STADE PIERRE DUCOURTIAL 1, AVENUE PIERRE DE COUBERTIN, 63510 AULNAT",
+   "matchs": [
+    {
+     "home": "AULNAT SP. 1",
+     "away": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "hs": 7,
+     "as": 0
+    },
+    {
+     "home": "AULNAT SP. 2",
+     "away": "CEBAZAT SP. 3",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "home": "CEBAZAT SP. 2",
+     "away": "PERIGNAT F.C. 1",
+     "hs": 5,
+     "as": 0
+    },
+    {
+     "home": "A. S. CLERMONT SAINT JACQUES FOOT 2",
+     "away": "CEBAZAT SP. 3",
+     "hs": 4,
+     "as": 1
+    },
+    {
+     "home": "AULNAT SP. 2",
+     "away": "PERIGNAT F.C. 1",
+     "hs": 0,
+     "as": 4
+    },
+    {
+     "home": "AULNAT SP. 1",
+     "away": "CEBAZAT SP. 2",
+     "hs": 2,
+     "as": 2
     }
    ]
   }

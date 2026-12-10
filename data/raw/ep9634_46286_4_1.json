@@ -30,38 +30,38 @@
   {
    "home": "F.C. AUBIEROIS 2",
    "away": "ECUREUILS FRANC ROSIER 2",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 2
   },
   {
    "home": "F.C. AUBIEROIS 3",
    "away": "ESP. CEYRATOISE 2",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 5
   },
   {
    "home": "ECUREUILS FRANC ROSIER 3",
    "away": "U. J. CLERMONTOISE 1",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 4
   },
   {
    "home": "ECUREUILS FRANC ROSIER 2",
    "away": "ESP. CEYRATOISE 2",
-   "hs": null,
-   "as": null
+   "hs": 5,
+   "as": 2
   },
   {
    "home": "F.C. AUBIEROIS 3",
    "away": "U. J. CLERMONTOISE 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 6
   },
   {
    "home": "F.C. AUBIEROIS 2",
    "away": "ECUREUILS FRANC ROSIER 3",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 4
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-07T08:52:53Z",
- "last_seen": "2026-12-09T07:15:22Z",
- "last_change": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-10T07:56:44Z",
+ "last_change": "2026-12-10T07:56:44Z",
  "history": [
   {
    "ts": "2026-12-07T08:52:53Z",
@@ -113,6 +113,49 @@
      "away": "ECUREUILS FRANC ROSIER 3",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-10T07:56:44Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "STADE COLONEL BOUTET, 59 RUE DU RESSORT, TERRAIN ECUREUILS FRANC ROSIER, 63100 CLERMONT FERRAND",
+   "matchs": [
+    {
+     "home": "F.C. AUBIEROIS 2",
+     "away": "ECUREUILS FRANC ROSIER 2",
+     "hs": 2,
+     "as": 2
+    },
+    {
+     "home": "F.C. AUBIEROIS 3",
+     "away": "ESP. CEYRATOISE 2",
+     "hs": 1,
+     "as": 5
+    },
+    {
+     "home": "ECUREUILS FRANC ROSIER 3",
+     "away": "U. J. CLERMONTOISE 1",
+     "hs": 2,
+     "as": 4
+    },
+    {
+     "home": "ECUREUILS FRANC ROSIER 2",
+     "away": "ESP. CEYRATOISE 2",
+     "hs": 5,
+     "as": 2
+    },
+    {
+     "home": "F.C. AUBIEROIS 3",
+     "away": "U. J. CLERMONTOISE 1",
+     "hs": 1,
+     "as": 6
+    },
+    {
+     "home": "F.C. AUBIEROIS 2",
+     "away": "ECUREUILS FRANC ROSIER 3",
+     "hs": 1,
+     "as": 4
     }
    ]
   }

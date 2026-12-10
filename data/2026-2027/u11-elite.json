@@ -1855,8 +1855,8 @@
         {
          "home": "U.S. ENNEZAT 1",
          "away": "CEBAZAT SP. 1",
-         "hs": 3,
-         "as": 1
+         "hs": 1,
+         "as": 3
         },
         {
          "home": "GROUPEMENT FORMATEUR LIMAGNE 1",
@@ -1872,12 +1872,12 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T08:52:53Z"
+       "last_change": "2026-12-10T07:56:44Z"
       }
      ]
     }
    ]
   }
  ],
- "updated_at": "2026-12-08T12:43:29Z"
+ "updated_at": "2026-12-10T07:56:44Z"
 }
