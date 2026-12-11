@@ -50,6 +50,18 @@
    "away": "CLERMONT FOOT 63 1",
    "hs": 0,
    "as": 8
+  },
+  {
+   "home": "CLERMONT ACADEMY 1",
+   "away": "F.C. CHATEL GUYON 1",
+   "hs": 0,
+   "as": 3
+  },
+  {
+   "home": "F.C. RIOMOIS 1",
+   "away": "CLERMONT ACADEMY 1",
+   "hs": 3,
+   "as": 0
   }
  ],
  "score_illisible": false,
@@ -58,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-07T08:52:53Z",
- "last_seen": "2026-12-10T14:49:40Z",
- "last_change": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-11T07:25:34Z",
+ "last_change": "2026-12-11T07:25:34Z",
  "history": [
   {
    "ts": "2026-12-07T08:52:53Z",
@@ -89,6 +101,49 @@
      "away": "CLERMONT FOOT 63 1",
      "hs": 0,
      "as": 8
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-11T07:25:34Z",
+   "start": "2026-11-14T10:00",
+   "lieu": "COMPLEXE SPORTIF CLAUDE WOLFF, LE COLOMBIER, VOIE ROMAINE, 63400 CHAMALIERES",
+   "matchs": [
+    {
+     "home": "F.C. RIOMOIS 1",
+     "away": "A.S.  MONTFERRANDAISE 2",
+     "hs": 2,
+     "as": 3
+    },
+    {
+     "home": "F.C. CHAMALIERES 2",
+     "away": "CLERMONT FOOT 63 1",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "home": "A.S.  MONTFERRANDAISE 2",
+     "away": "F.C. CHAMALIERES 2",
+     "hs": 6,
+     "as": 0
+    },
+    {
+     "home": "F.C. CHATEL GUYON 1",
+     "away": "CLERMONT FOOT 63 1",
+     "hs": 0,
+     "as": 8
+    },
+    {
+     "home": "CLERMONT ACADEMY 1",
+     "away": "F.C. CHATEL GUYON 1",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "home": "F.C. RIOMOIS 1",
+     "away": "CLERMONT ACADEMY 1",
+     "hs": 3,
+     "as": 0
     }
    ]
   }
