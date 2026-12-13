@@ -42,8 +42,8 @@
   {
    "home": "E.S. ST GERMINOISE 1",
    "away": "ESP. CEYRATOISE 2",
-   "hs": null,
-   "as": null
+   "hs": 13,
+   "as": 1
   }
  ],
  "score_illisible": false,
@@ -51,8 +51,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-02T22:49:10Z",
- "last_seen": "2026-12-11T07:25:34Z",
- "last_change": "2026-11-21T16:18:52Z",
+ "last_seen": "2026-12-13T00:14:50Z",
+ "last_change": "2026-12-13T00:14:50Z",
  "history": [
   {
    "ts": "2026-11-02T22:49:10Z",
@@ -126,6 +126,31 @@
      "away": "UNION SPORTIVE BASSIN MINIER 1",
      "hs": 6,
      "as": 0
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-13T00:14:50Z",
+   "start": "2026-11-21T14:00",
+   "lieu": "STADE MARCEL BLONDELLE 1, LE BOURG, VERTOLAYE",
+   "matchs": [
+    {
+     "home": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
+     "away": "U.S. VIC LE COMTE 2",
+     "hs": 6,
+     "as": 2
+    },
+    {
+     "home": "ENT.F.C. ST AMANT ET TALLENDE 3",
+     "away": "UNION SPORTIVE BASSIN MINIER 1",
+     "hs": 6,
+     "as": 0
+    },
+    {
+     "home": "E.S. ST GERMINOISE 1",
+     "away": "ESP. CEYRATOISE 2",
+     "hs": 13,
+     "as": 1
     }
    ]
   }

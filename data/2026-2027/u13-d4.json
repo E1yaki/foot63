@@ -631,12 +631,12 @@
         {
          "home": "U.S. VAL DE COUZE CHAMBON 1",
          "away": "C.S. PONT DU CHATEAU 3",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-23T15:42:16Z"
+       "last_change": "2026-12-13T00:14:50Z"
       }
      ]
     },
@@ -921,12 +921,12 @@
         {
          "home": "F.C. COURNON D AUVERGNE 3",
          "away": "U.S. MOZAC 1",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-13T00:14:50Z"
       }
      ]
     },
@@ -1247,5 +1247,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-08T09:13:09Z"
+ "updated_at": "2026-12-13T00:14:50Z"
 }

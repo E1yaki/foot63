@@ -395,12 +395,12 @@
         {
          "home": "A.S. MONTFERRANDAISE 3",
          "away": "AC. S.  MOULINS FOOTBALL 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 6
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-27T07:17:27Z"
+       "last_change": "2026-12-13T00:14:50Z"
       },
       {
        "id": "cup460829_2_1_6_1",
@@ -415,12 +415,12 @@
         {
          "home": "CERC.S. ARPAJONNAIS 1",
          "away": "CLERMONT FOOT 63 2",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-13T00:14:50Z"
       },
       {
        "id": "cup460829_2_1_6_3",
@@ -435,12 +435,12 @@
         {
          "home": "ENT. NORD LOZERE F. 1",
          "away": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 7
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-13T00:14:50Z"
       },
       {
        "id": "cup460829_2_1_6_4",
@@ -455,12 +455,12 @@
         {
          "home": "MONTLUCON FOOTBALL 1",
          "away": "S.A. THIERNOIS 1",
-         "hs": null,
-         "as": null
+         "hs": 8,
+         "as": 0
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-08T12:43:29Z"
+       "last_change": "2026-12-13T00:14:50Z"
       },
       {
        "id": "cup460829_2_1_5_3",
@@ -551,7 +551,7 @@
    ]
   }
  ],
- "updated_at": "2026-12-08T12:43:29Z",
+ "updated_at": "2026-12-13T00:14:50Z",
  "depts": {
   "CLERMONT FOOT 63 2": "63",
   "A.S. MONTFERRANDAISE 3": "63",

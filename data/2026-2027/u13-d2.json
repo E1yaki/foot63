@@ -1878,12 +1878,12 @@
         {
          "home": "U.S. ISSOIRE A. DU MAS 2",
          "away": "U.S. COURPIEROISE 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-13T00:14:50Z"
       },
       {
        "id": "cup460674_2_2_5_2",
@@ -2510,5 +2510,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-10T14:49:40Z"
+ "updated_at": "2026-12-13T00:14:50Z"
 }

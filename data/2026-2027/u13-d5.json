@@ -328,12 +328,12 @@
         {
          "home": "REV.AM.S. BEAUREGARD L'EVEQUE 1",
          "away": "U.S. BEAUMONTOISE 2",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 6
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-19T16:22:06Z"
+       "last_change": "2026-12-13T00:14:50Z"
       }
      ]
     },
@@ -618,12 +618,12 @@
         {
          "home": "U.S. VIC LE COMTE 3",
          "away": "C.O. VEYRE MONTON 2",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-23T15:42:16Z"
+       "last_change": "2026-12-13T00:14:50Z"
       }
      ]
     },
@@ -932,12 +932,12 @@
         {
          "home": "U.S. ISSOIRE A. DU MAS 3",
          "away": "FOOTBALL CLUB GERZAT 2",
-         "hs": null,
-         "as": null
+         "hs": 8,
+         "as": 4
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-11-27T13:25:23Z"
+       "last_change": "2026-12-13T00:14:50Z"
       }
      ]
     },
@@ -1862,5 +1862,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-07T09:13:49Z"
+ "updated_at": "2026-12-13T00:14:50Z"
 }

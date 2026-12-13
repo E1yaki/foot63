@@ -30,38 +30,38 @@
   {
    "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
    "away": "C.S. PONT DU CHATEAU 3",
-   "hs": null,
-   "as": null
+   "hs": 3,
+   "as": 2
   },
   {
    "home": "GROUPEMENT FORMATEUR LIMAGNE 3",
    "away": "F.C. RIOMOIS 5",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 4
   },
   {
    "home": "F.C. RIOMOIS 3",
    "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
-   "hs": null,
-   "as": null
+   "hs": 9,
+   "as": 0
   },
   {
    "home": "C.S. PONT DU CHATEAU 3",
    "away": "F.C. RIOMOIS 5",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 6
   },
   {
    "home": "GROUPEMENT FORMATEUR LIMAGNE 3",
    "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 2
   },
   {
    "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
    "away": "F.C. RIOMOIS 3",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 8
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-07T08:52:53Z",
- "last_seen": "2026-12-11T07:25:34Z",
- "last_change": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-13T00:14:50Z",
+ "last_change": "2026-12-13T00:14:50Z",
  "history": [
   {
    "ts": "2026-12-07T08:52:53Z",
@@ -113,6 +113,49 @@
      "away": "F.C. RIOMOIS 3",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-13T00:14:50Z",
+   "start": "2026-12-05T10:00",
+   "lieu": "Stade Ginette Tixier, ROUTE DE PUY GUILLAUME, 63290 LIMONS",
+   "matchs": [
+    {
+     "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
+     "away": "C.S. PONT DU CHATEAU 3",
+     "hs": 3,
+     "as": 2
+    },
+    {
+     "home": "GROUPEMENT FORMATEUR LIMAGNE 3",
+     "away": "F.C. RIOMOIS 5",
+     "hs": 0,
+     "as": 4
+    },
+    {
+     "home": "F.C. RIOMOIS 3",
+     "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+     "hs": 9,
+     "as": 0
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 3",
+     "away": "F.C. RIOMOIS 5",
+     "hs": 1,
+     "as": 6
+    },
+    {
+     "home": "GROUPEMENT FORMATEUR LIMAGNE 3",
+     "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
+     "away": "F.C. RIOMOIS 3",
+     "hs": 0,
+     "as": 8
     }
    ]
   }

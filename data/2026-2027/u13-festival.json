@@ -3110,24 +3110,24 @@
         {
          "home": "F.C. CHATEL GUYON 2",
          "away": "LEMPDES SP. 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 3
         },
         {
          "home": "F.C. CHATEL GUYON 2",
          "away": "VAL DE SIOULE FOOT 1",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 3
         },
         {
          "home": "LEMPDES SP. 1",
          "away": "VAL DE SIOULE FOOT 1",
-         "hs": null,
-         "as": null
+         "hs": 4,
+         "as": 3
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-10-13T07:02:21Z"
+       "last_change": "2026-12-13T00:14:50Z"
       }
      ]
     },
@@ -3398,5 +3398,5 @@
    ]
   }
  ],
- "updated_at": "2026-10-21T09:04:50Z"
+ "updated_at": "2026-12-13T00:14:50Z"
 }

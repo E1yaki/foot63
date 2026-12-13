@@ -6,7 +6,7 @@
  "phase_label": "Phase 2",
  "poule": "1",
  "poule_label": "POULE A",
- "start": "2026-12-12T14:00",
+ "start": "2026-12-12T13:30",
  "heure_connue": true,
  "lieu": "STADE DU LAC, Plan d'Eau, LA TOUR D AUVERGNE",
  "organisateur": "",
@@ -22,8 +22,8 @@
   {
    "home": "SANCY CHAVANON FOOT 1",
    "away": "U. J. CLERMONTOISE 1",
-   "hs": null,
-   "as": null
+   "hs": 6,
+   "as": 0
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-11T07:25:34Z",
- "last_change": "2026-11-23T15:42:16Z",
+ "last_seen": "2026-12-13T00:14:50Z",
+ "last_change": "2026-12-13T00:14:50Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -57,6 +57,19 @@
      "away": "U. J. CLERMONTOISE 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-13T00:14:50Z",
+   "start": "2026-12-12T13:30",
+   "lieu": "STADE DU LAC, Plan d'Eau, LA TOUR D AUVERGNE",
+   "matchs": [
+    {
+     "home": "SANCY CHAVANON FOOT 1",
+     "away": "U. J. CLERMONTOISE 1",
+     "hs": 6,
+     "as": 0
     }
    ]
   }

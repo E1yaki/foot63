@@ -2238,7 +2238,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-11T07:25:34Z"
+       "last_change": "2026-12-13T00:14:50Z"
       },
       {
        "id": "ep9634_46292_3_1",
@@ -2344,7 +2344,7 @@
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-11T07:25:34Z"
+       "last_change": "2026-12-13T00:14:50Z"
       }
      ]
     },
@@ -2757,42 +2757,42 @@
         {
          "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
          "away": "C.S. PONT DU CHATEAU 3",
-         "hs": null,
-         "as": null
+         "hs": 3,
+         "as": 2
         },
         {
          "home": "GROUPEMENT FORMATEUR LIMAGNE 3",
          "away": "F.C. RIOMOIS 5",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 4
         },
         {
          "home": "F.C. RIOMOIS 3",
          "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
-         "hs": null,
-         "as": null
+         "hs": 9,
+         "as": 0
         },
         {
          "home": "C.S. PONT DU CHATEAU 3",
          "away": "F.C. RIOMOIS 5",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 6
         },
         {
          "home": "GROUPEMENT FORMATEUR LIMAGNE 3",
          "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         },
         {
          "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
          "away": "F.C. RIOMOIS 3",
-         "hs": null,
-         "as": null
+         "hs": 0,
+         "as": 8
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-07T08:52:53Z"
+       "last_change": "2026-12-13T00:14:50Z"
       }
      ]
     },
@@ -3247,5 +3247,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-11T07:25:34Z"
+ "updated_at": "2026-12-13T00:14:50Z"
 }
