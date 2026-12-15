@@ -1,5 +1,41 @@
 [
  {
+  "id": "2026-12-15T07:43:46Z-ep9634_46292_2_1-0",
+  "ts": "2026-12-15T07:43:46Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 2",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-15T07:43:46Z-ep9634_46292_4_1-1",
+  "ts": "2026-12-15T07:43:46Z",
+  "type": "score",
+  "teams": [
+   "FOOTBALL CLUB PUY DE MUR 3",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "FOOTBALL CLUB PUY DE MUR 3",
+   "away": "LEMPDES SP. 2",
+   "hs": 1,
+   "as": 0
+  }
+ },
+ {
   "id": "2026-12-14T14:58:10Z-ep9634_46292_2_1-0",
   "ts": "2026-12-14T14:58:10Z",
   "type": "score",
@@ -5169,42 +5205,6 @@
    "away": "GJ SCB FOOT 1",
    "hs": 13,
    "as": 0
-  }
- },
- {
-  "id": "2026-11-28T13:36:33Z-cup460674_2_4_4_2-2",
-  "ts": "2026-11-28T13:36:33Z",
-  "type": "score",
-  "teams": [
-   "F.C. RIOMOIS 3",
-   "F.C. CHATEL GUYON 1"
-  ],
-  "cat": "u13-d2",
-  "phase": 2,
-  "poule": "4",
-  "match": {
-   "home": "F.C. RIOMOIS 3",
-   "away": "F.C. CHATEL GUYON 1",
-   "hs": 2,
-   "as": 9
-  }
- },
- {
-  "id": "2026-11-28T13:36:33Z-cup460675_2_1_4_1-3",
-  "ts": "2026-11-28T13:36:33Z",
-  "type": "score",
-  "teams": [
-   "F. C. CLERMONT METROPOLE 3",
-   "U.S. LES MARTRES DE VEYRE 1"
-  ],
-  "cat": "u13-d3",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "F. C. CLERMONT METROPOLE 3",
-   "away": "U.S. LES MARTRES DE VEYRE 1",
-   "hs": 4,
-   "as": 5
   }
  }
 ]
