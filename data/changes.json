@@ -1,5 +1,41 @@
 [
  {
+  "id": "2026-12-16T10:43:37Z-ep9634_46292_2_1-0",
+  "ts": "2026-12-16T10:43:37Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 2",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-16T10:43:37Z-ep9634_46292_4_1-1",
+  "ts": "2026-12-16T10:43:37Z",
+  "type": "score",
+  "teams": [
+   "FOOTBALL CLUB PUY DE MUR 3",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "FOOTBALL CLUB PUY DE MUR 3",
+   "away": "LEMPDES SP. 2",
+   "hs": 1,
+   "as": 0
+  }
+ },
+ {
   "id": "2026-12-15T07:43:46Z-ep9634_46292_2_1-0",
   "ts": "2026-12-15T07:43:46Z",
   "type": "score",
@@ -5169,42 +5205,6 @@
    "away": "A. OUVOIMOJA 1",
    "hs": 2,
    "as": 1
-  }
- },
- {
-  "id": "2026-11-28T13:36:33Z-cup460829_2_1_4_1-0",
-  "ts": "2026-11-28T13:36:33Z",
-  "type": "score",
-  "teams": [
-   "CERC.S. ARPAJONNAIS 1",
-   "MONTLUCON FOOTBALL 1"
-  ],
-  "cat": "u13-criterium",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "CERC.S. ARPAJONNAIS 1",
-   "away": "MONTLUCON FOOTBALL 1",
-   "hs": 0,
-   "as": 4
-  }
- },
- {
-  "id": "2026-11-28T13:36:33Z-cup460673_2_3_4_1-1",
-  "ts": "2026-11-28T13:36:33Z",
-  "type": "score",
-  "teams": [
-   "F.C. RIOMOIS 1",
-   "GJ SCB FOOT 1"
-  ],
-  "cat": "u13-d1",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "F.C. RIOMOIS 1",
-   "away": "GJ SCB FOOT 1",
-   "hs": 13,
-   "as": 0
   }
  }
 ]
