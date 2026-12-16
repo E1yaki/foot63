@@ -30,38 +30,38 @@
   {
    "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
    "away": "F.C. RIOMOIS 3",
-   "hs": null,
-   "as": null
+   "hs": 4,
+   "as": 1
   },
   {
    "home": "GROUPEMENT FORMATEUR LIMAGNE 3",
    "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 2
   },
   {
    "home": "C.S. PONT DU CHATEAU 3",
    "away": "F.C. RIOMOIS 5",
-   "hs": null,
-   "as": null
+   "hs": 0,
+   "as": 6
   },
   {
    "home": "GROUPEMENT FORMATEUR LIMAGNE 3",
    "away": "F.C. RIOMOIS 3",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 10
   },
   {
    "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
    "away": "F.C. RIOMOIS 5",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 2
   },
   {
    "home": "C.S. PONT DU CHATEAU 3",
    "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
-   "hs": null,
-   "as": null
+   "hs": 3,
+   "as": 2
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-07T08:52:53Z",
- "last_seen": "2026-12-16T10:43:37Z",
- "last_change": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-16T19:36:05Z",
+ "last_change": "2026-12-16T19:36:05Z",
  "history": [
   {
    "ts": "2026-12-07T08:52:53Z",
@@ -113,6 +113,49 @@
      "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-16T19:36:05Z",
+   "start": "2026-11-21T10:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
+     "away": "F.C. RIOMOIS 3",
+     "hs": 4,
+     "as": 1
+    },
+    {
+     "home": "GROUPEMENT FORMATEUR LIMAGNE 3",
+     "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 3",
+     "away": "F.C. RIOMOIS 5",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "home": "GROUPEMENT FORMATEUR LIMAGNE 3",
+     "away": "F.C. RIOMOIS 3",
+     "hs": 1,
+     "as": 10
+    },
+    {
+     "home": "GROUPEMENT FORMATEUR LIMAGNE 2",
+     "away": "F.C. RIOMOIS 5",
+     "hs": 2,
+     "as": 2
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 3",
+     "away": "GROUPEMENT DORE ALLIER FOOTBALL 1",
+     "hs": 3,
+     "as": 2
     }
    ]
   }

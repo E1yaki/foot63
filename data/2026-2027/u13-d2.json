@@ -1898,12 +1898,12 @@
         {
          "home": "U.S. COURPIEROISE 1",
          "away": "GJ SCB FOOT 2",
-         "hs": null,
-         "as": null
+         "hs": 5,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-10T14:49:40Z"
+       "last_change": "2026-12-16T19:36:05Z"
       },
       {
        "id": "cup460674_2_2_3_3",
@@ -2510,5 +2510,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-13T00:14:50Z"
+ "updated_at": "2026-12-16T19:36:05Z"
 }
