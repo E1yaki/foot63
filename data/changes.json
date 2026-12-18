@@ -1,5 +1,41 @@
 [
  {
+  "id": "2026-12-18T09:44:20Z-ep9634_46292_2_1-0",
+  "ts": "2026-12-18T09:44:20Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 2",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-18T09:44:20Z-ep9634_46292_4_1-1",
+  "ts": "2026-12-18T09:44:20Z",
+  "type": "score",
+  "teams": [
+   "FOOTBALL CLUB PUY DE MUR 3",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "FOOTBALL CLUB PUY DE MUR 3",
+   "away": "LEMPDES SP. 2",
+   "hs": 1,
+   "as": 0
+  }
+ },
+ {
   "id": "2026-12-16T19:36:05Z-ep9634_46294_2_1-0",
   "ts": "2026-12-16T19:36:05Z",
   "type": "score",
@@ -5169,42 +5205,6 @@
    "away": "U.S. COURPIEROISE 2",
    "hs": 5,
    "as": 6
-  }
- },
- {
-  "id": "2026-11-28T14:46:02Z-cup460677_2_4_4_3-24",
-  "ts": "2026-11-28T14:46:02Z",
-  "type": "score",
-  "teams": [
-   "AULNAT SP. 3",
-   "U.S. MENETROL 1"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "4",
-  "match": {
-   "home": "AULNAT SP. 3",
-   "away": "U.S. MENETROL 1",
-   "hs": 3,
-   "as": 4
-  }
- },
- {
-  "id": "2026-11-28T14:46:02Z-cup460677_2_3_4_1-25",
-  "ts": "2026-11-28T14:46:02Z",
-  "type": "score",
-  "teams": [
-   "F.C. NORD COMBRAILLE 2",
-   "F.C. CHAMALIERES 3"
-  ],
-  "cat": "u13-d5",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "F.C. NORD COMBRAILLE 2",
-   "away": "F.C. CHAMALIERES 3",
-   "hs": 1,
-   "as": 4
   }
  }
 ]
