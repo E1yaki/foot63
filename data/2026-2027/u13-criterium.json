@@ -475,12 +475,12 @@
         {
          "home": "MONTLUCON FOOTBALL 1",
          "away": "A.S. MONTFERRANDAISE 3",
-         "hs": null,
-         "as": null
+         "hs": 1,
+         "as": 2
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-03T12:41:33Z"
+       "last_change": "2026-12-22T09:02:20Z"
       },
       {
        "id": "cup460829_2_1_5_1",
@@ -495,12 +495,12 @@
         {
          "home": "S.A. THIERNOIS 1",
          "away": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
-         "hs": null,
-         "as": null
+         "hs": 2,
+         "as": 1
         }
        ],
        "heure_connue": true,
-       "last_change": "2026-12-03T12:41:33Z"
+       "last_change": "2026-12-22T09:02:20Z"
       },
       {
        "id": "cup460829_2_1_7",
@@ -551,7 +551,7 @@
    ]
   }
  ],
- "updated_at": "2026-12-13T00:14:50Z",
+ "updated_at": "2026-12-22T09:02:20Z",
  "depts": {
   "CLERMONT FOOT 63 2": "63",
   "A.S. MONTFERRANDAISE 3": "63",

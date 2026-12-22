@@ -1,0 +1,115 @@
+{
+ "id": "cup459205_2_5_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "5",
+ "poule_label": "POULE 5",
+ "start": "2027-01-16T00:00",
+ "heure_connue": false,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "A.S. MONTFERRANDAISE 4",
+  "AULNAT SP. 1",
+  "DOMES SANCY FOOT 1",
+  "GROUPEMENT DE L'AUZON 1"
+ ],
+ "logos": {
+  "AULNAT SP. 1": "https://cdn-transverse.azureedge.net/phlogos/BC521920.jpg",
+  "GROUPEMENT DE L'AUZON 1": "https://cdn-transverse.azureedge.net/phlogos/BC581946.jpg",
+  "A.S. MONTFERRANDAISE 4": "https://cdn-transverse.azureedge.net/phlogos/BC508763.jpg",
+  "DOMES SANCY FOOT 1": "https://cdn-transverse.azureedge.net/phlogos/BC563697.jpg"
+ },
+ "matchs": [
+  {
+   "home": "AULNAT SP. 1",
+   "away": "GROUPEMENT DE L'AUZON 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "A.S. MONTFERRANDAISE 4",
+   "away": "DOMES SANCY FOOT 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "AULNAT SP. 1",
+   "away": "A.S. MONTFERRANDAISE 4",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "GROUPEMENT DE L'AUZON 1",
+   "away": "DOMES SANCY FOOT 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "AULNAT SP. 1",
+   "away": "DOMES SANCY FOOT 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "GROUPEMENT DE L'AUZON 1",
+   "away": "A.S. MONTFERRANDAISE 4",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-12-22T09:02:20Z",
+ "last_seen": "2026-12-22T09:02:20Z",
+ "last_change": "2026-12-22T09:02:20Z",
+ "history": [
+  {
+   "ts": "2026-12-22T09:02:20Z",
+   "start": "2027-01-16T00:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "AULNAT SP. 1",
+     "away": "GROUPEMENT DE L'AUZON 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "A.S. MONTFERRANDAISE 4",
+     "away": "DOMES SANCY FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AULNAT SP. 1",
+     "away": "A.S. MONTFERRANDAISE 4",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "GROUPEMENT DE L'AUZON 1",
+     "away": "DOMES SANCY FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "AULNAT SP. 1",
+     "away": "DOMES SANCY FOOT 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "GROUPEMENT DE L'AUZON 1",
+     "away": "A.S. MONTFERRANDAISE 4",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}

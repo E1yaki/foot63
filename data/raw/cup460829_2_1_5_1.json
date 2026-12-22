@@ -22,8 +22,8 @@
   {
    "home": "S.A. THIERNOIS 1",
    "away": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 1
   }
  ],
  "score_illisible": false,
@@ -31,8 +31,8 @@
  "glyph_fps": [],
  "mini": {},
  "first_seen": "2026-11-19T16:22:06Z",
- "last_seen": "2026-12-18T09:44:20Z",
- "last_change": "2026-12-03T12:41:33Z",
+ "last_seen": "2026-12-22T09:02:20Z",
+ "last_change": "2026-12-22T09:02:20Z",
  "history": [
   {
    "ts": "2026-11-19T16:22:06Z",
@@ -57,6 +57,19 @@
      "away": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-22T09:02:20Z",
+   "start": "2026-12-19T14:00",
+   "lieu": "PARC DES SPORTS ANTONIN CHASTEL 2, TERRAIN B 115 AVENUE LEO LAGRANGE, THIERS",
+   "matchs": [
+    {
+     "home": "S.A. THIERNOIS 1",
+     "away": "MOULINS YZEURE FOOT 03 AUVERGNE 1",
+     "hs": 2,
+     "as": 1
     }
    ]
   }

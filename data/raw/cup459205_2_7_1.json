@@ -1,0 +1,115 @@
+{
+ "id": "cup459205_2_7_1",
+ "cat": "u13-festival",
+ "cat_label": null,
+ "phase": 2,
+ "phase_label": "2ÈME TOUR",
+ "poule": "7",
+ "poule_label": "POULE 7",
+ "start": "2027-01-16T00:00",
+ "heure_connue": false,
+ "lieu": "",
+ "organisateur": "",
+ "equipes": [
+  "C.S. PONT DE DORE 1",
+  "C.S. PONT DU CHATEAU 1",
+  "F.C. RIOMOIS 2",
+  "FOOTBALL CLUB GERZAT 1"
+ ],
+ "logos": {
+  "FOOTBALL CLUB GERZAT 1": "https://cdn-transverse.azureedge.net/phlogos/BC564880.jpg",
+  "C.S. PONT DE DORE 1": "https://cdn-transverse.azureedge.net/phlogos/BC526934.jpg",
+  "C.S. PONT DU CHATEAU 1": "https://cdn-transverse.azureedge.net/phlogos/BC520152.jpg",
+  "F.C. RIOMOIS 2": "https://cdn-transverse.azureedge.net/phlogos/BC508772.jpg"
+ },
+ "matchs": [
+  {
+   "home": "FOOTBALL CLUB GERZAT 1",
+   "away": "C.S. PONT DE DORE 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "C.S. PONT DU CHATEAU 1",
+   "away": "F.C. RIOMOIS 2",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "FOOTBALL CLUB GERZAT 1",
+   "away": "C.S. PONT DU CHATEAU 1",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "C.S. PONT DE DORE 1",
+   "away": "F.C. RIOMOIS 2",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "FOOTBALL CLUB GERZAT 1",
+   "away": "F.C. RIOMOIS 2",
+   "hs": null,
+   "as": null
+  },
+  {
+   "home": "C.S. PONT DE DORE 1",
+   "away": "C.S. PONT DU CHATEAU 1",
+   "hs": null,
+   "as": null
+  }
+ ],
+ "score_illisible": false,
+ "score_incoherent": false,
+ "glyph_fps": [],
+ "mini": {},
+ "first_seen": "2026-12-22T09:02:20Z",
+ "last_seen": "2026-12-22T09:02:20Z",
+ "last_change": "2026-12-22T09:02:20Z",
+ "history": [
+  {
+   "ts": "2026-12-22T09:02:20Z",
+   "start": "2027-01-16T00:00",
+   "lieu": "",
+   "matchs": [
+    {
+     "home": "FOOTBALL CLUB GERZAT 1",
+     "away": "C.S. PONT DE DORE 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. PONT DU CHATEAU 1",
+     "away": "F.C. RIOMOIS 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "FOOTBALL CLUB GERZAT 1",
+     "away": "C.S. PONT DU CHATEAU 1",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. PONT DE DORE 1",
+     "away": "F.C. RIOMOIS 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "FOOTBALL CLUB GERZAT 1",
+     "away": "F.C. RIOMOIS 2",
+     "hs": null,
+     "as": null
+    },
+    {
+     "home": "C.S. PONT DE DORE 1",
+     "away": "C.S. PONT DU CHATEAU 1",
+     "hs": null,
+     "as": null
+    }
+   ]
+  }
+ ]
+}
