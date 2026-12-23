@@ -30,38 +30,38 @@
   {
    "home": "U.S. MENETROL 1",
    "away": "U.S. MENETROL 2",
-   "hs": null,
-   "as": null
+   "hs": 8,
+   "as": 0
   },
   {
    "home": "F.C. NORD LIMAGNE 2",
    "away": "ENTENTE CHARBLOT 1",
-   "hs": null,
-   "as": null
+   "hs": 1,
+   "as": 0
   },
   {
    "home": "U.S. MOZAC 2",
    "away": "GJ SCB FOOT 2",
-   "hs": null,
-   "as": null
+   "hs": 10,
+   "as": 1
   },
   {
    "home": "U.S. MENETROL 1",
    "away": "F.C. NORD LIMAGNE 2",
-   "hs": null,
-   "as": null
+   "hs": 3,
+   "as": 1
   },
   {
    "home": "U.S. MENETROL 2",
    "away": "U.S. MOZAC 2",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 4
   },
   {
    "home": "ENTENTE CHARBLOT 1",
    "away": "GJ SCB FOOT 2",
-   "hs": null,
-   "as": null
+   "hs": 2,
+   "as": 0
   }
  ],
  "score_illisible": false,
@@ -70,8 +70,8 @@
  "mini": {},
  "source": "epreuves",
  "first_seen": "2026-12-07T08:52:53Z",
- "last_seen": "2026-12-22T09:02:20Z",
- "last_change": "2026-12-07T08:52:53Z",
+ "last_seen": "2026-12-23T14:15:01Z",
+ "last_change": "2026-12-23T14:15:01Z",
  "history": [
   {
    "ts": "2026-12-07T08:52:53Z",
@@ -113,6 +113,49 @@
      "away": "GJ SCB FOOT 2",
      "hs": null,
      "as": null
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-23T14:15:01Z",
+   "start": "2026-11-14T10:00",
+   "lieu": "STADE MUNICIPAL, CHAMP POINTU, 63440 BLOT L EGLISE",
+   "matchs": [
+    {
+     "home": "U.S. MENETROL 1",
+     "away": "U.S. MENETROL 2",
+     "hs": 8,
+     "as": 0
+    },
+    {
+     "home": "F.C. NORD LIMAGNE 2",
+     "away": "ENTENTE CHARBLOT 1",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "home": "U.S. MOZAC 2",
+     "away": "GJ SCB FOOT 2",
+     "hs": 10,
+     "as": 1
+    },
+    {
+     "home": "U.S. MENETROL 1",
+     "away": "F.C. NORD LIMAGNE 2",
+     "hs": 3,
+     "as": 1
+    },
+    {
+     "home": "U.S. MENETROL 2",
+     "away": "U.S. MOZAC 2",
+     "hs": 2,
+     "as": 4
+    },
+    {
+     "home": "ENTENTE CHARBLOT 1",
+     "away": "GJ SCB FOOT 2",
+     "hs": 2,
+     "as": 0
     }
    ]
   }

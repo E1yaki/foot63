@@ -1,5 +1,149 @@
 [
  {
+  "id": "2026-12-23T14:15:01Z-ep9634_46283_1_1-0",
+  "ts": "2026-12-23T14:15:01Z",
+  "type": "score",
+  "teams": [
+   "U.S. MENETROL 1",
+   "U.S. MENETROL 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "9",
+  "match": {
+   "home": "U.S. MENETROL 1",
+   "away": "U.S. MENETROL 2",
+   "hs": 8,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-23T14:15:01Z-ep9634_46283_1_1-1",
+  "ts": "2026-12-23T14:15:01Z",
+  "type": "score",
+  "teams": [
+   "F.C. NORD LIMAGNE 2",
+   "ENTENTE CHARBLOT 1"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "9",
+  "match": {
+   "home": "F.C. NORD LIMAGNE 2",
+   "away": "ENTENTE CHARBLOT 1",
+   "hs": 1,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-23T14:15:01Z-ep9634_46283_1_1-2",
+  "ts": "2026-12-23T14:15:01Z",
+  "type": "score",
+  "teams": [
+   "U.S. MOZAC 2",
+   "GJ SCB FOOT 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "9",
+  "match": {
+   "home": "U.S. MOZAC 2",
+   "away": "GJ SCB FOOT 2",
+   "hs": 10,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-12-23T14:15:01Z-ep9634_46283_1_1-3",
+  "ts": "2026-12-23T14:15:01Z",
+  "type": "score",
+  "teams": [
+   "U.S. MENETROL 1",
+   "F.C. NORD LIMAGNE 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "9",
+  "match": {
+   "home": "U.S. MENETROL 1",
+   "away": "F.C. NORD LIMAGNE 2",
+   "hs": 3,
+   "as": 1
+  }
+ },
+ {
+  "id": "2026-12-23T14:15:01Z-ep9634_46283_1_1-4",
+  "ts": "2026-12-23T14:15:01Z",
+  "type": "score",
+  "teams": [
+   "U.S. MENETROL 2",
+   "U.S. MOZAC 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "9",
+  "match": {
+   "home": "U.S. MENETROL 2",
+   "away": "U.S. MOZAC 2",
+   "hs": 2,
+   "as": 4
+  }
+ },
+ {
+  "id": "2026-12-23T14:15:01Z-ep9634_46283_1_1-5",
+  "ts": "2026-12-23T14:15:01Z",
+  "type": "score",
+  "teams": [
+   "ENTENTE CHARBLOT 1",
+   "GJ SCB FOOT 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "9",
+  "match": {
+   "home": "ENTENTE CHARBLOT 1",
+   "away": "GJ SCB FOOT 2",
+   "hs": 2,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-23T14:15:01Z-ep9634_46292_2_1-6",
+  "ts": "2026-12-23T14:15:01Z",
+  "type": "score",
+  "teams": [
+   "GROUPEMENT DE L'AUZON 2",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "GROUPEMENT DE L'AUZON 2",
+   "away": "LEMPDES SP. 2",
+   "hs": 4,
+   "as": 0
+  }
+ },
+ {
+  "id": "2026-12-23T14:15:01Z-ep9634_46292_4_1-7",
+  "ts": "2026-12-23T14:15:01Z",
+  "type": "score",
+  "teams": [
+   "FOOTBALL CLUB PUY DE MUR 3",
+   "LEMPDES SP. 2"
+  ],
+  "cat": "u11-geo",
+  "phase": 2,
+  "poule": "18",
+  "match": {
+   "home": "FOOTBALL CLUB PUY DE MUR 3",
+   "away": "LEMPDES SP. 2",
+   "hs": 1,
+   "as": 0
+  }
+ },
+ {
   "id": "2026-12-22T09:02:20Z-ep9634_46292_2_1-0",
   "ts": "2026-12-22T09:02:20Z",
   "type": "score",
@@ -5040,150 +5184,6 @@
    "away": "S.A. THIERNOIS 2",
    "hs": 0,
    "as": 7
-  }
- },
- {
-  "id": "2026-11-28T14:46:02Z-cup460674_2_2_4_3-4",
-  "ts": "2026-11-28T14:46:02Z",
-  "type": "score",
-  "teams": [
-   "GROUPEMENT FORMATEUR LIMAGNE 1",
-   "U.S. COURPIEROISE 1"
-  ],
-  "cat": "u13-d2",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "GROUPEMENT FORMATEUR LIMAGNE 1",
-   "away": "U.S. COURPIEROISE 1",
-   "hs": 1,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-28T14:46:02Z-cup460674_2_1_4_2-5",
-  "ts": "2026-11-28T14:46:02Z",
-  "type": "score",
-  "teams": [
-   "VAL DE SIOULE FOOT 1",
-   "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1"
-  ],
-  "cat": "u13-d2",
-  "phase": 2,
-  "poule": "1",
-  "match": {
-   "home": "VAL DE SIOULE FOOT 1",
-   "away": "FOOTBALL CLUB SAUXILLANGES ST BABEL BRENAT 1",
-   "hs": 11,
-   "as": 0
-  }
- },
- {
-  "id": "2026-11-28T14:46:02Z-cup460674_2_3_4_2-6",
-  "ts": "2026-11-28T14:46:02Z",
-  "type": "score",
-  "teams": [
-   "F.C. LEZOUX 1",
-   "A. S. CLERMONT SAINT JACQUES FOOT 1"
-  ],
-  "cat": "u13-d2",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "F.C. LEZOUX 1",
-   "away": "A. S. CLERMONT SAINT JACQUES FOOT 1",
-   "hs": 1,
-   "as": 5
-  }
- },
- {
-  "id": "2026-11-28T14:46:02Z-cup460675_2_3_4_1-7",
-  "ts": "2026-11-28T14:46:02Z",
-  "type": "score",
-  "teams": [
-   "C.S. DE VOLVIC 3",
-   "FOOTBALL CLUB PUY DE MUR 1"
-  ],
-  "cat": "u13-d3",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "C.S. DE VOLVIC 3",
-   "away": "FOOTBALL CLUB PUY DE MUR 1",
-   "hs": 3,
-   "as": 3
-  }
- },
- {
-  "id": "2026-11-28T14:46:02Z-cup460675_2_3_4_2-8",
-  "ts": "2026-11-28T14:46:02Z",
-  "type": "score",
-  "teams": [
-   "F.C. BLANZAT 1",
-   "U.S. MARINGUOISE 1"
-  ],
-  "cat": "u13-d3",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "F.C. BLANZAT 1",
-   "away": "U.S. MARINGUOISE 1",
-   "hs": 1,
-   "as": 3
-  }
- },
- {
-  "id": "2026-11-28T14:46:02Z-cup460675_2_3_4_3-9",
-  "ts": "2026-11-28T14:46:02Z",
-  "type": "score",
-  "teams": [
-   "F.C. AUBIEROIS 1",
-   "CLERMONT FOOT 63 4"
-  ],
-  "cat": "u13-d3",
-  "phase": 2,
-  "poule": "3",
-  "match": {
-   "home": "F.C. AUBIEROIS 1",
-   "away": "CLERMONT FOOT 63 4",
-   "hs": 2,
-   "as": 1
-  }
- },
- {
-  "id": "2026-11-28T14:46:02Z-cup460675_2_2_4-10",
-  "ts": "2026-11-28T14:46:02Z",
-  "type": "score",
-  "teams": [
-   "ESP. CEYRATOISE 2",
-   "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2"
-  ],
-  "cat": "u13-d3",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "ESP. CEYRATOISE 2",
-   "away": "AMBERT LIVRADOIS SUD FOOTBALL CLUB 2",
-   "hs": 1,
-   "as": 10
-  }
- },
- {
-  "id": "2026-11-28T14:46:02Z-cup460675_2_2_4-11",
-  "ts": "2026-11-28T14:46:02Z",
-  "type": "score",
-  "teams": [
-   "U.S. VIC LE COMTE 2",
-   "UNION SPORTIVE BASSIN MINIER 1"
-  ],
-  "cat": "u13-d3",
-  "phase": 2,
-  "poule": "2",
-  "match": {
-   "home": "U.S. VIC LE COMTE 2",
-   "away": "UNION SPORTIVE BASSIN MINIER 1",
-   "hs": 8,
-   "as": 3
   }
  }
 ]
